@@ -109,16 +109,16 @@ export function EditPeriodModal({
       onClick={onClose}
     >
       <div
-        className="w-full max-w-lg rounded-2xl border border-slate-200 dark:border-white/[0.1] bg-white dark:bg-[#0b101d] shadow-2xl overflow-hidden"
+        className="w-full max-w-lg rounded-2xl border border-pink-200 dark:border-pink-300/[0.15] bg-white dark:bg-[#1a0b18] shadow-2xl overflow-hidden"
         onClick={(e) => e.stopPropagation()}
       >
         {/* Header */}
-        <div className="px-5 py-4 border-b border-slate-200 dark:border-white/[0.07] flex items-center justify-between">
+        <div className="px-5 py-4 border-b border-pink-200/80 dark:border-pink-300/[0.1] flex items-center justify-between">
           <div>
-            <h3 className="text-sm font-semibold text-slate-900 dark:text-white">
+            <h3 className="text-sm font-semibold text-rose-950 dark:text-pink-50">
               Update Timetable Slot
             </h3>
-            <p className="text-xs text-slate-500 dark:text-slate-400 mt-0.5 font-mono">
+            <p className="text-xs text-rose-500/80 dark:text-pink-200/70 mt-0.5 font-mono">
               {day} · P{block.startPeriod}
               {span > 1 ? `–P${block.startPeriod + span - 1}` : ""} (
               {startPeriodDef?.display})
@@ -127,7 +127,7 @@ export function EditPeriodModal({
           <button
             onClick={onClose}
             aria-label="Close modal"
-            className="p-1.5 rounded-lg text-slate-400 hover:text-slate-700 dark:hover:text-white hover:bg-slate-100 dark:hover:bg-white/[0.06] cursor-pointer"
+            className="p-1.5 rounded-lg text-rose-400 hover:text-rose-700 dark:hover:text-pink-100 hover:bg-pink-50 dark:hover:bg-white/[0.06] cursor-pointer"
           >
             <X className="w-4 h-4" />
           </button>
@@ -142,8 +142,8 @@ export function EditPeriodModal({
                 onClick={() => setTargetSectionId(coreSectionId)}
                 className={`py-2 px-3 rounded-xl border text-xs font-medium transition-all cursor-pointer ${
                   targetSectionId === coreSectionId
-                    ? "bg-indigo-500/15 border-indigo-500 text-indigo-600 dark:text-indigo-300"
-                    : "border-slate-200 dark:border-white/[0.08] text-slate-500"
+                    ? "bg-pink-500/15 border-pink-500 text-pink-600 dark:text-pink-200"
+                    : "border-pink-200 dark:border-pink-300/[0.1] text-rose-500"
                 }`}
               >
                 Core ({coreSectionId})
@@ -153,8 +153,8 @@ export function EditPeriodModal({
                 onClick={() => setTargetSectionId(electiveSectionId)}
                 className={`py-2 px-3 rounded-xl border text-xs font-medium transition-all cursor-pointer ${
                   targetSectionId === electiveSectionId
-                    ? "bg-indigo-500/15 border-indigo-500 text-indigo-600 dark:text-indigo-300"
-                    : "border-slate-200 dark:border-white/[0.08] text-slate-500"
+                    ? "bg-pink-500/15 border-pink-500 text-pink-600 dark:text-pink-200"
+                    : "border-pink-200 dark:border-pink-300/[0.1] text-rose-500"
                 }`}
               >
                 Elective ({electiveSectionId})
@@ -164,7 +164,7 @@ export function EditPeriodModal({
 
           {/* Subject Code + Quick Chips */}
           <div>
-            <label className="block text-xs font-medium text-slate-700 dark:text-slate-300 mb-1.5">
+            <label className="block text-xs font-medium text-rose-800 dark:text-pink-200 mb-1.5">
               Subject Code
             </label>
             <input
@@ -172,7 +172,7 @@ export function EditPeriodModal({
               value={subject}
               onChange={(e) => setSubject(e.target.value)}
               placeholder="e.g. ML, AI, AIL, ADL, NLP..."
-              className="w-full rounded-xl border border-slate-200 dark:border-white/[0.1] bg-slate-50 dark:bg-white/[0.04] px-3 py-2 text-sm font-semibold text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-indigo-500/50"
+              className="w-full rounded-xl border border-pink-200 dark:border-pink-300/[0.15] bg-pink-50/60 dark:bg-white/[0.04] px-3 py-2 text-sm font-semibold text-rose-950 dark:text-pink-50 focus:outline-none focus:ring-2 focus:ring-pink-400/50"
             />
             <div className="flex items-center gap-1.5 flex-wrap mt-2">
               {["AI", "ML", "UHV", "AIL", "ADL", "CC", "NLP", "SPM"].map(
@@ -186,7 +186,7 @@ export function EditPeriodModal({
                       if (meta?.category === "lab") setType("lab");
                       else setType("lecture");
                     }}
-                    className="px-2 py-0.5 rounded-md text-[11px] font-medium bg-slate-100 dark:bg-white/[0.06] text-slate-600 dark:text-slate-300 hover:bg-indigo-500/15 hover:text-indigo-500 cursor-pointer"
+                    className="px-2 py-0.5 rounded-md text-[11px] font-medium bg-pink-100/80 dark:bg-white/[0.06] text-rose-700 dark:text-pink-200 hover:bg-pink-500/20 hover:text-pink-600 cursor-pointer"
                   >
                     {code}
                   </button>
@@ -197,7 +197,7 @@ export function EditPeriodModal({
 
           <div className="grid grid-cols-2 gap-3">
             <div>
-              <label className="block text-xs font-medium text-slate-700 dark:text-slate-300 mb-1.5">
+              <label className="block text-xs font-medium text-rose-800 dark:text-pink-200 mb-1.5">
                 Room / Lab Code
               </label>
               <input
@@ -205,19 +205,19 @@ export function EditPeriodModal({
                 value={room}
                 onChange={(e) => setRoom(e.target.value)}
                 placeholder="e.g. C25-A207"
-                className="w-full rounded-xl border border-slate-200 dark:border-white/[0.1] bg-slate-50 dark:bg-white/[0.04] px-3 py-2 text-xs font-mono text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-indigo-500/50"
+                className="w-full rounded-xl border border-pink-200 dark:border-pink-300/[0.15] bg-pink-50/60 dark:bg-white/[0.04] px-3 py-2 text-xs font-mono text-rose-950 dark:text-pink-50 focus:outline-none focus:ring-2 focus:ring-pink-400/50"
               />
             </div>
 
             <div>
-              <label className="block text-xs font-medium text-slate-700 dark:text-slate-300 mb-1.5">
+              <label className="block text-xs font-medium text-rose-800 dark:text-pink-200 mb-1.5">
                 Duration Span
               </label>
               <select
                 aria-label="Duration Span"
                 value={span}
                 onChange={(e) => setSpan(Number(e.target.value))}
-                className="w-full rounded-xl border border-slate-200 dark:border-white/[0.1] bg-slate-50 dark:bg-[#0d1322] px-3 py-2 text-xs text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-indigo-500/50"
+                className="w-full rounded-xl border border-pink-200 dark:border-pink-300/[0.15] bg-pink-50/60 dark:bg-[#220e1f] px-3 py-2 text-xs text-rose-950 dark:text-pink-50 focus:outline-none focus:ring-2 focus:ring-pink-400/50"
               >
                 {Array.from({ length: maxSpan }, (_, i) => i + 1).map((n) => (
                   <option key={n} value={n}>
@@ -230,7 +230,7 @@ export function EditPeriodModal({
 
           <div className="grid grid-cols-2 gap-3">
             <div>
-              <label className="block text-xs font-medium text-slate-700 dark:text-slate-300 mb-1.5">
+              <label className="block text-xs font-medium text-rose-800 dark:text-pink-200 mb-1.5">
                 Class Type
               </label>
               <div className="grid grid-cols-2 gap-1.5">
@@ -239,8 +239,8 @@ export function EditPeriodModal({
                   onClick={() => setType("lecture")}
                   className={`py-2 rounded-xl border text-xs font-medium cursor-pointer ${
                     type === "lecture"
-                      ? "bg-indigo-500/15 border-indigo-500 text-indigo-600 dark:text-indigo-300"
-                      : "border-slate-200 dark:border-white/[0.08] text-slate-500"
+                      ? "bg-pink-500/15 border-pink-500 text-pink-600 dark:text-pink-200"
+                      : "border-pink-200 dark:border-pink-300/[0.1] text-rose-500"
                   }`}
                 >
                   Lecture
@@ -251,7 +251,7 @@ export function EditPeriodModal({
                   className={`py-2 rounded-xl border text-xs font-medium inline-flex items-center justify-center gap-1 cursor-pointer ${
                     type === "lab"
                       ? "bg-emerald-500/15 border-emerald-500 text-emerald-600 dark:text-emerald-300"
-                      : "border-slate-200 dark:border-white/[0.08] text-slate-500"
+                      : "border-pink-200 dark:border-pink-300/[0.1] text-rose-500"
                   }`}
                 >
                   <FlaskConical className="w-3 h-3" />
@@ -261,7 +261,7 @@ export function EditPeriodModal({
             </div>
 
             <div>
-              <label className="block text-xs font-medium text-slate-700 dark:text-slate-300 mb-1.5">
+              <label className="block text-xs font-medium text-rose-800 dark:text-pink-200 mb-1.5">
                 Instructor (optional)
               </label>
               <input
@@ -269,13 +269,13 @@ export function EditPeriodModal({
                 value={instructor}
                 onChange={(e) => setInstructor(e.target.value)}
                 placeholder="Prof. Name"
-                className="w-full rounded-xl border border-slate-200 dark:border-white/[0.1] bg-slate-50 dark:bg-white/[0.04] px-3 py-2 text-xs text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-indigo-500/50"
+                className="w-full rounded-xl border border-pink-200 dark:border-pink-300/[0.15] bg-pink-50/60 dark:bg-white/[0.04] px-3 py-2 text-xs text-rose-950 dark:text-pink-50 focus:outline-none focus:ring-2 focus:ring-pink-400/50"
               />
             </div>
           </div>
 
           <div>
-            <label className="block text-xs font-medium text-slate-700 dark:text-slate-300 mb-1.5">
+            <label className="block text-xs font-medium text-rose-800 dark:text-pink-200 mb-1.5">
               Notes / Reminder (optional)
             </label>
             <input
@@ -283,23 +283,23 @@ export function EditPeriodModal({
               value={notes}
               onChange={(e) => setNotes(e.target.value)}
               placeholder="e.g. Quiz 2, Bring Lab Record..."
-              className="w-full rounded-xl border border-slate-200 dark:border-white/[0.1] bg-slate-50 dark:bg-white/[0.04] px-3 py-2 text-xs text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-indigo-500/50"
+              className="w-full rounded-xl border border-pink-200 dark:border-pink-300/[0.15] bg-pink-50/60 dark:bg-white/[0.04] px-3 py-2 text-xs text-rose-950 dark:text-pink-50 focus:outline-none focus:ring-2 focus:ring-pink-400/50"
             />
           </div>
 
-          <label className="flex items-center gap-2 text-xs text-slate-600 dark:text-slate-300 cursor-pointer pt-1">
+          <label className="flex items-center gap-2 text-xs text-rose-700 dark:text-pink-200 cursor-pointer pt-1">
             <input
               type="checkbox"
               checked={cancelled}
               onChange={(e) => setCancelled(e.target.checked)}
-              className="rounded border-slate-300 text-rose-500"
+              className="rounded border-pink-300 accent-pink-500"
             />
             <Ban className="w-3.5 h-3.5 text-rose-400" />
             <span>Mark class as cancelled / holiday</span>
           </label>
 
           {/* Footer Actions */}
-          <div className="pt-3 border-t border-slate-200 dark:border-white/[0.07] flex items-center justify-between gap-2">
+          <div className="pt-3 border-t border-pink-200/80 dark:border-pink-300/[0.1] flex items-center justify-between gap-2">
             <button
               type="button"
               onClick={handleClear}
@@ -313,13 +313,13 @@ export function EditPeriodModal({
               <button
                 type="button"
                 onClick={onClose}
-                className="px-3.5 py-2 rounded-xl border border-slate-200 dark:border-white/[0.1] text-xs font-medium text-slate-600 dark:text-slate-300 hover:bg-slate-50 dark:hover:bg-white/[0.05] cursor-pointer"
+                className="px-3.5 py-2 rounded-xl border border-pink-200 dark:border-pink-300/[0.15] text-xs font-medium text-rose-700 dark:text-pink-200 hover:bg-pink-50 dark:hover:bg-white/[0.05] cursor-pointer"
               >
                 Cancel
               </button>
               <button
                 type="submit"
-                className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-indigo-500 hover:bg-indigo-600 text-white text-xs font-semibold shadow-sm shadow-indigo-500/25 cursor-pointer"
+                className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-gradient-to-r from-pink-500 to-rose-500 hover:from-pink-600 hover:to-rose-600 text-white text-xs font-semibold shadow-sm shadow-pink-500/25 cursor-pointer"
               >
                 <Save className="w-3.5 h-3.5" />
                 Save Changes

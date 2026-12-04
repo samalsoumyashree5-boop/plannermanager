@@ -98,22 +98,22 @@ export function ImportExportModal({
       onClick={onClose}
     >
       <div
-        className="w-full max-w-lg rounded-2xl border border-slate-200 dark:border-white/[0.1] bg-white dark:bg-[#0b101d] shadow-2xl overflow-hidden"
+        className="w-full max-w-lg rounded-2xl border border-pink-200 dark:border-pink-300/[0.15] bg-white dark:bg-[#1a0b18] shadow-2xl overflow-hidden"
         onClick={(e) => e.stopPropagation()}
       >
-        <div className="px-5 py-4 border-b border-slate-200 dark:border-white/[0.07] flex items-center justify-between">
+        <div className="px-5 py-4 border-b border-pink-200/80 dark:border-pink-300/[0.1] flex items-center justify-between">
           <div>
-            <h3 className="text-sm font-semibold text-slate-900 dark:text-white">
+            <h3 className="text-sm font-semibold text-rose-950 dark:text-pink-50">
               Excel Sync, Export & Backup
             </h3>
-            <p className="text-xs text-slate-500 dark:text-slate-400 mt-0.5">
+            <p className="text-xs text-rose-500/80 dark:text-pink-200/70 mt-0.5">
               Upload a newer Excel sheet to update all sections instantly.
             </p>
           </div>
           <button
             onClick={onClose}
             aria-label="Close modal"
-            className="p-1.5 rounded-lg text-slate-400 hover:text-slate-700 dark:hover:text-white hover:bg-slate-100 dark:hover:bg-white/[0.06] cursor-pointer"
+            className="p-1.5 rounded-lg text-rose-400 hover:text-rose-700 dark:hover:text-pink-100 hover:bg-pink-50 dark:hover:bg-white/[0.06] cursor-pointer"
           >
             <X className="w-4 h-4" />
           </button>
@@ -136,8 +136,8 @@ export function ImportExportModal({
             onClick={() => fileInputRef.current?.click()}
             className={`rounded-2xl border-2 border-dashed p-6 text-center transition-all cursor-pointer ${
               dragging
-                ? "border-indigo-500 bg-indigo-500/10"
-                : "border-slate-300 dark:border-white/[0.12] hover:border-indigo-500/60 hover:bg-slate-50 dark:hover:bg-white/[0.03]"
+                ? "border-pink-500 bg-pink-500/10"
+                : "border-pink-300 dark:border-pink-300/[0.18] hover:border-pink-500/70 hover:bg-pink-50/70 dark:hover:bg-white/[0.03]"
             }`}
           >
             <input
@@ -150,11 +150,11 @@ export function ImportExportModal({
                 if (file) handleFile(file);
               }}
             />
-            <Upload className="w-7 h-7 mx-auto text-indigo-500 mb-2" />
-            <p className="text-xs font-semibold text-slate-800 dark:text-slate-200">
+            <Upload className="w-7 h-7 mx-auto text-pink-500 mb-2" />
+            <p className="text-xs font-semibold text-rose-950 dark:text-pink-50">
               Drop an updated <code>.xlsx</code> timetable here, or click to browse
             </p>
-            <p className="text-[11px] text-slate-400 mt-1">
+            <p className="text-[11px] text-rose-400 mt-1">
               Supports the university timetable format (Section, Day, P1–P10)
             </p>
           </div>
@@ -174,21 +174,21 @@ export function ImportExportModal({
 
           {/* Export Grid */}
           <div className="space-y-2">
-            <span className="text-[11px] font-semibold uppercase tracking-wider text-slate-400">
+            <span className="text-[11px] font-semibold uppercase tracking-wider text-rose-400">
               Export Active Schedule ({coreSection?.id}
               {electiveSection ? ` + ${electiveSection.id}` : ""})
             </span>
             <div className="grid grid-cols-2 gap-2.5">
               <button
                 onClick={handleExportIcs}
-                className="flex items-center gap-2.5 rounded-xl border border-slate-200 dark:border-white/[0.08] bg-slate-50 dark:bg-white/[0.03] hover:border-indigo-500/50 p-3 text-left transition-colors cursor-pointer"
+                className="flex items-center gap-2.5 rounded-xl border border-pink-200 dark:border-pink-300/[0.1] bg-pink-50/60 dark:bg-white/[0.03] hover:border-pink-400 p-3 text-left transition-colors cursor-pointer"
               >
-                <CalendarPlus className="w-4 h-4 text-indigo-500 shrink-0" />
+                <CalendarPlus className="w-4 h-4 text-pink-500 shrink-0" />
                 <div>
-                  <div className="text-xs font-semibold text-slate-800 dark:text-slate-100">
+                  <div className="text-xs font-semibold text-rose-950 dark:text-pink-50">
                     Calendar (.ics)
                   </div>
-                  <div className="text-[10px] text-slate-400">
+                  <div className="text-[10px] text-rose-400">
                     Google / Apple Cal
                   </div>
                 </div>
@@ -196,14 +196,14 @@ export function ImportExportModal({
 
               <button
                 onClick={handleExportJson}
-                className="flex items-center gap-2.5 rounded-xl border border-slate-200 dark:border-white/[0.08] bg-slate-50 dark:bg-white/[0.03] hover:border-indigo-500/50 p-3 text-left transition-colors cursor-pointer"
+                className="flex items-center gap-2.5 rounded-xl border border-pink-200 dark:border-pink-300/[0.1] bg-pink-50/60 dark:bg-white/[0.03] hover:border-pink-400 p-3 text-left transition-colors cursor-pointer"
               >
-                <FileJson className="w-4 h-4 text-cyan-500 shrink-0" />
+                <FileJson className="w-4 h-4 text-fuchsia-500 shrink-0" />
                 <div>
-                  <div className="text-xs font-semibold text-slate-800 dark:text-slate-100">
+                  <div className="text-xs font-semibold text-rose-950 dark:text-pink-50">
                     JSON Backup
                   </div>
-                  <div className="text-[10px] text-slate-400">
+                  <div className="text-[10px] text-rose-400">
                     All sections & edits
                   </div>
                 </div>
@@ -214,14 +214,14 @@ export function ImportExportModal({
                   onClose();
                   setTimeout(() => window.print(), 150);
                 }}
-                className="flex items-center gap-2.5 rounded-xl border border-slate-200 dark:border-white/[0.08] bg-slate-50 dark:bg-white/[0.03] hover:border-indigo-500/50 p-3 text-left transition-colors cursor-pointer"
+                className="flex items-center gap-2.5 rounded-xl border border-pink-200 dark:border-pink-300/[0.1] bg-pink-50/60 dark:bg-white/[0.03] hover:border-pink-400 p-3 text-left transition-colors cursor-pointer"
               >
-                <Printer className="w-4 h-4 text-emerald-500 shrink-0" />
+                <Printer className="w-4 h-4 text-rose-500 shrink-0" />
                 <div>
-                  <div className="text-xs font-semibold text-slate-800 dark:text-slate-100">
+                  <div className="text-xs font-semibold text-rose-950 dark:text-pink-50">
                     Print / PDF
                   </div>
-                  <div className="text-[10px] text-slate-400">
+                  <div className="text-[10px] text-rose-400">
                     Clean printable grid
                   </div>
                 </div>
@@ -230,14 +230,14 @@ export function ImportExportModal({
               <a
                 href="/6th-sem-timetable.xlsx"
                 download="6th Sem timetable.xlsx"
-                className="flex items-center gap-2.5 rounded-xl border border-slate-200 dark:border-white/[0.08] bg-slate-50 dark:bg-white/[0.03] hover:border-indigo-500/50 p-3 text-left transition-colors"
+                className="flex items-center gap-2.5 rounded-xl border border-pink-200 dark:border-pink-300/[0.1] bg-pink-50/60 dark:bg-white/[0.03] hover:border-pink-400 p-3 text-left transition-colors"
               >
                 <FileSpreadsheet className="w-4 h-4 text-amber-500 shrink-0" />
                 <div>
-                  <div className="text-xs font-semibold text-slate-800 dark:text-slate-100">
+                  <div className="text-xs font-semibold text-rose-950 dark:text-pink-50">
                     Original Excel
                   </div>
-                  <div className="text-[10px] text-slate-400">
+                  <div className="text-[10px] text-rose-400">
                     Download .xlsx
                   </div>
                 </div>
@@ -246,7 +246,7 @@ export function ImportExportModal({
           </div>
 
           {/* Reset Footer */}
-          <div className="pt-3 border-t border-slate-200 dark:border-white/[0.07] flex items-center justify-between">
+          <div className="pt-3 border-t border-pink-200/80 dark:border-pink-300/[0.1] flex items-center justify-between">
             <button
               onClick={() => {
                 onResetDefault();
@@ -263,7 +263,7 @@ export function ImportExportModal({
 
             <button
               onClick={onClose}
-              className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-slate-900 dark:bg-white text-white dark:text-slate-900 text-xs font-semibold cursor-pointer"
+              className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-gradient-to-r from-pink-500 to-rose-500 text-white text-xs font-semibold cursor-pointer shadow-sm shadow-pink-500/25"
             >
               <Download className="w-3.5 h-3.5 hidden" />
               Done

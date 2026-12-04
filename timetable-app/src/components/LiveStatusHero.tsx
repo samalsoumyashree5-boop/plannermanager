@@ -85,19 +85,19 @@ export function LiveStatusHero({
     : null;
 
   return (
-    <section className="relative overflow-hidden rounded-2xl border border-slate-200/80 dark:border-white/[0.08] bg-white/90 dark:bg-white/[0.025] backdrop-blur-xl shadow-sm">
+    <section className="relative overflow-hidden rounded-2xl border border-pink-200/80 dark:border-pink-300/[0.12] bg-white/85 dark:bg-[#1b0c19]/75 backdrop-blur-xl shadow-sm shadow-pink-500/5">
       {/* Subtle top ambient gradient line */}
-      <div className="h-[2px] w-full bg-gradient-to-r from-indigo-500 via-cyan-400 to-emerald-400 opacity-80" />
+      <div className="h-[2.5px] w-full bg-gradient-to-r from-pink-400 via-rose-500 to-fuchsia-500 opacity-90" />
 
       <div className="p-4 sm:p-5 grid grid-cols-1 lg:grid-cols-12 gap-4 items-stretch">
         {/* Left: Live Clock + Simulation Bar */}
-        <div className="lg:col-span-4 flex flex-col justify-between gap-3 rounded-xl bg-slate-50/90 dark:bg-white/[0.03] border border-slate-200/70 dark:border-white/[0.06] p-4">
+        <div className="lg:col-span-4 flex flex-col justify-between gap-3 rounded-xl bg-pink-50/70 dark:bg-white/[0.03] border border-pink-200/70 dark:border-pink-300/[0.08] p-4">
           <div className="flex items-center justify-between gap-2">
-            <span className="inline-flex items-center gap-1.5 text-[11px] font-semibold uppercase tracking-wider text-emerald-600 dark:text-emerald-400">
+            <span className="inline-flex items-center gap-1.5 text-[11px] font-semibold uppercase tracking-wider text-pink-600 dark:text-pink-300">
               <Radio className="w-3.5 h-3.5 animate-pulse" />
               {isSimulating ? "Preview Mode" : "Live Tracker"}
             </span>
-            <span className="text-[11px] font-mono text-slate-500 dark:text-slate-400">
+            <span className="text-[11px] font-mono text-rose-500 dark:text-pink-300/80">
               {coreSectionId}
               {electiveSectionId ? ` + ${electiveSectionId}` : ""}
             </span>
@@ -106,18 +106,18 @@ export function LiveStatusHero({
           <div>
             <div
               suppressHydrationWarning
-              className="text-2xl sm:text-3xl font-mono font-semibold tracking-tight text-slate-900 dark:text-white tabular-nums"
+              className="text-2xl sm:text-3xl font-mono font-semibold tracking-tight text-rose-950 dark:text-pink-50 tabular-nums"
             >
               {formattedTime}
             </div>
-            <div className="text-xs text-slate-500 dark:text-slate-400 mt-0.5 flex items-center gap-2">
+            <div className="text-xs text-rose-600/80 dark:text-pink-200/70 mt-0.5 flex items-center gap-2">
               <span suppressHydrationWarning>
                 {simulatedDay ? `${simulatedDay} (Simulated)` : formattedDate}
               </span>
               {liveStatus.currentPeriod && (
                 <span
                   suppressHydrationWarning
-                  className="inline-flex items-center rounded-md bg-indigo-500/15 border border-indigo-500/30 px-1.5 py-0.5 font-mono text-[10px] font-medium text-indigo-600 dark:text-indigo-300"
+                  className="inline-flex items-center rounded-md bg-pink-500/15 border border-pink-500/30 px-1.5 py-0.5 font-mono text-[10px] font-medium text-pink-600 dark:text-pink-300"
                 >
                   {liveStatus.currentPeriod.label}
                 </span>
@@ -126,7 +126,7 @@ export function LiveStatusHero({
           </div>
 
           {/* Quick Time Simulator */}
-          <div className="flex items-center gap-1.5 pt-2 border-t border-slate-200/70 dark:border-white/[0.06]">
+          <div className="flex items-center gap-1.5 pt-2 border-t border-pink-200/70 dark:border-pink-300/[0.08]">
             <select
               aria-label="Simulate Day"
               value={simulatedDay ?? ""}
@@ -136,7 +136,7 @@ export function LiveStatusHero({
                   simulatedHour
                 )
               }
-              className="flex-1 min-w-0 rounded-lg border border-slate-200 dark:border-white/[0.08] bg-white dark:bg-[#0d1322] px-2 py-1 text-[11px] text-slate-700 dark:text-slate-300 focus:outline-none focus:ring-1 focus:ring-indigo-500"
+              className="flex-1 min-w-0 rounded-lg border border-pink-200 dark:border-pink-300/[0.12] bg-white dark:bg-[#220e1f] px-2 py-1 text-[11px] text-rose-900 dark:text-pink-100 focus:outline-none focus:ring-1 focus:ring-pink-500"
             >
               <option value="">Today (Live)</option>
               {DAYS_ORDER.map((d) => (
@@ -154,7 +154,7 @@ export function LiveStatusHero({
                   e.target.value === "" ? null : Number(e.target.value)
                 )
               }
-              className="flex-1 min-w-0 rounded-lg border border-slate-200 dark:border-white/[0.08] bg-white dark:bg-[#0d1322] px-2 py-1 text-[11px] text-slate-700 dark:text-slate-300 focus:outline-none focus:ring-1 focus:ring-indigo-500"
+              className="flex-1 min-w-0 rounded-lg border border-pink-200 dark:border-pink-300/[0.12] bg-white dark:bg-[#220e1f] px-2 py-1 text-[11px] text-rose-900 dark:text-pink-100 focus:outline-none focus:ring-1 focus:ring-pink-500"
             >
               <option value="">Real Time</option>
               {periods.map((p) => {
@@ -170,7 +170,7 @@ export function LiveStatusHero({
               <button
                 onClick={() => onChangeSimulation(null, null)}
                 title="Reset to Live Time"
-                className="p-1.5 rounded-lg border border-slate-200 dark:border-white/[0.08] hover:bg-slate-100 dark:hover:bg-white/[0.08] text-slate-500 dark:text-slate-300 cursor-pointer"
+                className="p-1.5 rounded-lg border border-pink-200 dark:border-pink-300/[0.12] hover:bg-pink-100 dark:hover:bg-pink-500/15 text-rose-600 dark:text-pink-200 cursor-pointer"
               >
                 <RotateCcw className="w-3 h-3" />
               </button>
@@ -179,14 +179,14 @@ export function LiveStatusHero({
         </div>
 
         {/* Center: Happening Now */}
-        <div className="lg:col-span-4 flex flex-col justify-between gap-3 rounded-xl bg-slate-50/90 dark:bg-white/[0.03] border border-slate-200/70 dark:border-white/[0.06] p-4">
+        <div className="lg:col-span-4 flex flex-col justify-between gap-3 rounded-xl bg-pink-50/70 dark:bg-white/[0.03] border border-pink-200/70 dark:border-pink-300/[0.08] p-4">
           <div className="flex items-center justify-between">
-            <span className="inline-flex items-center gap-1.5 text-[11px] font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">
-              <Activity className="w-3.5 h-3.5 text-indigo-500" />
+            <span className="inline-flex items-center gap-1.5 text-[11px] font-semibold uppercase tracking-wider text-rose-500 dark:text-pink-300/80">
+              <Activity className="w-3.5 h-3.5 text-pink-500" />
               Happening Now
             </span>
             {liveStatus.currentBlock && currentStartP && currentEndP && (
-              <span className="font-mono text-[11px] text-slate-500 dark:text-slate-400">
+              <span className="font-mono text-[11px] text-rose-500 dark:text-pink-300/75">
                 {currentStartP.label}
                 {liveStatus.currentBlock.span > 1
                   ? `–${currentEndP.label}`
@@ -216,10 +216,10 @@ export function LiveStatusHero({
                       </span>
                     )}
                   </div>
-                  <p className="text-sm font-medium text-slate-900 dark:text-white mt-1.5 truncate">
+                  <p className="text-sm font-medium text-rose-950 dark:text-pink-50 mt-1.5 truncate">
                     {currentMeta.name}
                   </p>
-                  <div className="flex items-center gap-3 mt-1 text-xs text-slate-500 dark:text-slate-400">
+                  <div className="flex items-center gap-3 mt-1 text-xs text-rose-600/80 dark:text-pink-200/70">
                     {currentItem.entry.room && (
                       <span className="inline-flex items-center gap-1 font-mono">
                         <MapPin className="w-3 h-3 text-rose-400" />
@@ -239,9 +239,9 @@ export function LiveStatusHero({
 
               {/* Progress bar */}
               <div className="space-y-1">
-                <div className="h-1.5 w-full rounded-full bg-slate-200 dark:bg-white/[0.08] overflow-hidden">
+                <div className="h-1.5 w-full rounded-full bg-pink-200/80 dark:bg-white/[0.08] overflow-hidden">
                   <div
-                    className="h-full rounded-full bg-gradient-to-r from-indigo-500 to-cyan-400 transition-all duration-500"
+                    className="h-full rounded-full bg-gradient-to-r from-pink-500 to-fuchsia-400 transition-all duration-500"
                     style={{ width: `${liveStatus.currentProgressPct}%` }}
                   />
                 </div>
@@ -277,14 +277,14 @@ export function LiveStatusHero({
         </div>
 
         {/* Right: Up Next */}
-        <div className="lg:col-span-4 flex flex-col justify-between gap-3 rounded-xl bg-slate-50/90 dark:bg-white/[0.03] border border-slate-200/70 dark:border-white/[0.06] p-4">
+        <div className="lg:col-span-4 flex flex-col justify-between gap-3 rounded-xl bg-pink-50/70 dark:bg-white/[0.03] border border-pink-200/70 dark:border-pink-300/[0.08] p-4">
           <div className="flex items-center justify-between">
-            <span className="inline-flex items-center gap-1.5 text-[11px] font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">
-              <ArrowRight className="w-3.5 h-3.5 text-cyan-500" />
+            <span className="inline-flex items-center gap-1.5 text-[11px] font-semibold uppercase tracking-wider text-rose-500 dark:text-pink-300/80">
+              <ArrowRight className="w-3.5 h-3.5 text-fuchsia-500" />
               Up Next Today
             </span>
             {liveStatus.nextBlock && (
-              <span className="inline-flex items-center rounded-full bg-cyan-500/15 border border-cyan-500/30 px-2 py-0.5 font-mono text-[10px] font-medium text-cyan-700 dark:text-cyan-300">
+              <span className="inline-flex items-center rounded-full bg-pink-500/15 border border-pink-500/30 px-2 py-0.5 font-mono text-[10px] font-medium text-pink-700 dark:text-pink-200">
                 in {formatCountdown(liveStatus.secondsUntilNext)}
               </span>
             )}
@@ -308,10 +308,10 @@ export function LiveStatusHero({
                   </span>
                 )}
               </div>
-              <p className="text-sm font-medium text-slate-900 dark:text-white mt-1.5 truncate">
+              <p className="text-sm font-medium text-rose-950 dark:text-pink-50 mt-1.5 truncate">
                 {nextMeta.name}
               </p>
-              <div className="flex items-center gap-3 mt-1.5 text-xs text-slate-500 dark:text-slate-400">
+              <div className="flex items-center gap-3 mt-1.5 text-xs text-rose-600/80 dark:text-pink-200/70">
                 {nextItem.entry.room && (
                   <span className="inline-flex items-center gap-1 font-mono">
                     <MapPin className="w-3 h-3 text-rose-400" />
@@ -330,12 +330,12 @@ export function LiveStatusHero({
             </div>
           ) : (
             <div className="flex-1 flex flex-col justify-center">
-              <p className="text-sm font-medium text-slate-700 dark:text-slate-200">
+              <p className="text-sm font-medium text-rose-900 dark:text-pink-100">
                 {liveStatus.day
                   ? "No more classes remaining today"
                   : "Select a weekday to preview"}
               </p>
-              <p className="text-xs text-slate-500 dark:text-slate-400 mt-1">
+              <p className="text-xs text-rose-500/80 dark:text-pink-200/65 mt-1">
                 {liveStatus.day
                   ? "All scheduled periods for today have started or completed."
                   : "Monday–Friday timetables are active in Week Matrix & Day Timeline."}
@@ -344,10 +344,10 @@ export function LiveStatusHero({
           )}
 
           {/* Quick Day Pills Summary */}
-          <div className="flex items-center justify-between pt-2 border-t border-slate-200/70 dark:border-white/[0.06] text-[11px] text-slate-500 dark:text-slate-400">
+          <div className="flex items-center justify-between pt-2 border-t border-pink-200/70 dark:border-pink-300/[0.08] text-[11px] text-rose-500/80 dark:text-pink-200/65">
             <span>
               Today&apos;s load:{" "}
-              <strong className="text-slate-800 dark:text-slate-200">
+              <strong className="text-rose-900 dark:text-pink-100">
                 {liveStatus.todayBlocks.reduce((acc, b) => acc + b.span, 0)} hrs
               </strong>
             </span>

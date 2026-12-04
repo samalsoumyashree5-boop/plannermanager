@@ -126,13 +126,13 @@ export function SectionSelector({
   };
 
   return (
-    <section className="no-print rounded-2xl border border-slate-200/80 dark:border-white/[0.08] bg-white/90 dark:bg-white/[0.025] backdrop-blur-xl p-4 shadow-sm">
+    <section className="no-print rounded-2xl border border-pink-200/80 dark:border-pink-300/[0.12] bg-white/85 dark:bg-[#1b0c19]/75 backdrop-blur-xl p-4 shadow-sm shadow-pink-500/5">
       <div className="flex flex-col xl:flex-row xl:items-center justify-between gap-4">
         {/* Pickers */}
         <div className="flex flex-col sm:flex-row sm:items-center gap-3 flex-wrap">
           {/* Quick Search */}
           <div className="relative">
-            <Search className="w-3.5 h-3.5 text-slate-400 absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none" />
+            <Search className="w-3.5 h-3.5 text-pink-400 absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none" />
             <input
               type="text"
               value={searchQuery}
@@ -145,19 +145,19 @@ export function SectionSelector({
                 if (exact) onSelectCore(exact.id);
               }}
               placeholder="Jump to section (e.g. CS14)..."
-              className="w-full sm:w-48 pl-8 pr-3 py-2 rounded-xl border border-slate-200 dark:border-white/[0.08] bg-slate-50 dark:bg-[#0c111e] text-xs text-slate-800 dark:text-slate-100 placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-indigo-500/40"
+              className="w-full sm:w-48 pl-8 pr-3 py-2 rounded-xl border border-pink-200 dark:border-pink-300/[0.12] bg-pink-50/60 dark:bg-[#220e1f] text-xs text-rose-950 dark:text-pink-50 placeholder:text-rose-400/70 focus:outline-none focus:ring-2 focus:ring-pink-400/45"
             />
           </div>
 
           {/* Core Section Dropdown + Stepper */}
           <div className="flex items-center gap-1.5">
-            <span className="text-[11px] font-medium uppercase tracking-wider text-slate-400 mr-1 hidden md:inline">
+            <span className="text-[11px] font-medium uppercase tracking-wider text-rose-400 mr-1 hidden md:inline">
               Core
             </span>
             <button
               onClick={() => stepCore(-1)}
               title="Previous Core Section"
-              className="p-2 rounded-xl border border-slate-200 dark:border-white/[0.08] bg-slate-50 dark:bg-white/[0.04] hover:bg-slate-100 dark:hover:bg-white/[0.08] text-slate-600 dark:text-slate-300 cursor-pointer"
+              className="p-2 rounded-xl border border-pink-200 dark:border-pink-300/[0.12] bg-pink-50/70 dark:bg-white/[0.04] hover:bg-pink-100 dark:hover:bg-pink-500/15 text-rose-700 dark:text-pink-200 cursor-pointer"
             >
               <ChevronLeft className="w-3.5 h-3.5" />
             </button>
@@ -165,7 +165,7 @@ export function SectionSelector({
               aria-label="Core Section"
               value={coreSectionId}
               onChange={(e) => onSelectCore(e.target.value)}
-              className="rounded-xl border border-slate-200 dark:border-white/[0.08] bg-slate-50 dark:bg-[#0c111e] px-3 py-2 text-xs font-semibold text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-indigo-500/40 cursor-pointer"
+              className="rounded-xl border border-pink-200 dark:border-pink-300/[0.12] bg-pink-50/70 dark:bg-[#220e1f] px-3 py-2 text-xs font-semibold text-rose-950 dark:text-pink-50 focus:outline-none focus:ring-2 focus:ring-pink-400/45 cursor-pointer"
             >
               {coreGroups.map(([track, list]) => (
                 <optgroup key={track} label={TRACK_LABELS[track] ?? track}>
@@ -180,7 +180,7 @@ export function SectionSelector({
             <button
               onClick={() => stepCore(1)}
               title="Next Core Section"
-              className="p-2 rounded-xl border border-slate-200 dark:border-white/[0.08] bg-slate-50 dark:bg-white/[0.04] hover:bg-slate-100 dark:hover:bg-white/[0.08] text-slate-600 dark:text-slate-300 cursor-pointer"
+              className="p-2 rounded-xl border border-pink-200 dark:border-pink-300/[0.12] bg-pink-50/70 dark:bg-white/[0.04] hover:bg-pink-100 dark:hover:bg-pink-500/15 text-rose-700 dark:text-pink-200 cursor-pointer"
             >
               <ChevronRight className="w-3.5 h-3.5" />
             </button>
@@ -188,14 +188,14 @@ export function SectionSelector({
 
           {/* PE-3 Elective Dropdown */}
           <div className="flex items-center gap-2">
-            <span className="text-[11px] font-medium uppercase tracking-wider text-slate-400 hidden md:inline">
+            <span className="text-[11px] font-medium uppercase tracking-wider text-rose-400 hidden md:inline">
               PE-3 Elective
             </span>
             <select
               aria-label="PE-3 Elective Section"
               value={electiveSectionId}
               onChange={(e) => onSelectElective(e.target.value)}
-              className="rounded-xl border border-slate-200 dark:border-white/[0.08] bg-slate-50 dark:bg-[#0c111e] px-3 py-2 text-xs font-medium text-slate-800 dark:text-slate-100 focus:outline-none focus:ring-2 focus:ring-indigo-500/40 cursor-pointer"
+              className="rounded-xl border border-pink-200 dark:border-pink-300/[0.12] bg-pink-50/70 dark:bg-[#220e1f] px-3 py-2 text-xs font-medium text-rose-900 dark:text-pink-100 focus:outline-none focus:ring-2 focus:ring-pink-400/45 cursor-pointer"
             >
               <option value="">No Elective Merged</option>
               {electiveGroups.map(([track, list]) => (
@@ -237,19 +237,19 @@ export function SectionSelector({
             </button>
           )}
 
-          <div className="inline-flex items-center gap-1.5 rounded-xl bg-slate-100 dark:bg-white/[0.04] border border-slate-200/80 dark:border-white/[0.07] px-2.5 py-1.5 text-xs text-slate-700 dark:text-slate-300">
-            <Layers className="w-3.5 h-3.5 text-indigo-500" />
+          <div className="inline-flex items-center gap-1.5 rounded-xl bg-pink-50 dark:bg-white/[0.04] border border-pink-200/80 dark:border-pink-300/[0.1] px-2.5 py-1.5 text-xs text-rose-800 dark:text-pink-100">
+            <Layers className="w-3.5 h-3.5 text-pink-500" />
             <span className="font-semibold">{stats.totalHours}h</span>
-            <span className="text-slate-400">/wk</span>
+            <span className="text-rose-400">/wk</span>
           </div>
 
-          <div className="inline-flex items-center gap-1.5 rounded-xl bg-slate-100 dark:bg-white/[0.04] border border-slate-200/80 dark:border-white/[0.07] px-2.5 py-1.5 text-xs text-slate-700 dark:text-slate-300">
-            <BookOpen className="w-3.5 h-3.5 text-cyan-500" />
+          <div className="inline-flex items-center gap-1.5 rounded-xl bg-pink-50 dark:bg-white/[0.04] border border-pink-200/80 dark:border-pink-300/[0.1] px-2.5 py-1.5 text-xs text-rose-800 dark:text-pink-100">
+            <BookOpen className="w-3.5 h-3.5 text-fuchsia-500" />
             <span>{stats.lectureHours}h Lec</span>
           </div>
 
-          <div className="inline-flex items-center gap-1.5 rounded-xl bg-slate-100 dark:bg-white/[0.04] border border-slate-200/80 dark:border-white/[0.07] px-2.5 py-1.5 text-xs text-slate-700 dark:text-slate-300">
-            <FlaskConical className="w-3.5 h-3.5 text-emerald-500" />
+          <div className="inline-flex items-center gap-1.5 rounded-xl bg-pink-50 dark:bg-white/[0.04] border border-pink-200/80 dark:border-pink-300/[0.1] px-2.5 py-1.5 text-xs text-rose-800 dark:text-pink-100">
+            <FlaskConical className="w-3.5 h-3.5 text-rose-500" />
             <span>{stats.labHours}h Lab</span>
           </div>
 
@@ -257,8 +257,8 @@ export function SectionSelector({
             onClick={onToggleP10}
             className={`inline-flex items-center gap-1 rounded-xl px-2.5 py-1.5 text-xs font-medium border transition-colors cursor-pointer ${
               showP10
-                ? "bg-indigo-500/15 border-indigo-500/35 text-indigo-600 dark:text-indigo-300"
-                : "bg-slate-100 dark:bg-white/[0.04] border-slate-200/80 dark:border-white/[0.07] text-slate-500 dark:text-slate-400 hover:text-slate-800 dark:hover:text-slate-200"
+                ? "bg-pink-500/20 border-pink-400/50 text-pink-700 dark:text-pink-200"
+                : "bg-pink-50 dark:bg-white/[0.04] border-pink-200/80 dark:border-pink-300/[0.1] text-rose-600/80 dark:text-pink-200/70 hover:text-rose-900 dark:hover:text-pink-50"
             }`}
             title="Toggle 5:00 PM - 6:00 PM slot (P10)"
           >

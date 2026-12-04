@@ -29,7 +29,7 @@ export default function RootLayout({
       className={`${geistSans.variable} ${geistMono.variable} dark h-full antialiased`}
       suppressHydrationWarning
     >
-      <body className="min-h-full flex flex-col selection:bg-indigo-500/30 selection:text-indigo-200">
+      <body className="min-h-full flex flex-col selection:bg-pink-400/30 selection:text-pink-900 dark:selection:text-pink-100">
         {children}
       </body>
     </html>

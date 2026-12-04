@@ -85,19 +85,19 @@ export function WeekGridView({
 
   return (
     <div className="space-y-4">
-      <div className="rounded-2xl border border-slate-200/80 dark:border-white/[0.08] bg-white/90 dark:bg-white/[0.02] backdrop-blur-xl shadow-sm overflow-hidden">
-        <div className="px-4 py-3 border-b border-slate-200/70 dark:border-white/[0.06] flex items-center justify-between flex-wrap gap-2">
+      <div className="rounded-2xl border border-pink-200/80 dark:border-pink-300/[0.12] bg-white/85 dark:bg-[#1b0c19]/75 backdrop-blur-xl shadow-sm shadow-pink-500/5 overflow-hidden">
+        <div className="px-4 py-3 border-b border-pink-200/70 dark:border-pink-300/[0.08] flex items-center justify-between flex-wrap gap-2">
           <div className="flex items-center gap-2">
-            <h2 className="text-sm font-semibold text-slate-900 dark:text-white">
+            <h2 className="text-sm font-semibold text-rose-950 dark:text-pink-50">
               Weekly Day × Period Matrix
             </h2>
-            <span className="text-[11px] text-slate-400">
+            <span className="text-[11px] text-rose-400">
               · Click any slot to edit or add a class
             </span>
           </div>
-          <div className="flex items-center gap-3 text-[11px] text-slate-500 dark:text-slate-400">
+          <div className="flex items-center gap-3 text-[11px] text-rose-600/80 dark:text-pink-200/75">
             <span className="inline-flex items-center gap-1.5">
-              <span className="w-2 h-2 rounded-full bg-emerald-500" />
+              <span className="w-2 h-2 rounded-full bg-pink-500" />
               Live / Today
             </span>
             <span className="inline-flex items-center gap-1.5">
@@ -115,7 +115,7 @@ export function WeekGridView({
           <table className="w-full min-w-[980px] border-separate border-spacing-1.5 table-fixed">
             <thead>
               <tr>
-                <th className="w-[116px] text-left px-3 py-2 text-[11px] font-semibold uppercase tracking-wider text-slate-400">
+                <th className="w-[116px] text-left px-3 py-2 text-[11px] font-semibold uppercase tracking-wider text-rose-400">
                   Day
                 </th>
                 {visiblePeriods.map((p) => {
@@ -126,17 +126,17 @@ export function WeekGridView({
                       key={p.id}
                       className={`px-2 py-2 rounded-xl text-center transition-colors ${
                         isCurrentP
-                          ? "bg-indigo-500/15 border border-indigo-500/35 text-indigo-600 dark:text-indigo-300"
-                          : "bg-slate-50/80 dark:bg-white/[0.025] border border-slate-200/60 dark:border-white/[0.05] text-slate-600 dark:text-slate-300"
+                          ? "bg-pink-500/20 border border-pink-400/50 text-pink-700 dark:text-pink-200"
+                          : "bg-pink-50/70 dark:bg-white/[0.03] border border-pink-200/60 dark:border-pink-300/[0.08] text-rose-700 dark:text-pink-200"
                       }`}
                     >
                       <div className="flex items-center justify-center gap-1 text-xs font-semibold">
                         <span>{p.label}</span>
                         {isCurrentP && (
-                          <span className="w-1.5 h-1.5 rounded-full bg-indigo-500 animate-ping" />
+                          <span className="w-1.5 h-1.5 rounded-full bg-pink-500 animate-ping" />
                         )}
                       </div>
-                      <div className="text-[10px] font-mono text-slate-400 dark:text-slate-400 mt-0.5 leading-tight">
+                      <div className="text-[10px] font-mono text-rose-400 dark:text-pink-300/70 mt-0.5 leading-tight">
                         {startStr.replace(" AM", "a").replace(" PM", "p")}–
                         {endStr.replace(" AM", "a").replace(" PM", "p")}
                       </div>
@@ -156,16 +156,16 @@ export function WeekGridView({
                       title={`Open ${day} Timeline`}
                       className={`px-3 py-2.5 rounded-xl border transition-all cursor-pointer align-middle ${
                         isToday
-                          ? "bg-emerald-500/10 border-emerald-500/35 dark:bg-emerald-500/10"
-                          : "bg-slate-50/80 dark:bg-white/[0.025] border-slate-200/70 dark:border-white/[0.06] hover:border-indigo-500/40"
+                          ? "bg-pink-500/15 border-pink-400/50 dark:bg-pink-500/15"
+                          : "bg-pink-50/60 dark:bg-white/[0.03] border-pink-200/70 dark:border-pink-300/[0.08] hover:border-pink-400/50"
                       }`}
                     >
                       <div className="flex items-center justify-between gap-1">
                         <span
                           className={`text-xs font-semibold ${
                             isToday
-                              ? "text-emerald-700 dark:text-emerald-300"
-                              : "text-slate-800 dark:text-slate-100"
+                              ? "text-pink-700 dark:text-pink-200"
+                              : "text-rose-950 dark:text-pink-50"
                           }`}
                         >
                           {day.slice(0, 3)}
@@ -174,12 +174,12 @@ export function WeekGridView({
                           </span>
                         </span>
                         {isToday && (
-                          <span className="text-[9px] font-bold uppercase px-1.5 py-0.5 rounded bg-emerald-500 text-white">
+                          <span className="text-[9px] font-bold uppercase px-1.5 py-0.5 rounded bg-gradient-to-r from-pink-500 to-rose-500 text-white">
                             Now
                           </span>
                         )}
                       </div>
-                      <div className="text-[10px] font-mono text-slate-400 mt-0.5">
+                      <div className="text-[10px] font-mono text-rose-400 mt-0.5">
                         {totalHrs} hrs
                       </div>
                     </td>
@@ -200,11 +200,11 @@ export function WeekGridView({
                             onClick={() => onEditCell(day, block)}
                             className={`group h-[74px] rounded-xl border border-dashed transition-all cursor-pointer align-middle text-center ${
                               isLiveCell
-                                ? "border-indigo-400/50 bg-indigo-500/[0.06]"
-                                : "border-slate-200/80 dark:border-white/[0.06] hover:border-indigo-500/40 hover:bg-indigo-500/[0.04]"
+                                ? "border-pink-400/60 bg-pink-500/[0.08]"
+                                : "border-pink-200/80 dark:border-pink-300/[0.1] hover:border-pink-400/60 hover:bg-pink-500/[0.05]"
                             }`}
                           >
-                            <div className="opacity-0 group-hover:opacity-100 transition-opacity inline-flex items-center justify-center gap-1 text-[11px] font-medium text-indigo-500 dark:text-indigo-300">
+                            <div className="opacity-0 group-hover:opacity-100 transition-opacity inline-flex items-center justify-center gap-1 text-[11px] font-medium text-pink-600 dark:text-pink-300">
                               <Plus className="w-3.5 h-3.5" />
                               <span>Add</span>
                             </div>
@@ -227,11 +227,11 @@ export function WeekGridView({
                             block.hasClash
                               ? "bg-rose-500/15 border-rose-500/50 ring-1 ring-rose-500/30"
                               : primary.entry.cancelled
-                                ? "bg-slate-100/70 dark:bg-white/[0.02] border-slate-200 dark:border-white/[0.06] opacity-55"
-                                : `${meta.accentBg} ${meta.accentBorder} hover:brightness-110 shadow-sm ${meta.glowColor}`
+                                ? "bg-pink-50/60 dark:bg-white/[0.02] border-pink-200 dark:border-white/[0.06] opacity-55"
+                                : `${meta.accentBg} ${meta.accentBorder} hover:brightness-105 shadow-sm ${meta.glowColor}`
                           } ${
                             isLiveCell
-                              ? "ring-2 ring-indigo-500 dark:ring-cyan-400 shadow-md"
+                              ? "ring-2 ring-pink-500 dark:ring-pink-400 shadow-md"
                               : ""
                           }`}
                         >
@@ -329,8 +329,8 @@ export function WeekGridView({
 
       {/* Subject Legend & Hours Breakdown */}
       {subjectSummary.length > 0 && (
-        <div className="rounded-2xl border border-slate-200/80 dark:border-white/[0.08] bg-white/90 dark:bg-white/[0.02] backdrop-blur-xl px-4 py-3 flex items-center gap-2 flex-wrap">
-          <span className="text-[11px] font-semibold uppercase tracking-wider text-slate-400 mr-1">
+        <div className="rounded-2xl border border-pink-200/80 dark:border-pink-300/[0.12] bg-white/85 dark:bg-[#1b0c19]/75 backdrop-blur-xl px-4 py-3 flex items-center gap-2 flex-wrap">
+          <span className="text-[11px] font-semibold uppercase tracking-wider text-rose-400 mr-1">
             Subjects:
           </span>
           {subjectSummary.map(([code, info]) => {

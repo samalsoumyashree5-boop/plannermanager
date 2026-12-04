@@ -22,6 +22,7 @@ import { DayTimelineView } from "./DayTimelineView";
 import { ToolsView } from "./ToolsView";
 import { EditPeriodModal } from "./EditPeriodModal";
 import { ImportExportModal } from "./ImportExportModal";
+import { CuteBowBackground } from "./CuteBowBackground";
 
 const DEFAULT_DATASET = defaultDataJson as unknown as TimetableDataset;
 const STORAGE_DATASET_KEY = "chronos6_dataset_v1";
@@ -247,12 +248,8 @@ export function TimetableManager() {
   };
 
   return (
-    <div className="min-h-screen flex flex-col bg-[#f5f7fb] dark:bg-[#060911] relative overflow-x-hidden">
-      {/* Subtle Ambient Background Orbs */}
-      <div className="pointer-events-none fixed inset-0 overflow-hidden z-0">
-        <div className="absolute -top-40 -left-32 w-[480px] h-[480px] rounded-full bg-indigo-500/[0.09] dark:bg-indigo-500/[0.12] blur-3xl" />
-        <div className="absolute top-1/3 -right-40 w-[420px] h-[420px] rounded-full bg-cyan-500/[0.08] dark:bg-cyan-500/[0.08] blur-3xl" />
-      </div>
+    <div className="min-h-screen flex flex-col bg-[#fff5f8] dark:bg-[#120811] relative overflow-x-hidden">
+      <CuteBowBackground />
 
       <HeaderBar
         activeTab={activeTab}
@@ -345,7 +342,7 @@ export function TimetableManager() {
         )}
       </main>
 
-      <footer className="no-print relative z-10 border-t border-slate-200/70 dark:border-white/[0.06] py-3 px-4 sm:px-6 text-center text-[11px] text-slate-400">
+      <footer className="no-print relative z-10 border-t border-pink-200/70 dark:border-pink-300/[0.08] py-3 px-4 sm:px-6 text-center text-[11px] text-rose-400 dark:text-pink-300/60">
         Chronos 6 · Loaded {dataset.sections.length} sections from{" "}
         <span className="font-mono">{dataset.sourceFile}</span> · Click any
         period cell to customize &amp; auto-save locally.

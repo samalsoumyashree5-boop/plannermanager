@@ -82,14 +82,14 @@ export function ToolsView({
   return (
     <div className="grid grid-cols-1 lg:grid-cols-12 gap-5">
       {/* Left: Free Room Finder */}
-      <div className="lg:col-span-6 rounded-2xl border border-slate-200/80 dark:border-white/[0.08] bg-white/90 dark:bg-white/[0.02] backdrop-blur-xl p-5 shadow-sm flex flex-col gap-4">
+      <div className="lg:col-span-6 rounded-2xl border border-pink-200/80 dark:border-pink-300/[0.12] bg-white/85 dark:bg-[#1b0c19]/75 backdrop-blur-xl p-5 shadow-sm shadow-pink-500/5 flex flex-col gap-4">
         <div className="flex items-start justify-between gap-3">
           <div>
-            <h2 className="text-base font-semibold text-slate-900 dark:text-white flex items-center gap-2">
-              <DoorOpen className="w-4 h-4 text-emerald-500" />
+            <h2 className="text-base font-semibold text-rose-950 dark:text-pink-50 flex items-center gap-2">
+              <DoorOpen className="w-4 h-4 text-pink-500" />
               Free Room Finder
             </h2>
-            <p className="text-xs text-slate-500 dark:text-slate-400 mt-0.5">
+            <p className="text-xs text-rose-500/80 dark:text-pink-200/70 mt-0.5">
               Cross-checks all {dataset.sections.length} sections to find empty
               classrooms in Campus 25.
             </p>
@@ -100,7 +100,7 @@ export function ToolsView({
                 setRoomDay(liveStatus.day!);
                 setRoomPeriod(liveStatus.currentPeriod!.id);
               }}
-              className="text-[11px] font-medium px-2.5 py-1 rounded-lg bg-indigo-500/15 text-indigo-600 dark:text-indigo-300 border border-indigo-500/30 hover:bg-indigo-500/25 cursor-pointer"
+              className="text-[11px] font-medium px-2.5 py-1 rounded-lg bg-pink-500/15 text-pink-600 dark:text-pink-200 border border-pink-400/35 hover:bg-pink-500/25 cursor-pointer"
             >
               Jump to Now
             </button>
@@ -112,7 +112,7 @@ export function ToolsView({
             aria-label="Room Day"
             value={roomDay}
             onChange={(e) => setRoomDay(e.target.value as DayName)}
-            className="rounded-xl border border-slate-200 dark:border-white/[0.08] bg-slate-50 dark:bg-[#0c111e] px-3 py-2 text-xs text-slate-800 dark:text-slate-100"
+            className="rounded-xl border border-pink-200 dark:border-pink-300/[0.12] bg-pink-50/60 dark:bg-[#220e1f] px-3 py-2 text-xs text-rose-950 dark:text-pink-50"
           >
             {DAYS_ORDER.map((d) => (
               <option key={d} value={d}>
@@ -125,7 +125,7 @@ export function ToolsView({
             aria-label="Room Period"
             value={roomPeriod}
             onChange={(e) => setRoomPeriod(Number(e.target.value))}
-            className="rounded-xl border border-slate-200 dark:border-white/[0.08] bg-slate-50 dark:bg-[#0c111e] px-3 py-2 text-xs text-slate-800 dark:text-slate-100"
+            className="rounded-xl border border-pink-200 dark:border-pink-300/[0.12] bg-pink-50/60 dark:bg-[#220e1f] px-3 py-2 text-xs text-rose-950 dark:text-pink-50"
           >
             {dataset.periods.map((p) => (
               <option key={p.id} value={p.id}>
@@ -135,13 +135,13 @@ export function ToolsView({
           </select>
 
           <div className="col-span-2 sm:col-span-1 relative">
-            <Search className="w-3.5 h-3.5 text-slate-400 absolute left-3 top-1/2 -translate-y-1/2" />
+            <Search className="w-3.5 h-3.5 text-pink-400 absolute left-3 top-1/2 -translate-y-1/2" />
             <input
               type="text"
               value={roomFilter}
               onChange={(e) => setRoomFilter(e.target.value)}
               placeholder="Filter (e.g. A2)"
-              className="w-full pl-8 pr-3 py-2 rounded-xl border border-slate-200 dark:border-white/[0.08] bg-slate-50 dark:bg-[#0c111e] text-xs text-slate-800 dark:text-slate-100"
+              className="w-full pl-8 pr-3 py-2 rounded-xl border border-pink-200 dark:border-pink-300/[0.12] bg-pink-50/60 dark:bg-[#220e1f] text-xs text-rose-950 dark:text-pink-50"
             />
           </div>
         </div>
@@ -151,17 +151,17 @@ export function ToolsView({
             <span className="text-emerald-600 dark:text-emerald-400 font-semibold">
               {filteredFreeRooms.length} free rooms
             </span>
-            <span className="text-slate-400">·</span>
-            <span className="text-slate-500 dark:text-slate-400">
+            <span className="text-rose-300">·</span>
+            <span className="text-rose-500/80 dark:text-pink-200/70">
               {availability.occupied.length} occupied
             </span>
           </div>
-          <label className="inline-flex items-center gap-1.5 text-slate-600 dark:text-slate-300 cursor-pointer">
+          <label className="inline-flex items-center gap-1.5 text-rose-700 dark:text-pink-200 cursor-pointer">
             <input
               type="checkbox"
               checked={onlyClassrooms}
               onChange={(e) => setOnlyClassrooms(e.target.checked)}
-              className="rounded border-slate-300 text-indigo-500"
+              className="rounded border-pink-300 accent-pink-500"
             />
             <span>Hide Labs (L)</span>
           </label>
@@ -178,7 +178,7 @@ export function ToolsView({
             </div>
           ))}
           {filteredFreeRooms.length === 0 && (
-            <div className="col-span-full py-8 text-center text-xs text-slate-400">
+            <div className="col-span-full py-8 text-center text-xs text-rose-400">
               No matching free rooms for this slot.
             </div>
           )}
@@ -186,15 +186,15 @@ export function ToolsView({
       </div>
 
       {/* Right: Zero-Clash Elective Compatibility */}
-      <div className="lg:col-span-6 rounded-2xl border border-slate-200/80 dark:border-white/[0.08] bg-white/90 dark:bg-white/[0.02] backdrop-blur-xl p-5 shadow-sm flex flex-col gap-4">
+      <div className="lg:col-span-6 rounded-2xl border border-pink-200/80 dark:border-pink-300/[0.12] bg-white/85 dark:bg-[#1b0c19]/75 backdrop-blur-xl p-5 shadow-sm shadow-pink-500/5 flex flex-col gap-4">
         <div>
-          <h2 className="text-base font-semibold text-slate-900 dark:text-white flex items-center gap-2">
-            <Sparkles className="w-4 h-4 text-indigo-500" />
+          <h2 className="text-base font-semibold text-rose-950 dark:text-pink-50 flex items-center gap-2">
+            <Sparkles className="w-4 h-4 text-pink-500" />
             PE-3 Elective Clash Checker
           </h2>
-          <p className="text-xs text-slate-500 dark:text-slate-400 mt-0.5">
+          <p className="text-xs text-rose-500/80 dark:text-pink-200/70 mt-0.5">
             Compatibility for{" "}
-            <strong className="text-slate-800 dark:text-slate-200">
+            <strong className="text-rose-900 dark:text-pink-100">
               {coreSection?.id ?? "No Core Selected"}
             </strong>{" "}
             across all {compatibility.length} elective groups.
@@ -206,7 +206,7 @@ export function ToolsView({
             aria-label="Filter Elective Track"
             value={elecTrackFilter}
             onChange={(e) => setElecTrackFilter(e.target.value)}
-            className="rounded-xl border border-slate-200 dark:border-white/[0.08] bg-slate-50 dark:bg-[#0c111e] px-3 py-2 text-xs text-slate-800 dark:text-slate-100"
+            className="rounded-xl border border-pink-200 dark:border-pink-300/[0.12] bg-pink-50/60 dark:bg-[#220e1f] px-3 py-2 text-xs text-rose-950 dark:text-pink-50"
           >
             <option value="ALL">All PE-3 Electives</option>
             {electiveTracks.map((t) => (
@@ -216,12 +216,12 @@ export function ToolsView({
             ))}
           </select>
 
-          <label className="inline-flex items-center gap-1.5 text-xs text-slate-600 dark:text-slate-300 cursor-pointer">
+          <label className="inline-flex items-center gap-1.5 text-xs text-rose-700 dark:text-pink-200 cursor-pointer">
             <input
               type="checkbox"
               checked={onlyZeroClash}
               onChange={(e) => setOnlyZeroClash(e.target.checked)}
-              className="rounded border-slate-300 text-indigo-500"
+              className="rounded border-pink-300 accent-pink-500"
             />
             <span>Zero-Clash Only</span>
           </label>
@@ -235,16 +235,16 @@ export function ToolsView({
                 key={section.id}
                 className={`flex items-center justify-between gap-3 rounded-xl border p-3 transition-all ${
                   isSelected
-                    ? "border-indigo-500 bg-indigo-500/10"
-                    : "border-slate-200/80 dark:border-white/[0.06] bg-slate-50/70 dark:bg-white/[0.02]"
+                    ? "border-pink-500 bg-pink-500/15"
+                    : "border-pink-200/80 dark:border-pink-300/[0.08] bg-pink-50/50 dark:bg-white/[0.03]"
                 }`}
               >
                 <div className="min-w-0">
                   <div className="flex items-center gap-2">
-                    <span className="text-xs font-bold text-slate-900 dark:text-white">
+                    <span className="text-xs font-bold text-rose-950 dark:text-pink-50">
                       {section.id}
                     </span>
-                    <span className="text-[11px] text-slate-500 dark:text-slate-400 truncate">
+                    <span className="text-[11px] text-rose-500/80 dark:text-pink-200/70 truncate">
                       {TRACK_LABELS[section.track] ?? section.track}
                     </span>
                   </div>
@@ -272,8 +272,8 @@ export function ToolsView({
                   }
                   className={`shrink-0 px-3 py-1.5 rounded-lg text-xs font-medium transition-colors cursor-pointer ${
                     isSelected
-                      ? "bg-indigo-500 text-white"
-                      : "bg-white dark:bg-white/[0.08] border border-slate-200 dark:border-white/[0.1] text-slate-700 dark:text-slate-200 hover:bg-indigo-500 hover:text-white hover:border-indigo-500"
+                      ? "bg-gradient-to-r from-pink-500 to-rose-500 text-white"
+                      : "bg-white dark:bg-white/[0.08] border border-pink-200 dark:border-pink-300/[0.15] text-rose-700 dark:text-pink-100 hover:bg-pink-500 hover:text-white hover:border-pink-500"
                   }`}
                 >
                   {isSelected ? "Active" : "Apply"}

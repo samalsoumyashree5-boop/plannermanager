@@ -134,8 +134,8 @@ export function DayTimelineView({
               onClick={() => onSelectDay(day)}
               className={`flex items-center gap-2.5 px-4 py-2.5 rounded-2xl border text-xs font-semibold whitespace-nowrap transition-all cursor-pointer ${
                 active
-                  ? "bg-indigo-500 text-white border-indigo-500 shadow-md shadow-indigo-500/20"
-                  : "bg-white/90 dark:bg-white/[0.03] border-slate-200/80 dark:border-white/[0.08] text-slate-700 dark:text-slate-300 hover:border-indigo-500/40"
+                  ? "bg-gradient-to-r from-pink-500 to-rose-500 text-white border-pink-500 shadow-md shadow-pink-500/25"
+                  : "bg-white/85 dark:bg-[#1b0c19]/75 border-pink-200/80 dark:border-pink-300/[0.12] text-rose-800 dark:text-pink-100 hover:border-pink-400/50"
               }`}
             >
               <span>{day}</span>
@@ -143,8 +143,8 @@ export function DayTimelineView({
                 <span
                   className={`text-[10px] px-1.5 py-0.5 rounded-full font-bold uppercase ${
                     active
-                      ? "bg-white/20 text-white"
-                      : "bg-emerald-500/15 text-emerald-600 dark:text-emerald-300"
+                      ? "bg-white/25 text-white"
+                      : "bg-pink-500/15 text-pink-600 dark:text-pink-200"
                   }`}
                 >
                   Today
@@ -152,7 +152,7 @@ export function DayTimelineView({
               )}
               <span
                 className={`font-mono text-[11px] ${
-                  active ? "text-indigo-100" : "text-slate-400"
+                  active ? "text-pink-100" : "text-rose-400"
                 }`}
               >
                 {hrs}h
@@ -163,25 +163,25 @@ export function DayTimelineView({
       </div>
 
       {/* Vertical Timeline */}
-      <div className="rounded-2xl border border-slate-200/80 dark:border-white/[0.08] bg-white/90 dark:bg-white/[0.02] backdrop-blur-xl p-4 sm:p-6 shadow-sm">
+      <div className="rounded-2xl border border-pink-200/80 dark:border-pink-300/[0.12] bg-white/85 dark:bg-[#1b0c19]/75 backdrop-blur-xl p-4 sm:p-6 shadow-sm shadow-pink-500/5">
         <div className="flex items-center justify-between mb-5">
           <div>
-            <h2 className="text-base font-semibold text-slate-900 dark:text-white flex items-center gap-2">
+            <h2 className="text-base font-semibold text-rose-950 dark:text-pink-50 flex items-center gap-2">
               {selectedDay} Schedule
               {isSelectedToday && (
-                <span className="inline-flex items-center gap-1 rounded-full bg-emerald-500/15 border border-emerald-500/30 px-2 py-0.5 text-[11px] font-medium text-emerald-600 dark:text-emerald-300">
+                <span className="inline-flex items-center gap-1 rounded-full bg-pink-500/15 border border-pink-500/30 px-2 py-0.5 text-[11px] font-medium text-pink-600 dark:text-pink-200">
                   Live Today
                 </span>
               )}
             </h2>
-            <p className="text-xs text-slate-500 dark:text-slate-400 mt-0.5">
+            <p className="text-xs text-rose-500/80 dark:text-pink-200/70 mt-0.5">
               Period-by-period timeline from 8:00 AM to{" "}
               {showP10 ? "6:00 PM" : "5:00 PM"}
             </p>
           </div>
         </div>
 
-        <div className="relative space-y-3 before:absolute before:left-[68px] sm:before:left-[88px] before:top-3 before:bottom-3 before:w-px before:bg-slate-200 dark:before:bg-white/[0.08]">
+        <div className="relative space-y-3 before:absolute before:left-[68px] sm:before:left-[88px] before:top-3 before:bottom-3 before:w-px before:bg-pink-200 dark:before:bg-pink-300/[0.12]">
           {timelineItems.map((item) => {
             const startP = visiblePeriods.find((p) => p.id === item.startPeriod)!;
             const endP = visiblePeriods.find((p) => p.id === item.endPeriod)!;
@@ -201,20 +201,20 @@ export function DayTimelineView({
                   className="relative flex items-stretch gap-3 sm:gap-5"
                 >
                   <div className="w-[58px] sm:w-[76px] shrink-0 text-right pt-2.5">
-                    <div className="font-mono text-[11px] font-medium text-slate-400">
+                    <div className="font-mono text-[11px] font-medium text-rose-400">
                       {startTime}
                     </div>
-                    <div className="font-mono text-[10px] text-slate-400/70">
+                    <div className="font-mono text-[10px] text-rose-400/70">
                       {startP.label}
                       {item.span > 1 ? `–${endP.label}` : ""}
                     </div>
                   </div>
 
                   <div
-                    className={`relative z-10 mt-3.5 w-2.5 h-2.5 rounded-full shrink-0 ring-4 ring-white dark:ring-[#060911] ${
+                    className={`relative z-10 mt-3.5 w-2.5 h-2.5 rounded-full shrink-0 ring-4 ring-[#fff5f8] dark:ring-[#120811] ${
                       isLiveNow
-                        ? "bg-indigo-500 animate-pulse"
-                        : "bg-slate-300 dark:bg-slate-700"
+                        ? "bg-pink-500 animate-pulse"
+                        : "bg-pink-200 dark:bg-pink-900"
                     }`}
                   />
 
@@ -228,18 +228,18 @@ export function DayTimelineView({
                     }
                     className={`flex-1 flex items-center justify-between gap-3 rounded-xl border border-dashed px-4 py-2.5 text-left transition-all cursor-pointer group ${
                       isLiveNow
-                        ? "border-indigo-500/40 bg-indigo-500/[0.05]"
-                        : "border-slate-200 dark:border-white/[0.07] hover:border-indigo-500/40 hover:bg-indigo-500/[0.03]"
+                        ? "border-pink-400/60 bg-pink-500/[0.08]"
+                        : "border-pink-200/80 dark:border-pink-300/[0.12] hover:border-pink-400/60 hover:bg-pink-500/[0.05]"
                     }`}
                   >
-                    <div className="flex items-center gap-2.5 text-xs text-slate-500 dark:text-slate-400">
-                      <Coffee className="w-3.5 h-3.5 text-amber-500/80" />
+                    <div className="flex items-center gap-2.5 text-xs text-rose-600/80 dark:text-pink-200/70">
+                      <Coffee className="w-3.5 h-3.5 text-pink-400" />
                       <span>
                         Free Window ({item.span} hr{item.span > 1 ? "s" : ""} ·{" "}
                         {startTime} – {endTime})
                       </span>
                     </div>
-                    <span className="opacity-0 group-hover:opacity-100 inline-flex items-center gap-1 text-[11px] font-medium text-indigo-500 dark:text-indigo-300 transition-opacity">
+                    <span className="opacity-0 group-hover:opacity-100 inline-flex items-center gap-1 text-[11px] font-medium text-pink-600 dark:text-pink-300 transition-opacity">
                       <Plus className="w-3.5 h-3.5" />
                       Add Class
                     </span>
@@ -260,18 +260,18 @@ export function DayTimelineView({
                 className="relative flex items-stretch gap-3 sm:gap-5"
               >
                 <div className="w-[58px] sm:w-[76px] shrink-0 text-right pt-3">
-                  <div className="font-mono text-xs font-semibold text-slate-800 dark:text-slate-200">
+                  <div className="font-mono text-xs font-semibold text-rose-900 dark:text-pink-100">
                     {startTime}
                   </div>
-                  <div className="font-mono text-[10px] text-slate-400">
+                  <div className="font-mono text-[10px] text-rose-400">
                     {startP.label}
                     {item.span > 1 ? `–${endP.label}` : ""}
                   </div>
                 </div>
 
                 <div
-                  className={`relative z-10 mt-4 w-2.5 h-2.5 rounded-full shrink-0 ring-4 ring-white dark:ring-[#060911] ${
-                    isLiveNow ? "bg-emerald-400 animate-ping" : meta.dotColor
+                  className={`relative z-10 mt-4 w-2.5 h-2.5 rounded-full shrink-0 ring-4 ring-[#fff5f8] dark:ring-[#120811] ${
+                    isLiveNow ? "bg-pink-400 animate-ping" : meta.dotColor
                   }`}
                 />
 
@@ -281,11 +281,11 @@ export function DayTimelineView({
                     item.block.hasClash
                       ? "bg-rose-500/15 border-rose-500/50"
                       : primary.entry.cancelled
-                        ? "bg-slate-100/70 dark:bg-white/[0.02] border-slate-200 dark:border-white/[0.06] opacity-60"
+                        ? "bg-pink-50/60 dark:bg-white/[0.02] border-pink-200 dark:border-white/[0.06] opacity-60"
                         : `${meta.accentBg} ${meta.accentBorder} hover:brightness-105`
                   } ${
                     isLiveNow
-                      ? "ring-2 ring-indigo-500 dark:ring-cyan-400 shadow-lg"
+                      ? "ring-2 ring-pink-500 dark:ring-pink-400 shadow-lg"
                       : ""
                   }`}
                 >
@@ -301,7 +301,7 @@ export function DayTimelineView({
                         >
                           {primary.entry.subject}
                         </span>
-                        <span className="text-sm font-medium text-slate-800 dark:text-slate-100">
+                        <span className="text-sm font-medium text-rose-950 dark:text-pink-50">
                           {meta.name}
                         </span>
                         {primary.entry.type === "lab" && (
@@ -311,7 +311,7 @@ export function DayTimelineView({
                           </span>
                         )}
                         {isLiveNow && (
-                          <span className="inline-flex items-center gap-1 rounded-full bg-indigo-500 text-white px-2 py-0.5 text-[10px] font-bold uppercase">
+                          <span className="inline-flex items-center gap-1 rounded-full bg-gradient-to-r from-pink-500 to-rose-500 text-white px-2 py-0.5 text-[10px] font-bold uppercase">
                             Now · {Math.round(liveStatus.currentProgressPct)}%
                           </span>
                         )}
