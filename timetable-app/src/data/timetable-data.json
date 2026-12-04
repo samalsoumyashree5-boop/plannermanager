@@ -1,0 +1,8168 @@
+{
+  "sourceFile": "6th Sem timetable.xlsx",
+  "sheetName": "Section(core and elctive)",
+  "generatedAt": "2026-12-04T04:51:28.179Z",
+  "periods": [
+    {
+      "id": 1,
+      "label": "P1",
+      "start": "08:00",
+      "end": "09:00",
+      "display": "8:00 AM - 9:00 AM"
+    },
+    {
+      "id": 2,
+      "label": "P2",
+      "start": "09:00",
+      "end": "10:00",
+      "display": "9:00 AM - 10:00 AM"
+    },
+    {
+      "id": 3,
+      "label": "P3",
+      "start": "10:00",
+      "end": "11:00",
+      "display": "10:00 AM - 11:00 AM"
+    },
+    {
+      "id": 4,
+      "label": "P4",
+      "start": "11:00",
+      "end": "12:00",
+      "display": "11:00 AM - 12:00 PM"
+    },
+    {
+      "id": 5,
+      "label": "P5",
+      "start": "12:00",
+      "end": "13:00",
+      "display": "12:00 PM - 1:00 PM"
+    },
+    {
+      "id": 6,
+      "label": "P6",
+      "start": "13:00",
+      "end": "14:00",
+      "display": "1:00 PM - 2:00 PM"
+    },
+    {
+      "id": 7,
+      "label": "P7",
+      "start": "14:00",
+      "end": "15:00",
+      "display": "2:00 PM - 3:00 PM"
+    },
+    {
+      "id": 8,
+      "label": "P8",
+      "start": "15:00",
+      "end": "16:00",
+      "display": "3:00 PM - 4:00 PM"
+    },
+    {
+      "id": 9,
+      "label": "P9",
+      "start": "16:00",
+      "end": "17:00",
+      "display": "4:00 PM - 5:00 PM"
+    },
+    {
+      "id": 10,
+      "label": "P10",
+      "start": "17:00",
+      "end": "18:00",
+      "display": "5:00 PM - 6:00 PM"
+    }
+  ],
+  "daysOfWeek": [
+    "Monday",
+    "Tuesday",
+    "Wednesday",
+    "Thursday",
+    "Friday"
+  ],
+  "sections": [
+    {
+      "id": "CS1",
+      "semester": "Sem 6",
+      "track": "CS-S6",
+      "category": "core",
+      "courseGroupInfo": "5 course group(s)",
+      "days": {
+        "Monday": {
+          "3": {
+            "subject": "ML",
+            "room": "C25-A207",
+            "type": "lab"
+          },
+          "4": {
+            "subject": "AI",
+            "room": "C25-A207",
+            "type": "lecture"
+          },
+          "5": {
+            "subject": "UHV",
+            "room": "C25-A207",
+            "type": "lecture"
+          }
+        },
+        "Tuesday": {
+          "8": {
+            "subject": "AIL",
+            "room": "C25-A112(L)",
+            "type": "lab"
+          },
+          "9": {
+            "subject": "AIL",
+            "room": "C25-A112(L)",
+            "type": "lab"
+          }
+        },
+        "Wednesday": {
+          "3": {
+            "subject": "AI",
+            "room": "C25-A116",
+            "type": "lecture"
+          },
+          "4": {
+            "subject": "ML",
+            "room": "C25-A116",
+            "type": "lab"
+          },
+          "5": {
+            "subject": "UHV",
+            "room": "C25-A116",
+            "type": "lecture"
+          }
+        },
+        "Thursday": {
+          "1": {
+            "subject": "ADL",
+            "room": "C25-B302(L)",
+            "type": "lab"
+          },
+          "2": {
+            "subject": "ADL",
+            "room": "C25-B302(L)",
+            "type": "lab"
+          },
+          "3": {
+            "subject": "ADL",
+            "room": "C25-B302(L)",
+            "type": "lab"
+          },
+          "4": {
+            "subject": "ML",
+            "room": "C25-B019",
+            "type": "lab"
+          },
+          "5": {
+            "subject": "AI",
+            "room": "C25-B019",
+            "type": "lecture"
+          }
+        },
+        "Friday": {
+          "4": {
+            "subject": "UHV",
+            "room": "C25-B006",
+            "type": "lecture"
+          },
+          "5": {
+            "subject": "ML",
+            "room": "C25-B006",
+            "type": "lab"
+          }
+        }
+      }
+    },
+    {
+      "id": "CS2",
+      "semester": "Sem 6",
+      "track": "CS-S6",
+      "category": "core",
+      "courseGroupInfo": "5 course group(s)",
+      "days": {
+        "Monday": {
+          "8": {
+            "subject": "AIL",
+            "room": "C25-A302(L)",
+            "type": "lab"
+          },
+          "9": {
+            "subject": "AIL",
+            "room": "C25-A302(L)",
+            "type": "lab"
+          }
+        },
+        "Tuesday": {
+          "3": {
+            "subject": "UHV",
+            "room": "C25-A116",
+            "type": "lecture"
+          },
+          "4": {
+            "subject": "AI",
+            "room": "C25-A116",
+            "type": "lecture"
+          },
+          "5": {
+            "subject": "ML",
+            "room": "C25-A116",
+            "type": "lab"
+          }
+        },
+        "Wednesday": {
+          "2": {
+            "subject": "AI",
+            "room": "C25-A014",
+            "type": "lecture"
+          },
+          "3": {
+            "subject": "ML",
+            "room": "C25-A014",
+            "type": "lab"
+          },
+          "4": {
+            "subject": "ADL",
+            "room": "C25-B214(L)",
+            "type": "lab"
+          },
+          "5": {
+            "subject": "ADL",
+            "room": "C25-B214(L)",
+            "type": "lab"
+          },
+          "6": {
+            "subject": "ADL",
+            "room": "C25-B214(L)",
+            "type": "lab"
+          }
+        },
+        "Thursday": {
+          "3": {
+            "subject": "AI",
+            "room": "C25-A110",
+            "type": "lecture"
+          },
+          "4": {
+            "subject": "UHV",
+            "room": "C25-A110",
+            "type": "lecture"
+          },
+          "5": {
+            "subject": "ML",
+            "room": "C25-A110",
+            "type": "lab"
+          }
+        },
+        "Friday": {
+          "4": {
+            "subject": "ML",
+            "room": "C25-B007",
+            "type": "lab"
+          },
+          "5": {
+            "subject": "UHV",
+            "room": "C25-B007",
+            "type": "lecture"
+          }
+        }
+      }
+    },
+    {
+      "id": "CS3",
+      "semester": "Sem 6",
+      "track": "CS-S6",
+      "category": "core",
+      "courseGroupInfo": "5 course group(s)",
+      "days": {
+        "Monday": {
+          "8": {
+            "subject": "AIL",
+            "room": "C25-A303(L)",
+            "type": "lab"
+          },
+          "9": {
+            "subject": "AIL",
+            "room": "C25-A303(L)",
+            "type": "lab"
+          }
+        },
+        "Tuesday": {
+          "8": {
+            "subject": "UHV",
+            "room": "C25-A018",
+            "type": "lecture"
+          },
+          "9": {
+            "subject": "ML",
+            "room": "C25-A018",
+            "type": "lab"
+          }
+        },
+        "Wednesday": {
+          "3": {
+            "subject": "ML",
+            "room": "C25-A118",
+            "type": "lab"
+          },
+          "4": {
+            "subject": "AI",
+            "room": "C25-A118",
+            "type": "lecture"
+          },
+          "5": {
+            "subject": "UHV",
+            "room": "C25-A118",
+            "type": "lecture"
+          }
+        },
+        "Thursday": {
+          "1": {
+            "subject": "ADL",
+            "room": "C25-B303(L)",
+            "type": "lab"
+          },
+          "2": {
+            "subject": "ADL",
+            "room": "C25-B303(L)",
+            "type": "lab"
+          },
+          "3": {
+            "subject": "ADL",
+            "room": "C25-B303(L)",
+            "type": "lab"
+          },
+          "4": {
+            "subject": "ML",
+            "room": "C25-B020",
+            "type": "lab"
+          },
+          "5": {
+            "subject": "AI",
+            "room": "C25-B020",
+            "type": "lecture"
+          }
+        },
+        "Friday": {
+          "3": {
+            "subject": "AI",
+            "room": "C25-A111",
+            "type": "lecture"
+          },
+          "4": {
+            "subject": "UHV",
+            "room": "C25-A111",
+            "type": "lecture"
+          },
+          "5": {
+            "subject": "ML",
+            "room": "C25-A111",
+            "type": "lab"
+          }
+        }
+      }
+    },
+    {
+      "id": "CS4",
+      "semester": "Sem 6",
+      "track": "CS-S6",
+      "category": "core",
+      "courseGroupInfo": "5 course group(s)",
+      "days": {
+        "Monday": {
+          "3": {
+            "subject": "ML",
+            "room": "C25-A208",
+            "type": "lab"
+          },
+          "4": {
+            "subject": "AI",
+            "room": "C25-A208",
+            "type": "lecture"
+          },
+          "5": {
+            "subject": "UHV",
+            "room": "C25-A208",
+            "type": "lecture"
+          },
+          "8": {
+            "subject": "AIL",
+            "room": "C25-A304(L)",
+            "type": "lab"
+          },
+          "9": {
+            "subject": "AIL",
+            "room": "C25-A304(L)",
+            "type": "lab"
+          }
+        },
+        "Tuesday": {
+          "8": {
+            "subject": "AI",
+            "room": "C25-A101",
+            "type": "lecture"
+          },
+          "9": {
+            "subject": "ML",
+            "room": "C25-A101",
+            "type": "lab"
+          }
+        },
+        "Wednesday": {
+          "3": {
+            "subject": "ML",
+            "room": "C25-A316",
+            "type": "lab"
+          },
+          "4": {
+            "subject": "UHV",
+            "room": "C25-A316",
+            "type": "lecture"
+          }
+        },
+        "Thursday": {
+          "1": {
+            "subject": "ADL",
+            "room": "C25-B304(L)",
+            "type": "lab"
+          },
+          "2": {
+            "subject": "ADL",
+            "room": "C25-B304(L)",
+            "type": "lab"
+          },
+          "3": {
+            "subject": "ADL",
+            "room": "C25-B304(L)",
+            "type": "lab"
+          }
+        },
+        "Friday": {
+          "3": {
+            "subject": "UHV",
+            "room": "C25-A113",
+            "type": "lecture"
+          },
+          "4": {
+            "subject": "AI",
+            "room": "C25-A113",
+            "type": "lecture"
+          },
+          "5": {
+            "subject": "ML",
+            "room": "C25-A113",
+            "type": "lab"
+          }
+        }
+      }
+    },
+    {
+      "id": "CS5",
+      "semester": "Sem 6",
+      "track": "CS-S6",
+      "category": "core",
+      "courseGroupInfo": "5 course group(s)",
+      "days": {
+        "Monday": {
+          "8": {
+            "subject": "AI",
+            "room": "C25-A201",
+            "type": "lecture"
+          },
+          "9": {
+            "subject": "ML",
+            "room": "C25-A201",
+            "type": "lab"
+          }
+        },
+        "Tuesday": {
+          "8": {
+            "subject": "ML",
+            "room": "C25-A106",
+            "type": "lab"
+          },
+          "9": {
+            "subject": "AI",
+            "room": "C25-A106",
+            "type": "lecture"
+          }
+        },
+        "Wednesday": {
+          "2": {
+            "subject": "AIL",
+            "room": "C25-B114(L)",
+            "type": "lab"
+          },
+          "3": {
+            "subject": "AIL",
+            "room": "C25-B114(L)",
+            "type": "lab"
+          },
+          "4": {
+            "subject": "UHV",
+            "room": "C25-A318",
+            "type": "lecture"
+          },
+          "5": {
+            "subject": "ML",
+            "room": "C25-A318",
+            "type": "lab"
+          }
+        },
+        "Thursday": {
+          "1": {
+            "subject": "ADL",
+            "room": "C25-A003(M)(L)",
+            "type": "lab"
+          },
+          "2": {
+            "subject": "ADL",
+            "room": "C25-A003(M)(L)",
+            "type": "lab"
+          },
+          "3": {
+            "subject": "ADL",
+            "room": "C25-A003(M)(L)",
+            "type": "lab"
+          },
+          "4": {
+            "subject": "AI",
+            "room": "C25-B022",
+            "type": "lecture"
+          },
+          "5": {
+            "subject": "UHV",
+            "room": "C25-B022",
+            "type": "lecture"
+          }
+        },
+        "Friday": {
+          "4": {
+            "subject": "ML",
+            "room": "C25-B008",
+            "type": "lab"
+          },
+          "5": {
+            "subject": "UHV",
+            "room": "C25-B008",
+            "type": "lecture"
+          }
+        }
+      }
+    },
+    {
+      "id": "CS6",
+      "semester": "Sem 6",
+      "track": "CS-S6",
+      "category": "core",
+      "courseGroupInfo": "5 course group(s)",
+      "days": {
+        "Monday": {},
+        "Tuesday": {
+          "3": {
+            "subject": "UHV",
+            "room": "C25-A118",
+            "type": "lecture"
+          },
+          "4": {
+            "subject": "AI",
+            "room": "C25-A118",
+            "type": "lecture"
+          },
+          "5": {
+            "subject": "ML",
+            "room": "C25-A118",
+            "type": "lab"
+          },
+          "8": {
+            "subject": "AIL",
+            "room": "C25-A202(L)",
+            "type": "lab"
+          },
+          "9": {
+            "subject": "AIL",
+            "room": "C25-A202(L)",
+            "type": "lab"
+          }
+        },
+        "Wednesday": {
+          "3": {
+            "subject": "AI",
+            "room": "C25-A201",
+            "type": "lecture"
+          },
+          "4": {
+            "subject": "ML",
+            "room": "C25-A201",
+            "type": "lab"
+          },
+          "5": {
+            "subject": "UHV",
+            "room": "C25-A201",
+            "type": "lecture"
+          }
+        },
+        "Thursday": {
+          "1": {
+            "subject": "ADL",
+            "room": "C25-A102(L)",
+            "type": "lab"
+          },
+          "2": {
+            "subject": "ADL",
+            "room": "C25-A102(L)",
+            "type": "lab"
+          },
+          "3": {
+            "subject": "ADL",
+            "room": "C25-A102(L)",
+            "type": "lab"
+          },
+          "4": {
+            "subject": "UHV",
+            "room": "C25-B101",
+            "type": "lecture"
+          },
+          "5": {
+            "subject": "ML",
+            "room": "C25-B101",
+            "type": "lab"
+          }
+        },
+        "Friday": {
+          "4": {
+            "subject": "ML",
+            "room": "C25-B009",
+            "type": "lab"
+          },
+          "5": {
+            "subject": "AI",
+            "room": "C25-B009",
+            "type": "lecture"
+          }
+        }
+      }
+    },
+    {
+      "id": "CS7",
+      "semester": "Sem 6",
+      "track": "CS-S6",
+      "category": "core",
+      "courseGroupInfo": "5 course group(s)",
+      "days": {
+        "Monday": {
+          "3": {
+            "subject": "ML",
+            "room": "C25-A209",
+            "type": "lab"
+          },
+          "4": {
+            "subject": "AI",
+            "room": "C25-A209",
+            "type": "lecture"
+          },
+          "5": {
+            "subject": "UHV",
+            "room": "C25-A209",
+            "type": "lecture"
+          }
+        },
+        "Tuesday": {
+          "8": {
+            "subject": "AI",
+            "room": "C25-A107",
+            "type": "lecture"
+          },
+          "9": {
+            "subject": "ML",
+            "room": "C25-A107",
+            "type": "lab"
+          }
+        },
+        "Wednesday": {
+          "1": {
+            "subject": "ADL",
+            "room": "C25-B218(L)",
+            "type": "lab"
+          },
+          "2": {
+            "subject": "ADL",
+            "room": "C25-B218(L)",
+            "type": "lab"
+          },
+          "3": {
+            "subject": "ADL",
+            "room": "C25-B218(L)",
+            "type": "lab"
+          },
+          "4": {
+            "subject": "ML",
+            "room": "C25-B215",
+            "type": "lab"
+          }
+        },
+        "Thursday": {
+          "4": {
+            "subject": "AI",
+            "room": "C25-B106",
+            "type": "lecture"
+          },
+          "5": {
+            "subject": "UHV",
+            "room": "C25-B106",
+            "type": "lecture"
+          }
+        },
+        "Friday": {
+          "2": {
+            "subject": "AIL",
+            "room": "C25-B114(L)",
+            "type": "lab"
+          },
+          "3": {
+            "subject": "AIL",
+            "room": "C25-B114(L)",
+            "type": "lab"
+          },
+          "4": {
+            "subject": "UHV",
+            "room": "C25-B010",
+            "type": "lecture"
+          },
+          "5": {
+            "subject": "ML",
+            "room": "C25-B010",
+            "type": "lab"
+          }
+        }
+      }
+    },
+    {
+      "id": "CS8",
+      "semester": "Sem 6",
+      "track": "CS-S6",
+      "category": "core",
+      "courseGroupInfo": "5 course group(s)",
+      "days": {
+        "Monday": {
+          "3": {
+            "subject": "AI",
+            "room": "C25-B208",
+            "type": "lecture"
+          },
+          "4": {
+            "subject": "ML",
+            "room": "C25-B208",
+            "type": "lab"
+          }
+        },
+        "Tuesday": {
+          "4": {
+            "subject": "UHV",
+            "room": "C25-B022",
+            "type": "lecture"
+          },
+          "5": {
+            "subject": "ML",
+            "room": "C25-B022",
+            "type": "lab"
+          },
+          "8": {
+            "subject": "AIL",
+            "room": "C25-A203(L)",
+            "type": "lab"
+          },
+          "9": {
+            "subject": "AIL",
+            "room": "C25-A203(L)",
+            "type": "lab"
+          }
+        },
+        "Wednesday": {
+          "3": {
+            "subject": "AI",
+            "room": "C25-A315",
+            "type": "lecture"
+          },
+          "4": {
+            "subject": "ADL",
+            "room": "C25-B218(L)",
+            "type": "lab"
+          },
+          "5": {
+            "subject": "ADL",
+            "room": "C25-B218(L)",
+            "type": "lab"
+          },
+          "6": {
+            "subject": "ADL",
+            "room": "C25-B218(L)",
+            "type": "lab"
+          }
+        },
+        "Thursday": {
+          "3": {
+            "subject": "ML",
+            "room": "C25-B107",
+            "type": "lab"
+          },
+          "4": {
+            "subject": "UHV",
+            "room": "C25-B107",
+            "type": "lecture"
+          }
+        },
+        "Friday": {
+          "3": {
+            "subject": "AI",
+            "room": "C25-A114",
+            "type": "lecture"
+          },
+          "4": {
+            "subject": "ML",
+            "room": "C25-A114",
+            "type": "lab"
+          },
+          "5": {
+            "subject": "UHV",
+            "room": "C25-A114",
+            "type": "lecture"
+          }
+        }
+      }
+    },
+    {
+      "id": "CS9",
+      "semester": "Sem 6",
+      "track": "CS-S6",
+      "category": "core",
+      "courseGroupInfo": "5 course group(s)",
+      "days": {
+        "Monday": {
+          "3": {
+            "subject": "AI",
+            "room": "C25-A210",
+            "type": "lecture"
+          },
+          "4": {
+            "subject": "ML",
+            "room": "C25-A210",
+            "type": "lab"
+          },
+          "5": {
+            "subject": "UHV",
+            "room": "C25-A210",
+            "type": "lecture"
+          }
+        },
+        "Tuesday": {
+          "3": {
+            "subject": "ML",
+            "room": "C25-A201",
+            "type": "lab"
+          },
+          "4": {
+            "subject": "AI",
+            "room": "C25-A201",
+            "type": "lecture"
+          },
+          "5": {
+            "subject": "UHV",
+            "room": "C25-A201",
+            "type": "lecture"
+          }
+        },
+        "Wednesday": {
+          "2": {
+            "subject": "AIL",
+            "room": "C25-B118(L)",
+            "type": "lab"
+          },
+          "3": {
+            "subject": "AIL",
+            "room": "C25-B118(L)",
+            "type": "lab"
+          },
+          "4": {
+            "subject": "AI",
+            "room": "C25-B001",
+            "type": "lecture"
+          },
+          "5": {
+            "subject": "ML",
+            "room": "C25-B001",
+            "type": "lab"
+          }
+        },
+        "Thursday": {
+          "4": {
+            "subject": "ML",
+            "room": "C25-B108",
+            "type": "lab"
+          },
+          "5": {
+            "subject": "UHV",
+            "room": "C25-B108",
+            "type": "lecture"
+          }
+        },
+        "Friday": {
+          "1": {
+            "subject": "ADL",
+            "room": "C25-B302(L)",
+            "type": "lab"
+          },
+          "2": {
+            "subject": "ADL",
+            "room": "C25-B302(L)",
+            "type": "lab"
+          },
+          "3": {
+            "subject": "ADL",
+            "room": "C25-B302(L)",
+            "type": "lab"
+          }
+        }
+      }
+    },
+    {
+      "id": "CS10",
+      "semester": "Sem 6",
+      "track": "CS-S6",
+      "category": "core",
+      "courseGroupInfo": "5 course group(s)",
+      "days": {
+        "Monday": {
+          "8": {
+            "subject": "AIL",
+            "room": "C25-A312(L)",
+            "type": "lab"
+          },
+          "9": {
+            "subject": "AIL",
+            "room": "C25-A312(L)",
+            "type": "lab"
+          }
+        },
+        "Tuesday": {
+          "3": {
+            "subject": "UHV",
+            "room": "C25-A206",
+            "type": "lecture"
+          },
+          "4": {
+            "subject": "ML",
+            "room": "C25-A206",
+            "type": "lab"
+          },
+          "5": {
+            "subject": "AI",
+            "room": "C25-A206",
+            "type": "lecture"
+          }
+        },
+        "Wednesday": {
+          "3": {
+            "subject": "ML",
+            "room": "C25-A318",
+            "type": "lab"
+          },
+          "4": {
+            "subject": "ADL",
+            "room": "C25-B302(L)",
+            "type": "lab"
+          },
+          "5": {
+            "subject": "ADL",
+            "room": "C25-B302(L)",
+            "type": "lab"
+          },
+          "6": {
+            "subject": "ADL",
+            "room": "C25-B302(L)",
+            "type": "lab"
+          }
+        },
+        "Thursday": {
+          "3": {
+            "subject": "UHV",
+            "room": "C25-A111",
+            "type": "lecture"
+          },
+          "4": {
+            "subject": "AI",
+            "room": "C25-A111",
+            "type": "lecture"
+          },
+          "5": {
+            "subject": "ML",
+            "room": "C25-A111",
+            "type": "lab"
+          }
+        },
+        "Friday": {
+          "3": {
+            "subject": "ML",
+            "room": "C25-A115",
+            "type": "lab"
+          },
+          "4": {
+            "subject": "UHV",
+            "room": "C25-A115",
+            "type": "lecture"
+          },
+          "5": {
+            "subject": "AI",
+            "room": "C25-A115",
+            "type": "lecture"
+          }
+        }
+      }
+    },
+    {
+      "id": "CS11",
+      "semester": "Sem 6",
+      "track": "CS-S6",
+      "category": "core",
+      "courseGroupInfo": "5 course group(s)",
+      "days": {
+        "Monday": {
+          "3": {
+            "subject": "ML",
+            "room": "C25-A211",
+            "type": "lab"
+          },
+          "4": {
+            "subject": "AI",
+            "room": "C25-A211",
+            "type": "lecture"
+          },
+          "5": {
+            "subject": "UHV",
+            "room": "C25-A211",
+            "type": "lecture"
+          }
+        },
+        "Tuesday": {
+          "8": {
+            "subject": "AIL",
+            "room": "C25-A204(L)",
+            "type": "lab"
+          },
+          "9": {
+            "subject": "AIL",
+            "room": "C25-A204(L)",
+            "type": "lab"
+          }
+        },
+        "Wednesday": {
+          "4": {
+            "subject": "UHV",
+            "room": "C25-B006",
+            "type": "lecture"
+          },
+          "5": {
+            "subject": "ML",
+            "room": "C25-B006",
+            "type": "lab"
+          }
+        },
+        "Thursday": {
+          "3": {
+            "subject": "AI",
+            "room": "C25-A113",
+            "type": "lecture"
+          },
+          "4": {
+            "subject": "ML",
+            "room": "C25-A113",
+            "type": "lab"
+          },
+          "5": {
+            "subject": "UHV",
+            "room": "C25-A113",
+            "type": "lecture"
+          }
+        },
+        "Friday": {
+          "1": {
+            "subject": "ADL",
+            "room": "C25-B303(L)",
+            "type": "lab"
+          },
+          "2": {
+            "subject": "ADL",
+            "room": "C25-B303(L)",
+            "type": "lab"
+          },
+          "3": {
+            "subject": "ADL",
+            "room": "C25-B303(L)",
+            "type": "lab"
+          },
+          "4": {
+            "subject": "ML",
+            "room": "C25-B013",
+            "type": "lab"
+          },
+          "5": {
+            "subject": "AI",
+            "room": "C25-B013",
+            "type": "lecture"
+          }
+        }
+      }
+    },
+    {
+      "id": "CS12",
+      "semester": "Sem 6",
+      "track": "CS-S6",
+      "category": "core",
+      "courseGroupInfo": "5 course group(s)",
+      "days": {
+        "Monday": {
+          "3": {
+            "subject": "AI",
+            "room": "C25-A213",
+            "type": "lecture"
+          },
+          "4": {
+            "subject": "UHV",
+            "room": "C25-A213",
+            "type": "lecture"
+          },
+          "5": {
+            "subject": "ML",
+            "room": "C25-A213",
+            "type": "lab"
+          }
+        },
+        "Tuesday": {
+          "8": {
+            "subject": "ML",
+            "room": "C25-A108",
+            "type": "lab"
+          },
+          "9": {
+            "subject": "AI",
+            "room": "C25-A108",
+            "type": "lecture"
+          }
+        },
+        "Wednesday": {
+          "2": {
+            "subject": "ML",
+            "room": "C25-A015",
+            "type": "lab"
+          },
+          "3": {
+            "subject": "UHV",
+            "room": "C25-A015",
+            "type": "lecture"
+          }
+        },
+        "Thursday": {
+          "1": {
+            "subject": "ADL",
+            "room": "C25-A103(L)",
+            "type": "lab"
+          },
+          "2": {
+            "subject": "ADL",
+            "room": "C25-A103(L)",
+            "type": "lab"
+          },
+          "3": {
+            "subject": "ADL",
+            "room": "C25-A103(L)",
+            "type": "lab"
+          },
+          "4": {
+            "subject": "AI",
+            "room": "C25-B017",
+            "type": "lecture"
+          }
+        },
+        "Friday": {
+          "2": {
+            "subject": "AIL",
+            "room": "C25-B118(L)",
+            "type": "lab"
+          },
+          "3": {
+            "subject": "AIL",
+            "room": "C25-B118(L)",
+            "type": "lab"
+          },
+          "4": {
+            "subject": "ML",
+            "room": "C25-B015",
+            "type": "lab"
+          },
+          "5": {
+            "subject": "UHV",
+            "room": "C25-B015",
+            "type": "lecture"
+          }
+        }
+      }
+    },
+    {
+      "id": "CS13",
+      "semester": "Sem 6",
+      "track": "CS-S6",
+      "category": "core",
+      "courseGroupInfo": "5 course group(s)",
+      "days": {
+        "Monday": {
+          "3": {
+            "subject": "UHV",
+            "room": "C25-A214",
+            "type": "lecture"
+          },
+          "4": {
+            "subject": "AI",
+            "room": "C25-A214",
+            "type": "lecture"
+          },
+          "5": {
+            "subject": "ML",
+            "room": "C25-A214",
+            "type": "lab"
+          }
+        },
+        "Tuesday": {
+          "8": {
+            "subject": "AIL",
+            "room": "C25-A212(L)",
+            "type": "lab"
+          },
+          "9": {
+            "subject": "AIL",
+            "room": "C25-A212(L)",
+            "type": "lab"
+          }
+        },
+        "Wednesday": {
+          "1": {
+            "subject": "ADL",
+            "room": "C25-B302(L)",
+            "type": "lab"
+          },
+          "2": {
+            "subject": "ADL",
+            "room": "C25-B302(L)",
+            "type": "lab"
+          },
+          "3": {
+            "subject": "ADL",
+            "room": "C25-B302(L)",
+            "type": "lab"
+          },
+          "4": {
+            "subject": "ML",
+            "room": "C25-B007",
+            "type": "lab"
+          },
+          "5": {
+            "subject": "UHV",
+            "room": "C25-B007",
+            "type": "lecture"
+          }
+        },
+        "Thursday": {
+          "4": {
+            "subject": "AI",
+            "room": "C25-B109",
+            "type": "lecture"
+          },
+          "5": {
+            "subject": "ML",
+            "room": "C25-B109",
+            "type": "lab"
+          }
+        },
+        "Friday": {
+          "3": {
+            "subject": "AI",
+            "room": "C25-A116",
+            "type": "lecture"
+          },
+          "4": {
+            "subject": "ML",
+            "room": "C25-A116",
+            "type": "lab"
+          },
+          "5": {
+            "subject": "UHV",
+            "room": "C25-A116",
+            "type": "lecture"
+          }
+        }
+      }
+    },
+    {
+      "id": "CS14",
+      "semester": "Sem 6",
+      "track": "CS-S6",
+      "category": "core",
+      "courseGroupInfo": "5 course group(s)",
+      "days": {
+        "Monday": {
+          "3": {
+            "subject": "AI",
+            "room": "C25-A215",
+            "type": "lecture"
+          },
+          "4": {
+            "subject": "UHV",
+            "room": "C25-A215",
+            "type": "lecture"
+          },
+          "5": {
+            "subject": "ML",
+            "room": "C25-A215",
+            "type": "lab"
+          },
+          "8": {
+            "subject": "AIL",
+            "room": "C25-B003(L)",
+            "type": "lab"
+          },
+          "9": {
+            "subject": "AIL",
+            "room": "C25-B003(L)",
+            "type": "lab"
+          }
+        },
+        "Tuesday": {
+          "3": {
+            "subject": "AI",
+            "room": "C25-A207",
+            "type": "lecture"
+          },
+          "4": {
+            "subject": "ML",
+            "room": "C25-A207",
+            "type": "lab"
+          },
+          "5": {
+            "subject": "UHV",
+            "room": "C25-A207",
+            "type": "lecture"
+          }
+        },
+        "Wednesday": {
+          "3": {
+            "subject": "ML",
+            "room": "C25-B001",
+            "type": "lab"
+          },
+          "4": {
+            "subject": "ADL",
+            "room": "C25-A003(M)(L)",
+            "type": "lab"
+          },
+          "5": {
+            "subject": "ADL",
+            "room": "C25-A003(M)(L)",
+            "type": "lab"
+          },
+          "6": {
+            "subject": "ADL",
+            "room": "C25-A003(M)(L)",
+            "type": "lab"
+          }
+        },
+        "Thursday": {
+          "4": {
+            "subject": "UHV",
+            "room": "C25-B110",
+            "type": "lecture"
+          },
+          "5": {
+            "subject": "AI",
+            "room": "C25-B110",
+            "type": "lecture"
+          }
+        },
+        "Friday": {
+          "5": {
+            "subject": "ML",
+            "room": "C25-A310",
+            "type": "lab"
+          }
+        }
+      }
+    },
+    {
+      "id": "CS15",
+      "semester": "Sem 6",
+      "track": "CS-S6",
+      "category": "core",
+      "courseGroupInfo": "5 course group(s)",
+      "days": {
+        "Monday": {
+          "3": {
+            "subject": "UHV",
+            "room": "C25-A216",
+            "type": "lecture"
+          },
+          "4": {
+            "subject": "AI",
+            "room": "C25-A216",
+            "type": "lecture"
+          },
+          "5": {
+            "subject": "ML",
+            "room": "C25-A216",
+            "type": "lab"
+          }
+        },
+        "Tuesday": {
+          "8": {
+            "subject": "AIL",
+            "room": "C25-A302(L)",
+            "type": "lab"
+          },
+          "9": {
+            "subject": "AIL",
+            "room": "C25-A302(L)",
+            "type": "lab"
+          }
+        },
+        "Wednesday": {
+          "2": {
+            "subject": "AI",
+            "room": "C25-A206",
+            "type": "lecture"
+          },
+          "3": {
+            "subject": "ML",
+            "room": "C25-A206",
+            "type": "lab"
+          },
+          "4": {
+            "subject": "UHV",
+            "room": "C25-A206",
+            "type": "lecture"
+          }
+        },
+        "Thursday": {
+          "4": {
+            "subject": "ML",
+            "room": "C25-B113",
+            "type": "lab"
+          },
+          "5": {
+            "subject": "UHV",
+            "room": "C25-B113",
+            "type": "lecture"
+          }
+        },
+        "Friday": {
+          "1": {
+            "subject": "ADL",
+            "room": "C25-B304(L)",
+            "type": "lab"
+          },
+          "2": {
+            "subject": "ADL",
+            "room": "C25-B304(L)",
+            "type": "lab"
+          },
+          "3": {
+            "subject": "ADL",
+            "room": "C25-B304(L)",
+            "type": "lab"
+          },
+          "4": {
+            "subject": "ML",
+            "room": "C25-B016",
+            "type": "lab"
+          },
+          "5": {
+            "subject": "AI",
+            "room": "C25-B016",
+            "type": "lecture"
+          }
+        }
+      }
+    },
+    {
+      "id": "CS16",
+      "semester": "Sem 6",
+      "track": "CS-S6",
+      "category": "core",
+      "courseGroupInfo": "5 course group(s)",
+      "days": {
+        "Monday": {
+          "8": {
+            "subject": "ML",
+            "room": "C25-A206",
+            "type": "lab"
+          },
+          "9": {
+            "subject": "UHV",
+            "room": "C25-A206",
+            "type": "lecture"
+          }
+        },
+        "Tuesday": {
+          "3": {
+            "subject": "UHV",
+            "room": "C25-B101",
+            "type": "lecture"
+          },
+          "4": {
+            "subject": "AI",
+            "room": "C25-B101",
+            "type": "lecture"
+          }
+        },
+        "Wednesday": {
+          "3": {
+            "subject": "ML",
+            "room": "C25-B006",
+            "type": "lab"
+          },
+          "4": {
+            "subject": "ADL",
+            "room": "C25-A102(L)",
+            "type": "lab"
+          },
+          "5": {
+            "subject": "ADL",
+            "room": "C25-A102(L)",
+            "type": "lab"
+          },
+          "6": {
+            "subject": "ADL",
+            "room": "C25-A102(L)",
+            "type": "lab"
+          }
+        },
+        "Thursday": {
+          "3": {
+            "subject": "ML",
+            "room": "C25-A114",
+            "type": "lab"
+          },
+          "4": {
+            "subject": "AI",
+            "room": "C25-A114",
+            "type": "lecture"
+          },
+          "5": {
+            "subject": "UHV",
+            "room": "C25-A114",
+            "type": "lecture"
+          }
+        },
+        "Friday": {
+          "2": {
+            "subject": "AIL",
+            "room": "C25-B202(L)",
+            "type": "lab"
+          },
+          "3": {
+            "subject": "AIL",
+            "room": "C25-B202(L)",
+            "type": "lab"
+          },
+          "4": {
+            "subject": "AI",
+            "room": "C25-B017",
+            "type": "lecture"
+          },
+          "5": {
+            "subject": "ML",
+            "room": "C25-B017",
+            "type": "lab"
+          }
+        }
+      }
+    },
+    {
+      "id": "CS17",
+      "semester": "Sem 6",
+      "track": "CS-S6",
+      "category": "core",
+      "courseGroupInfo": "5 course group(s)",
+      "days": {
+        "Monday": {
+          "3": {
+            "subject": "ML",
+            "room": "C25-A218",
+            "type": "lab"
+          },
+          "4": {
+            "subject": "AI",
+            "room": "C25-A218",
+            "type": "lecture"
+          },
+          "5": {
+            "subject": "UHV",
+            "room": "C25-A218",
+            "type": "lecture"
+          }
+        },
+        "Tuesday": {
+          "8": {
+            "subject": "AIL",
+            "room": "C25-A303(L)",
+            "type": "lab"
+          },
+          "9": {
+            "subject": "AIL",
+            "room": "C25-A303(L)",
+            "type": "lab"
+          }
+        },
+        "Wednesday": {
+          "4": {
+            "subject": "AI",
+            "room": "C25-B008",
+            "type": "lecture"
+          },
+          "5": {
+            "subject": "ML",
+            "room": "C25-B008",
+            "type": "lab"
+          }
+        },
+        "Thursday": {
+          "1": {
+            "subject": "ADL",
+            "room": "C25-A104(L)",
+            "type": "lab"
+          },
+          "2": {
+            "subject": "ADL",
+            "room": "C25-A104(L)",
+            "type": "lab"
+          },
+          "3": {
+            "subject": "ADL",
+            "room": "C25-A104(L)",
+            "type": "lab"
+          },
+          "4": {
+            "subject": "ML",
+            "room": "C25-B115",
+            "type": "lab"
+          },
+          "5": {
+            "subject": "UHV",
+            "room": "C25-B115",
+            "type": "lecture"
+          }
+        },
+        "Friday": {
+          "3": {
+            "subject": "AI",
+            "room": "C25-A118",
+            "type": "lecture"
+          },
+          "4": {
+            "subject": "ML",
+            "room": "C25-A118",
+            "type": "lab"
+          },
+          "5": {
+            "subject": "UHV",
+            "room": "C25-A118",
+            "type": "lecture"
+          }
+        }
+      }
+    },
+    {
+      "id": "CS18",
+      "semester": "Sem 6",
+      "track": "CS-S6",
+      "category": "core",
+      "courseGroupInfo": "5 course group(s)",
+      "days": {
+        "Monday": {
+          "8": {
+            "subject": "AIL",
+            "room": "C25-B004(L)",
+            "type": "lab"
+          },
+          "9": {
+            "subject": "AIL",
+            "room": "C25-B004(L)",
+            "type": "lab"
+          }
+        },
+        "Tuesday": {
+          "8": {
+            "subject": "ML",
+            "room": "C25-A109",
+            "type": "lab"
+          },
+          "9": {
+            "subject": "UHV",
+            "room": "C25-A109",
+            "type": "lecture"
+          }
+        },
+        "Wednesday": {
+          "3": {
+            "subject": "ML",
+            "room": "C25-A207",
+            "type": "lab"
+          },
+          "4": {
+            "subject": "AI",
+            "room": "C25-A207",
+            "type": "lecture"
+          },
+          "5": {
+            "subject": "UHV",
+            "room": "C25-A207",
+            "type": "lecture"
+          }
+        },
+        "Thursday": {
+          "3": {
+            "subject": "ML",
+            "room": "C25-A115",
+            "type": "lab"
+          },
+          "4": {
+            "subject": "AI",
+            "room": "C25-A115",
+            "type": "lecture"
+          },
+          "5": {
+            "subject": "UHV",
+            "room": "C25-A115",
+            "type": "lecture"
+          }
+        },
+        "Friday": {
+          "1": {
+            "subject": "ADL",
+            "room": "C25-A003(M)(L)",
+            "type": "lab"
+          },
+          "2": {
+            "subject": "ADL",
+            "room": "C25-A003(M)(L)",
+            "type": "lab"
+          },
+          "3": {
+            "subject": "ADL",
+            "room": "C25-A003(M)(L)",
+            "type": "lab"
+          },
+          "4": {
+            "subject": "ML",
+            "room": "C25-B019",
+            "type": "lab"
+          },
+          "5": {
+            "subject": "AI",
+            "room": "C25-B019",
+            "type": "lecture"
+          }
+        }
+      }
+    },
+    {
+      "id": "CS19",
+      "semester": "Sem 6",
+      "track": "CS-S6",
+      "category": "core",
+      "courseGroupInfo": "5 course group(s)",
+      "days": {
+        "Monday": {
+          "3": {
+            "subject": "ML",
+            "room": "C25-A301",
+            "type": "lab"
+          },
+          "4": {
+            "subject": "AI",
+            "room": "C25-A301",
+            "type": "lecture"
+          },
+          "5": {
+            "subject": "UHV",
+            "room": "C25-A301",
+            "type": "lecture"
+          }
+        },
+        "Tuesday": {
+          "8": {
+            "subject": "AIL",
+            "room": "C25-A304(L)",
+            "type": "lab"
+          },
+          "9": {
+            "subject": "AIL",
+            "room": "C25-A304(L)",
+            "type": "lab"
+          }
+        },
+        "Wednesday": {
+          "1": {
+            "subject": "ADL",
+            "room": "C25-B303(L)",
+            "type": "lab"
+          },
+          "2": {
+            "subject": "ADL",
+            "room": "C25-B303(L)",
+            "type": "lab"
+          },
+          "3": {
+            "subject": "ADL",
+            "room": "C25-B303(L)",
+            "type": "lab"
+          },
+          "4": {
+            "subject": "ML",
+            "room": "C25-B009",
+            "type": "lab"
+          },
+          "5": {
+            "subject": "AI",
+            "room": "C25-B009",
+            "type": "lecture"
+          }
+        },
+        "Thursday": {
+          "3": {
+            "subject": "UHV",
+            "room": "C25-A116",
+            "type": "lecture"
+          },
+          "4": {
+            "subject": "AI",
+            "room": "C25-A116",
+            "type": "lecture"
+          },
+          "5": {
+            "subject": "ML",
+            "room": "C25-A116",
+            "type": "lab"
+          }
+        },
+        "Friday": {
+          "4": {
+            "subject": "UHV",
+            "room": "C25-B020",
+            "type": "lecture"
+          },
+          "5": {
+            "subject": "ML",
+            "room": "C25-B020",
+            "type": "lab"
+          }
+        }
+      }
+    },
+    {
+      "id": "CS20",
+      "semester": "Sem 6",
+      "track": "CS-S6",
+      "category": "core",
+      "courseGroupInfo": "5 course group(s)",
+      "days": {
+        "Monday": {
+          "3": {
+            "subject": "AI",
+            "room": "C25-A306",
+            "type": "lecture"
+          },
+          "4": {
+            "subject": "ML",
+            "room": "C25-A306",
+            "type": "lab"
+          },
+          "5": {
+            "subject": "UHV",
+            "room": "C25-A306",
+            "type": "lecture"
+          }
+        },
+        "Tuesday": {
+          "8": {
+            "subject": "AIL",
+            "room": "C25-A312(L)",
+            "type": "lab"
+          },
+          "9": {
+            "subject": "AIL",
+            "room": "C25-A312(L)",
+            "type": "lab"
+          }
+        },
+        "Wednesday": {
+          "1": {
+            "subject": "ADL",
+            "room": "C25-A003(M)(L)",
+            "type": "lab"
+          },
+          "2": {
+            "subject": "ADL",
+            "room": "C25-A003(M)(L)",
+            "type": "lab"
+          },
+          "3": {
+            "subject": "ADL",
+            "room": "C25-A003(M)(L)",
+            "type": "lab"
+          },
+          "4": {
+            "subject": "AI",
+            "room": "C25-B010",
+            "type": "lecture"
+          },
+          "5": {
+            "subject": "ML",
+            "room": "C25-B010",
+            "type": "lab"
+          }
+        },
+        "Thursday": {
+          "4": {
+            "subject": "ML",
+            "room": "C25-B116",
+            "type": "lab"
+          },
+          "5": {
+            "subject": "UHV",
+            "room": "C25-B116",
+            "type": "lecture"
+          }
+        },
+        "Friday": {
+          "3": {
+            "subject": "ML",
+            "room": "C25-A201",
+            "type": "lab"
+          },
+          "4": {
+            "subject": "AI",
+            "room": "C25-A201",
+            "type": "lecture"
+          },
+          "5": {
+            "subject": "UHV",
+            "room": "C25-A201",
+            "type": "lecture"
+          }
+        }
+      }
+    },
+    {
+      "id": "CS21",
+      "semester": "Sem 6",
+      "track": "CS-S6",
+      "category": "core",
+      "courseGroupInfo": "5 course group(s)",
+      "days": {
+        "Monday": {
+          "8": {
+            "subject": "AIL",
+            "room": "C25-B018(L)",
+            "type": "lab"
+          },
+          "9": {
+            "subject": "AIL",
+            "room": "C25-B018(L)",
+            "type": "lab"
+          }
+        },
+        "Tuesday": {
+          "8": {
+            "subject": "ML",
+            "room": "C25-A110",
+            "type": "lab"
+          },
+          "9": {
+            "subject": "UHV",
+            "room": "C25-A110",
+            "type": "lecture"
+          }
+        },
+        "Wednesday": {
+          "3": {
+            "subject": "AI",
+            "room": "C25-A208",
+            "type": "lecture"
+          },
+          "4": {
+            "subject": "UHV",
+            "room": "C25-A208",
+            "type": "lecture"
+          },
+          "5": {
+            "subject": "ML",
+            "room": "C25-A208",
+            "type": "lab"
+          }
+        },
+        "Thursday": {
+          "3": {
+            "subject": "ML",
+            "room": "C25-A118",
+            "type": "lab"
+          },
+          "4": {
+            "subject": "AI",
+            "room": "C25-A118",
+            "type": "lecture"
+          },
+          "5": {
+            "subject": "UHV",
+            "room": "C25-A118",
+            "type": "lecture"
+          }
+        },
+        "Friday": {
+          "1": {
+            "subject": "ADL",
+            "room": "C25-A102(L)",
+            "type": "lab"
+          },
+          "2": {
+            "subject": "ADL",
+            "room": "C25-A102(L)",
+            "type": "lab"
+          },
+          "3": {
+            "subject": "ADL",
+            "room": "C25-A102(L)",
+            "type": "lab"
+          },
+          "4": {
+            "subject": "ML",
+            "room": "C25-B022",
+            "type": "lab"
+          },
+          "5": {
+            "subject": "AI",
+            "room": "C25-B022",
+            "type": "lecture"
+          }
+        }
+      }
+    },
+    {
+      "id": "CS22",
+      "semester": "Sem 6",
+      "track": "CS-S6",
+      "category": "core",
+      "courseGroupInfo": "5 course group(s)",
+      "days": {
+        "Monday": {
+          "3": {
+            "subject": "UHV",
+            "room": "C25-A307",
+            "type": "lecture"
+          },
+          "4": {
+            "subject": "AI",
+            "room": "C25-A307",
+            "type": "lecture"
+          },
+          "5": {
+            "subject": "ML",
+            "room": "C25-A307",
+            "type": "lab"
+          }
+        },
+        "Tuesday": {
+          "8": {
+            "subject": "AIL",
+            "room": "C25-B003(L)",
+            "type": "lab"
+          },
+          "9": {
+            "subject": "AIL",
+            "room": "C25-B003(L)",
+            "type": "lab"
+          }
+        },
+        "Wednesday": {
+          "3": {
+            "subject": "ML",
+            "room": "C25-B007",
+            "type": "lab"
+          },
+          "4": {
+            "subject": "ADL",
+            "room": "C25-A103(L)",
+            "type": "lab"
+          },
+          "5": {
+            "subject": "ADL",
+            "room": "C25-A103(L)",
+            "type": "lab"
+          },
+          "6": {
+            "subject": "ADL",
+            "room": "C25-A103(L)",
+            "type": "lab"
+          }
+        },
+        "Thursday": {
+          "3": {
+            "subject": "ML",
+            "room": "C25-A201",
+            "type": "lab"
+          },
+          "4": {
+            "subject": "AI",
+            "room": "C25-A201",
+            "type": "lecture"
+          },
+          "5": {
+            "subject": "UHV",
+            "room": "C25-A201",
+            "type": "lecture"
+          }
+        },
+        "Friday": {
+          "3": {
+            "subject": "AI",
+            "room": "C25-A206",
+            "type": "lecture"
+          },
+          "4": {
+            "subject": "ML",
+            "room": "C25-A206",
+            "type": "lab"
+          },
+          "5": {
+            "subject": "UHV",
+            "room": "C25-A206",
+            "type": "lecture"
+          }
+        }
+      }
+    },
+    {
+      "id": "CS23",
+      "semester": "Sem 6",
+      "track": "CS-S6",
+      "category": "core",
+      "courseGroupInfo": "5 course group(s)",
+      "days": {
+        "Monday": {
+          "8": {
+            "subject": "UHV",
+            "room": "C25-A207",
+            "type": "lecture"
+          },
+          "9": {
+            "subject": "ML",
+            "room": "C25-A207",
+            "type": "lab"
+          }
+        },
+        "Tuesday": {
+          "3": {
+            "subject": "ML",
+            "room": "C25-A208",
+            "type": "lab"
+          },
+          "4": {
+            "subject": "UHV",
+            "room": "C25-A208",
+            "type": "lecture"
+          },
+          "5": {
+            "subject": "AI",
+            "room": "C25-A208",
+            "type": "lecture"
+          }
+        },
+        "Wednesday": {
+          "2": {
+            "subject": "AIL",
+            "room": "C25-B202(L)",
+            "type": "lab"
+          },
+          "3": {
+            "subject": "AIL",
+            "room": "C25-B202(L)",
+            "type": "lab"
+          },
+          "4": {
+            "subject": "AI",
+            "room": "C25-B013",
+            "type": "lecture"
+          },
+          "5": {
+            "subject": "ML",
+            "room": "C25-B013",
+            "type": "lab"
+          }
+        },
+        "Thursday": {
+          "1": {
+            "subject": "ADL",
+            "room": "C25-A112(L)",
+            "type": "lab"
+          },
+          "2": {
+            "subject": "ADL",
+            "room": "C25-A112(L)",
+            "type": "lab"
+          },
+          "3": {
+            "subject": "ADL",
+            "room": "C25-A112(L)",
+            "type": "lab"
+          }
+        },
+        "Friday": {
+          "3": {
+            "subject": "ML",
+            "room": "C25-A207",
+            "type": "lab"
+          },
+          "4": {
+            "subject": "UHV",
+            "room": "C25-A207",
+            "type": "lecture"
+          },
+          "5": {
+            "subject": "AI",
+            "room": "C25-A207",
+            "type": "lecture"
+          }
+        }
+      }
+    },
+    {
+      "id": "CS24",
+      "semester": "Sem 6",
+      "track": "CS-S6",
+      "category": "core",
+      "courseGroupInfo": "5 course group(s)",
+      "days": {
+        "Monday": {
+          "3": {
+            "subject": "UHV",
+            "room": "C25-A308",
+            "type": "lecture"
+          },
+          "4": {
+            "subject": "AI",
+            "room": "C25-A308",
+            "type": "lecture"
+          },
+          "5": {
+            "subject": "ML",
+            "room": "C25-A308",
+            "type": "lab"
+          }
+        },
+        "Tuesday": {
+          "8": {
+            "subject": "AIL",
+            "room": "C25-B004(L)",
+            "type": "lab"
+          },
+          "9": {
+            "subject": "AIL",
+            "room": "C25-B004(L)",
+            "type": "lab"
+          }
+        },
+        "Wednesday": {
+          "3": {
+            "subject": "AI",
+            "room": "C25-A209",
+            "type": "lecture"
+          },
+          "4": {
+            "subject": "ML",
+            "room": "C25-A209",
+            "type": "lab"
+          },
+          "5": {
+            "subject": "UHV",
+            "room": "C25-A209",
+            "type": "lecture"
+          }
+        },
+        "Thursday": {
+          "4": {
+            "subject": "ML",
+            "room": "C25-B117",
+            "type": "lab"
+          },
+          "5": {
+            "subject": "UHV",
+            "room": "C25-B117",
+            "type": "lecture"
+          }
+        },
+        "Friday": {
+          "1": {
+            "subject": "ADL",
+            "room": "C25-A103(L)",
+            "type": "lab"
+          },
+          "2": {
+            "subject": "ADL",
+            "room": "C25-A103(L)",
+            "type": "lab"
+          },
+          "3": {
+            "subject": "ADL",
+            "room": "C25-A103(L)",
+            "type": "lab"
+          },
+          "4": {
+            "subject": "ML",
+            "room": "C25-B101",
+            "type": "lab"
+          },
+          "5": {
+            "subject": "AI",
+            "room": "C25-B101",
+            "type": "lecture"
+          }
+        }
+      }
+    },
+    {
+      "id": "CS25",
+      "semester": "Sem 6",
+      "track": "CS-S6",
+      "category": "core",
+      "courseGroupInfo": "5 course group(s)",
+      "days": {
+        "Monday": {
+          "4": {
+            "subject": "ML",
+            "room": "C25-B209",
+            "type": "lab"
+          },
+          "5": {
+            "subject": "AI",
+            "room": "C25-B209",
+            "type": "lecture"
+          },
+          "8": {
+            "subject": "AIL",
+            "room": "C25-B102(L)",
+            "type": "lab"
+          },
+          "9": {
+            "subject": "AIL",
+            "room": "C25-B102(L)",
+            "type": "lab"
+          }
+        },
+        "Tuesday": {
+          "8": {
+            "subject": "UHV",
+            "room": "C25-A111",
+            "type": "lecture"
+          },
+          "9": {
+            "subject": "ML",
+            "room": "C25-A111",
+            "type": "lab"
+          }
+        },
+        "Wednesday": {
+          "3": {
+            "subject": "AI",
+            "room": "C25-B008",
+            "type": "lecture"
+          },
+          "4": {
+            "subject": "ADL",
+            "room": "C25-A104(L)",
+            "type": "lab"
+          },
+          "5": {
+            "subject": "ADL",
+            "room": "C25-A104(L)",
+            "type": "lab"
+          },
+          "6": {
+            "subject": "ADL",
+            "room": "C25-A104(L)",
+            "type": "lab"
+          }
+        },
+        "Thursday": {
+          "3": {
+            "subject": "UHV",
+            "room": "C25-A206",
+            "type": "lecture"
+          },
+          "4": {
+            "subject": "AI",
+            "room": "C25-A206",
+            "type": "lecture"
+          },
+          "5": {
+            "subject": "ML",
+            "room": "C25-A206",
+            "type": "lab"
+          }
+        },
+        "Friday": {
+          "4": {
+            "subject": "UHV",
+            "room": "C25-B106",
+            "type": "lecture"
+          },
+          "5": {
+            "subject": "ML",
+            "room": "C25-B106",
+            "type": "lab"
+          }
+        }
+      }
+    },
+    {
+      "id": "CS26",
+      "semester": "Sem 6",
+      "track": "CS-S6",
+      "category": "core",
+      "courseGroupInfo": "5 course group(s)",
+      "days": {
+        "Monday": {
+          "3": {
+            "subject": "UHV",
+            "room": "C25-A309",
+            "type": "lecture"
+          },
+          "4": {
+            "subject": "AI",
+            "room": "C25-A309",
+            "type": "lecture"
+          },
+          "5": {
+            "subject": "ML",
+            "room": "C25-A309",
+            "type": "lab"
+          }
+        },
+        "Tuesday": {
+          "8": {
+            "subject": "AIL",
+            "room": "C25-B018(L)",
+            "type": "lab"
+          },
+          "9": {
+            "subject": "AIL",
+            "room": "C25-B018(L)",
+            "type": "lab"
+          }
+        },
+        "Wednesday": {
+          "1": {
+            "subject": "ADL",
+            "room": "C25-A102(L)",
+            "type": "lab"
+          },
+          "2": {
+            "subject": "ADL",
+            "room": "C25-A102(L)",
+            "type": "lab"
+          },
+          "3": {
+            "subject": "ADL",
+            "room": "C25-A102(L)",
+            "type": "lab"
+          },
+          "4": {
+            "subject": "ML",
+            "room": "C25-B015",
+            "type": "lab"
+          },
+          "5": {
+            "subject": "AI",
+            "room": "C25-B015",
+            "type": "lecture"
+          }
+        },
+        "Thursday": {
+          "4": {
+            "subject": "UHV",
+            "room": "C25-B119",
+            "type": "lecture"
+          },
+          "5": {
+            "subject": "ML",
+            "room": "C25-B119",
+            "type": "lab"
+          }
+        },
+        "Friday": {
+          "3": {
+            "subject": "UHV",
+            "room": "C25-A208",
+            "type": "lecture"
+          },
+          "4": {
+            "subject": "ML",
+            "room": "C25-A208",
+            "type": "lab"
+          },
+          "5": {
+            "subject": "AI",
+            "room": "C25-A208",
+            "type": "lecture"
+          }
+        }
+      }
+    },
+    {
+      "id": "CS27",
+      "semester": "Sem 6",
+      "track": "CS-S6",
+      "category": "core",
+      "courseGroupInfo": "5 course group(s)",
+      "days": {
+        "Monday": {
+          "3": {
+            "subject": "AI",
+            "room": "C25-A310",
+            "type": "lecture"
+          },
+          "4": {
+            "subject": "ML",
+            "room": "C25-A310",
+            "type": "lab"
+          },
+          "5": {
+            "subject": "UHV",
+            "room": "C25-A310",
+            "type": "lecture"
+          }
+        },
+        "Tuesday": {
+          "8": {
+            "subject": "AIL",
+            "room": "C25-B102(L)",
+            "type": "lab"
+          },
+          "9": {
+            "subject": "AIL",
+            "room": "C25-B102(L)",
+            "type": "lab"
+          }
+        },
+        "Wednesday": {
+          "4": {
+            "subject": "UHV",
+            "room": "C25-B016",
+            "type": "lecture"
+          },
+          "5": {
+            "subject": "ML",
+            "room": "C25-B016",
+            "type": "lab"
+          }
+        },
+        "Thursday": {
+          "1": {
+            "subject": "ADL",
+            "room": "C25-A202(L)",
+            "type": "lab"
+          },
+          "2": {
+            "subject": "ADL",
+            "room": "C25-A202(L)",
+            "type": "lab"
+          },
+          "3": {
+            "subject": "ADL",
+            "room": "C25-A202(L)",
+            "type": "lab"
+          },
+          "4": {
+            "subject": "ML",
+            "room": "C25-B120",
+            "type": "lab"
+          },
+          "5": {
+            "subject": "AI",
+            "room": "C25-B120",
+            "type": "lecture"
+          }
+        },
+        "Friday": {
+          "3": {
+            "subject": "AI",
+            "room": "C25-A209",
+            "type": "lecture"
+          },
+          "4": {
+            "subject": "ML",
+            "room": "C25-A209",
+            "type": "lab"
+          },
+          "5": {
+            "subject": "UHV",
+            "room": "C25-A209",
+            "type": "lecture"
+          }
+        }
+      }
+    },
+    {
+      "id": "CS28",
+      "semester": "Sem 6",
+      "track": "CS-S6",
+      "category": "core",
+      "courseGroupInfo": "5 course group(s)",
+      "days": {
+        "Monday": {
+          "8": {
+            "subject": "AIL",
+            "room": "C25-B103(L)",
+            "type": "lab"
+          },
+          "9": {
+            "subject": "AIL",
+            "room": "C25-B103(L)",
+            "type": "lab"
+          }
+        },
+        "Tuesday": {
+          "3": {
+            "subject": "ML",
+            "room": "C25-A209",
+            "type": "lab"
+          },
+          "4": {
+            "subject": "AI",
+            "room": "C25-A209",
+            "type": "lecture"
+          },
+          "5": {
+            "subject": "UHV",
+            "room": "C25-A209",
+            "type": "lecture"
+          }
+        },
+        "Wednesday": {
+          "4": {
+            "subject": "AI",
+            "room": "C25-B017",
+            "type": "lecture"
+          },
+          "5": {
+            "subject": "ML",
+            "room": "C25-B017",
+            "type": "lab"
+          }
+        },
+        "Thursday": {
+          "3": {
+            "subject": "AI",
+            "room": "C25-A207",
+            "type": "lecture"
+          },
+          "4": {
+            "subject": "UHV",
+            "room": "C25-A207",
+            "type": "lecture"
+          },
+          "5": {
+            "subject": "ML",
+            "room": "C25-A207",
+            "type": "lab"
+          }
+        },
+        "Friday": {
+          "1": {
+            "subject": "ADL",
+            "room": "C25-A104(L)",
+            "type": "lab"
+          },
+          "2": {
+            "subject": "ADL",
+            "room": "C25-A104(L)",
+            "type": "lab"
+          },
+          "3": {
+            "subject": "ADL",
+            "room": "C25-A104(L)",
+            "type": "lab"
+          },
+          "4": {
+            "subject": "ML",
+            "room": "C25-B107",
+            "type": "lab"
+          },
+          "5": {
+            "subject": "UHV",
+            "room": "C25-B107",
+            "type": "lecture"
+          }
+        }
+      }
+    },
+    {
+      "id": "CS29",
+      "semester": "Sem 6",
+      "track": "CS-S6",
+      "category": "core",
+      "courseGroupInfo": "5 course group(s)",
+      "days": {
+        "Monday": {
+          "8": {
+            "subject": "AIL",
+            "room": "C25-B104(L)",
+            "type": "lab"
+          },
+          "9": {
+            "subject": "AIL",
+            "room": "C25-B104(L)",
+            "type": "lab"
+          }
+        },
+        "Tuesday": {
+          "3": {
+            "subject": "UHV",
+            "room": "C25-A210",
+            "type": "lecture"
+          },
+          "4": {
+            "subject": "ML",
+            "room": "C25-A210",
+            "type": "lab"
+          },
+          "5": {
+            "subject": "AI",
+            "room": "C25-A210",
+            "type": "lecture"
+          }
+        },
+        "Wednesday": {
+          "3": {
+            "subject": "ML",
+            "room": "C25-B009",
+            "type": "lab"
+          },
+          "4": {
+            "subject": "ADL",
+            "room": "C25-A112(L)",
+            "type": "lab"
+          },
+          "5": {
+            "subject": "ADL",
+            "room": "C25-A112(L)",
+            "type": "lab"
+          },
+          "6": {
+            "subject": "ADL",
+            "room": "C25-A112(L)",
+            "type": "lab"
+          }
+        },
+        "Thursday": {
+          "3": {
+            "subject": "UHV",
+            "room": "C25-A208",
+            "type": "lecture"
+          },
+          "4": {
+            "subject": "AI",
+            "room": "C25-A208",
+            "type": "lecture"
+          },
+          "5": {
+            "subject": "ML",
+            "room": "C25-A208",
+            "type": "lab"
+          }
+        },
+        "Friday": {
+          "3": {
+            "subject": "ML",
+            "room": "C25-A210",
+            "type": "lab"
+          },
+          "4": {
+            "subject": "AI",
+            "room": "C25-A210",
+            "type": "lecture"
+          },
+          "5": {
+            "subject": "UHV",
+            "room": "C25-A210",
+            "type": "lecture"
+          }
+        }
+      }
+    },
+    {
+      "id": "CS30",
+      "semester": "Sem 6",
+      "track": "CS-S6",
+      "category": "core",
+      "courseGroupInfo": "5 course group(s)",
+      "days": {
+        "Monday": {
+          "3": {
+            "subject": "ML",
+            "room": "C25-A311",
+            "type": "lab"
+          },
+          "4": {
+            "subject": "AI",
+            "room": "C25-A311",
+            "type": "lecture"
+          },
+          "5": {
+            "subject": "UHV",
+            "room": "C25-A311",
+            "type": "lecture"
+          }
+        },
+        "Tuesday": {
+          "8": {
+            "subject": "AIL",
+            "room": "C25-B103(L)",
+            "type": "lab"
+          },
+          "9": {
+            "subject": "AIL",
+            "room": "C25-B103(L)",
+            "type": "lab"
+          }
+        },
+        "Wednesday": {
+          "3": {
+            "subject": "AI",
+            "room": "C25-A210",
+            "type": "lecture"
+          },
+          "4": {
+            "subject": "ML",
+            "room": "C25-A210",
+            "type": "lab"
+          },
+          "5": {
+            "subject": "UHV",
+            "room": "C25-A210",
+            "type": "lecture"
+          }
+        },
+        "Thursday": {
+          "3": {
+            "subject": "AI",
+            "room": "C25-A209",
+            "type": "lecture"
+          },
+          "4": {
+            "subject": "UHV",
+            "room": "C25-A209",
+            "type": "lecture"
+          },
+          "5": {
+            "subject": "ML",
+            "room": "C25-A209",
+            "type": "lab"
+          }
+        },
+        "Friday": {
+          "1": {
+            "subject": "ADL",
+            "room": "C25-A112(L)",
+            "type": "lab"
+          },
+          "2": {
+            "subject": "ADL",
+            "room": "C25-A112(L)",
+            "type": "lab"
+          },
+          "3": {
+            "subject": "ADL",
+            "room": "C25-A112(L)",
+            "type": "lab"
+          },
+          "4": {
+            "subject": "ML",
+            "room": "C25-A307",
+            "type": "lab"
+          }
+        }
+      }
+    },
+    {
+      "id": "CS31",
+      "semester": "Sem 6",
+      "track": "CS-S6",
+      "category": "core",
+      "courseGroupInfo": "5 course group(s)",
+      "days": {
+        "Monday": {
+          "3": {
+            "subject": "ML",
+            "room": "C25-A313",
+            "type": "lab"
+          },
+          "4": {
+            "subject": "AI",
+            "room": "C25-A313",
+            "type": "lecture"
+          },
+          "5": {
+            "subject": "UHV",
+            "room": "C25-A313",
+            "type": "lecture"
+          }
+        },
+        "Tuesday": {
+          "8": {
+            "subject": "AIL",
+            "room": "C25-B104(L)",
+            "type": "lab"
+          },
+          "9": {
+            "subject": "AIL",
+            "room": "C25-B104(L)",
+            "type": "lab"
+          }
+        },
+        "Wednesday": {
+          "1": {
+            "subject": "ADL",
+            "room": "C25-A103(L)",
+            "type": "lab"
+          },
+          "2": {
+            "subject": "ADL",
+            "room": "C25-A103(L)",
+            "type": "lab"
+          },
+          "3": {
+            "subject": "ADL",
+            "room": "C25-A103(L)",
+            "type": "lab"
+          },
+          "4": {
+            "subject": "ML",
+            "room": "C25-B019",
+            "type": "lab"
+          },
+          "5": {
+            "subject": "AI",
+            "room": "C25-B019",
+            "type": "lecture"
+          }
+        },
+        "Thursday": {
+          "4": {
+            "subject": "UHV",
+            "room": "C25-B122",
+            "type": "lecture"
+          },
+          "5": {
+            "subject": "ML",
+            "room": "C25-B122",
+            "type": "lab"
+          }
+        },
+        "Friday": {
+          "3": {
+            "subject": "AI",
+            "room": "C25-A211",
+            "type": "lecture"
+          },
+          "4": {
+            "subject": "ML",
+            "room": "C25-A211",
+            "type": "lab"
+          },
+          "5": {
+            "subject": "UHV",
+            "room": "C25-A211",
+            "type": "lecture"
+          }
+        }
+      }
+    },
+    {
+      "id": "CS32",
+      "semester": "Sem 6",
+      "track": "CS-S6",
+      "category": "core",
+      "courseGroupInfo": "5 course group(s)",
+      "days": {
+        "Monday": {
+          "8": {
+            "subject": "AIL",
+            "room": "C25-B114(L)",
+            "type": "lab"
+          },
+          "9": {
+            "subject": "AIL",
+            "room": "C25-B114(L)",
+            "type": "lab"
+          }
+        },
+        "Tuesday": {
+          "3": {
+            "subject": "ML",
+            "room": "C25-A211",
+            "type": "lab"
+          },
+          "4": {
+            "subject": "AI",
+            "room": "C25-A211",
+            "type": "lecture"
+          },
+          "5": {
+            "subject": "UHV",
+            "room": "C25-A211",
+            "type": "lecture"
+          }
+        },
+        "Wednesday": {
+          "3": {
+            "subject": "ML",
+            "room": "C25-B010",
+            "type": "lab"
+          },
+          "4": {
+            "subject": "ADL",
+            "room": "C25-A202(L)",
+            "type": "lab"
+          },
+          "5": {
+            "subject": "ADL",
+            "room": "C25-A202(L)",
+            "type": "lab"
+          },
+          "6": {
+            "subject": "ADL",
+            "room": "C25-A202(L)",
+            "type": "lab"
+          }
+        },
+        "Thursday": {
+          "3": {
+            "subject": "AI",
+            "room": "C25-A210",
+            "type": "lecture"
+          },
+          "4": {
+            "subject": "ML",
+            "room": "C25-A210",
+            "type": "lab"
+          },
+          "5": {
+            "subject": "UHV",
+            "room": "C25-A210",
+            "type": "lecture"
+          }
+        },
+        "Friday": {
+          "3": {
+            "subject": "AI",
+            "room": "C25-A213",
+            "type": "lecture"
+          },
+          "4": {
+            "subject": "UHV",
+            "room": "C25-A213",
+            "type": "lecture"
+          },
+          "5": {
+            "subject": "ML",
+            "room": "C25-A213",
+            "type": "lab"
+          }
+        }
+      }
+    },
+    {
+      "id": "CS33",
+      "semester": "Sem 6",
+      "track": "CS-S6",
+      "category": "core",
+      "courseGroupInfo": "5 course group(s)",
+      "days": {
+        "Monday": {
+          "3": {
+            "subject": "ML",
+            "room": "C25-A314",
+            "type": "lab"
+          },
+          "4": {
+            "subject": "UHV",
+            "room": "C25-A314",
+            "type": "lecture"
+          },
+          "5": {
+            "subject": "AI",
+            "room": "C25-A314",
+            "type": "lecture"
+          },
+          "8": {
+            "subject": "AIL",
+            "room": "C25-B118(L)",
+            "type": "lab"
+          },
+          "9": {
+            "subject": "AIL",
+            "room": "C25-B118(L)",
+            "type": "lab"
+          }
+        },
+        "Tuesday": {
+          "3": {
+            "subject": "ML",
+            "room": "C25-B106",
+            "type": "lab"
+          },
+          "4": {
+            "subject": "UHV",
+            "room": "C25-B106",
+            "type": "lecture"
+          }
+        },
+        "Wednesday": {
+          "2": {
+            "subject": "ML",
+            "room": "C25-A016",
+            "type": "lab"
+          },
+          "3": {
+            "subject": "AI",
+            "room": "C25-A016",
+            "type": "lecture"
+          }
+        },
+        "Thursday": {
+          "1": {
+            "subject": "ADL",
+            "room": "C25-A203(L)",
+            "type": "lab"
+          },
+          "2": {
+            "subject": "ADL",
+            "room": "C25-A203(L)",
+            "type": "lab"
+          },
+          "3": {
+            "subject": "ADL",
+            "room": "C25-A203(L)",
+            "type": "lab"
+          }
+        },
+        "Friday": {
+          "3": {
+            "subject": "AI",
+            "room": "C25-A214",
+            "type": "lecture"
+          },
+          "4": {
+            "subject": "UHV",
+            "room": "C25-A214",
+            "type": "lecture"
+          },
+          "5": {
+            "subject": "ML",
+            "room": "C25-A214",
+            "type": "lab"
+          }
+        }
+      }
+    },
+    {
+      "id": "CS34",
+      "semester": "Sem 6",
+      "track": "CS-S6",
+      "category": "core",
+      "courseGroupInfo": "5 course group(s)",
+      "days": {
+        "Monday": {
+          "3": {
+            "subject": "AI",
+            "room": "C25-A315",
+            "type": "lecture"
+          },
+          "4": {
+            "subject": "ML",
+            "room": "C25-A315",
+            "type": "lab"
+          },
+          "5": {
+            "subject": "UHV",
+            "room": "C25-A315",
+            "type": "lecture"
+          },
+          "8": {
+            "subject": "AIL",
+            "room": "C25-B202(L)",
+            "type": "lab"
+          },
+          "9": {
+            "subject": "AIL",
+            "room": "C25-B202(L)",
+            "type": "lab"
+          }
+        },
+        "Tuesday": {},
+        "Wednesday": {
+          "3": {
+            "subject": "ML",
+            "room": "C25-B020",
+            "type": "lab"
+          },
+          "4": {
+            "subject": "UHV",
+            "room": "C25-B020",
+            "type": "lecture"
+          }
+        },
+        "Thursday": {
+          "3": {
+            "subject": "ML",
+            "room": "C25-A211",
+            "type": "lab"
+          },
+          "4": {
+            "subject": "AI",
+            "room": "C25-A211",
+            "type": "lecture"
+          },
+          "5": {
+            "subject": "UHV",
+            "room": "C25-A211",
+            "type": "lecture"
+          }
+        },
+        "Friday": {
+          "1": {
+            "subject": "ADL",
+            "room": "C25-A202(L)",
+            "type": "lab"
+          },
+          "2": {
+            "subject": "ADL",
+            "room": "C25-A202(L)",
+            "type": "lab"
+          },
+          "3": {
+            "subject": "ADL",
+            "room": "C25-A202(L)",
+            "type": "lab"
+          },
+          "4": {
+            "subject": "ML",
+            "room": "C25-B108",
+            "type": "lab"
+          },
+          "5": {
+            "subject": "AI",
+            "room": "C25-B108",
+            "type": "lecture"
+          }
+        }
+      }
+    },
+    {
+      "id": "CS35",
+      "semester": "Sem 6",
+      "track": "CS-S6",
+      "category": "core",
+      "courseGroupInfo": "5 course group(s)",
+      "days": {
+        "Monday": {
+          "8": {
+            "subject": "AI",
+            "room": "C25-A208",
+            "type": "lecture"
+          },
+          "9": {
+            "subject": "ML",
+            "room": "C25-A208",
+            "type": "lab"
+          }
+        },
+        "Tuesday": {
+          "8": {
+            "subject": "AIL",
+            "room": "C25-B114(L)",
+            "type": "lab"
+          },
+          "9": {
+            "subject": "AIL",
+            "room": "C25-B114(L)",
+            "type": "lab"
+          }
+        },
+        "Wednesday": {
+          "2": {
+            "subject": "UHV",
+            "room": "C25-A018",
+            "type": "lecture"
+          },
+          "3": {
+            "subject": "ML",
+            "room": "C25-A018",
+            "type": "lab"
+          },
+          "4": {
+            "subject": "ADL",
+            "room": "C25-A203(L)",
+            "type": "lab"
+          },
+          "5": {
+            "subject": "ADL",
+            "room": "C25-A203(L)",
+            "type": "lab"
+          },
+          "6": {
+            "subject": "ADL",
+            "room": "C25-A203(L)",
+            "type": "lab"
+          }
+        },
+        "Thursday": {
+          "3": {
+            "subject": "ML",
+            "room": "C25-A213",
+            "type": "lab"
+          },
+          "4": {
+            "subject": "UHV",
+            "room": "C25-A213",
+            "type": "lecture"
+          },
+          "5": {
+            "subject": "AI",
+            "room": "C25-A213",
+            "type": "lecture"
+          }
+        },
+        "Friday": {
+          "3": {
+            "subject": "UHV",
+            "room": "C25-A215",
+            "type": "lecture"
+          },
+          "4": {
+            "subject": "AI",
+            "room": "C25-A215",
+            "type": "lecture"
+          },
+          "5": {
+            "subject": "ML",
+            "room": "C25-A215",
+            "type": "lab"
+          }
+        }
+      }
+    },
+    {
+      "id": "CS36",
+      "semester": "Sem 6",
+      "track": "CS-S6",
+      "category": "core",
+      "courseGroupInfo": "5 course group(s)",
+      "days": {
+        "Monday": {
+          "8": {
+            "subject": "ML",
+            "room": "C25-A209",
+            "type": "lab"
+          },
+          "9": {
+            "subject": "AI",
+            "room": "C25-A209",
+            "type": "lecture"
+          }
+        },
+        "Tuesday": {
+          "3": {
+            "subject": "UHV",
+            "room": "C25-A213",
+            "type": "lecture"
+          },
+          "4": {
+            "subject": "AI",
+            "room": "C25-A213",
+            "type": "lecture"
+          },
+          "5": {
+            "subject": "ML",
+            "room": "C25-A213",
+            "type": "lab"
+          }
+        },
+        "Wednesday": {
+          "3": {
+            "subject": "AI",
+            "room": "C25-B013",
+            "type": "lecture"
+          },
+          "4": {
+            "subject": "ADL",
+            "room": "C25-A204(L)",
+            "type": "lab"
+          },
+          "5": {
+            "subject": "ADL",
+            "room": "C25-A204(L)",
+            "type": "lab"
+          },
+          "6": {
+            "subject": "ADL",
+            "room": "C25-A204(L)",
+            "type": "lab"
+          }
+        },
+        "Thursday": {
+          "2": {
+            "subject": "AIL",
+            "room": "C25-B114(L)",
+            "type": "lab"
+          },
+          "3": {
+            "subject": "AIL",
+            "room": "C25-B114(L)",
+            "type": "lab"
+          },
+          "4": {
+            "subject": "UHV",
+            "room": "C25-B201",
+            "type": "lecture"
+          },
+          "5": {
+            "subject": "ML",
+            "room": "C25-B201",
+            "type": "lab"
+          }
+        },
+        "Friday": {
+          "4": {
+            "subject": "UHV",
+            "room": "C25-B109",
+            "type": "lecture"
+          },
+          "5": {
+            "subject": "ML",
+            "room": "C25-B109",
+            "type": "lab"
+          }
+        }
+      }
+    },
+    {
+      "id": "CS37",
+      "semester": "Sem 6",
+      "track": "CS-S6",
+      "category": "core",
+      "courseGroupInfo": "5 course group(s)",
+      "days": {
+        "Monday": {
+          "3": {
+            "subject": "AI",
+            "room": "C25-A316",
+            "type": "lecture"
+          },
+          "4": {
+            "subject": "ML",
+            "room": "C25-A316",
+            "type": "lab"
+          },
+          "5": {
+            "subject": "UHV",
+            "room": "C25-A316",
+            "type": "lecture"
+          }
+        },
+        "Tuesday": {
+          "8": {
+            "subject": "AI",
+            "room": "C25-A113",
+            "type": "lecture"
+          },
+          "9": {
+            "subject": "UHV",
+            "room": "C25-A113",
+            "type": "lecture"
+          }
+        },
+        "Wednesday": {
+          "2": {
+            "subject": "AIL",
+            "room": "C25-B203(L)",
+            "type": "lab"
+          },
+          "3": {
+            "subject": "AIL",
+            "room": "C25-B203(L)",
+            "type": "lab"
+          },
+          "4": {
+            "subject": "ML",
+            "room": "C25-B216",
+            "type": "lab"
+          }
+        },
+        "Thursday": {
+          "1": {
+            "subject": "ADL",
+            "room": "C25-A204(L)",
+            "type": "lab"
+          },
+          "2": {
+            "subject": "ADL",
+            "room": "C25-A204(L)",
+            "type": "lab"
+          },
+          "3": {
+            "subject": "ADL",
+            "room": "C25-A204(L)",
+            "type": "lab"
+          },
+          "4": {
+            "subject": "ML",
+            "room": "C25-B206",
+            "type": "lab"
+          },
+          "5": {
+            "subject": "UHV",
+            "room": "C25-B206",
+            "type": "lecture"
+          }
+        },
+        "Friday": {
+          "4": {
+            "subject": "AI",
+            "room": "C25-B110",
+            "type": "lecture"
+          },
+          "5": {
+            "subject": "ML",
+            "room": "C25-B110",
+            "type": "lab"
+          }
+        }
+      }
+    },
+    {
+      "id": "CS38",
+      "semester": "Sem 6",
+      "track": "CS-S6",
+      "category": "core",
+      "courseGroupInfo": "5 course group(s)",
+      "days": {
+        "Monday": {
+          "3": {
+            "subject": "UHV",
+            "room": "C25-A318",
+            "type": "lecture"
+          },
+          "4": {
+            "subject": "AI",
+            "room": "C25-A318",
+            "type": "lecture"
+          },
+          "5": {
+            "subject": "ML",
+            "room": "C25-A318",
+            "type": "lab"
+          }
+        },
+        "Tuesday": {
+          "8": {
+            "subject": "ML",
+            "room": "C25-A114",
+            "type": "lab"
+          },
+          "9": {
+            "subject": "AI",
+            "room": "C25-A114",
+            "type": "lecture"
+          }
+        },
+        "Wednesday": {
+          "2": {
+            "subject": "AIL",
+            "room": "C25-B204(L)",
+            "type": "lab"
+          },
+          "3": {
+            "subject": "AIL",
+            "room": "C25-B204(L)",
+            "type": "lab"
+          },
+          "4": {
+            "subject": "UHV",
+            "room": "C25-B022",
+            "type": "lecture"
+          },
+          "5": {
+            "subject": "ML",
+            "room": "C25-B022",
+            "type": "lab"
+          }
+        },
+        "Thursday": {
+          "4": {
+            "subject": "AI",
+            "room": "C25-B207",
+            "type": "lecture"
+          },
+          "5": {
+            "subject": "ML",
+            "room": "C25-B207",
+            "type": "lab"
+          }
+        },
+        "Friday": {
+          "1": {
+            "subject": "ADL",
+            "room": "C25-A203(L)",
+            "type": "lab"
+          },
+          "2": {
+            "subject": "ADL",
+            "room": "C25-A203(L)",
+            "type": "lab"
+          },
+          "3": {
+            "subject": "ADL",
+            "room": "C25-A203(L)",
+            "type": "lab"
+          },
+          "4": {
+            "subject": "UHV",
+            "room": "C25-B219",
+            "type": "lecture"
+          }
+        }
+      }
+    },
+    {
+      "id": "CS39",
+      "semester": "Sem 6",
+      "track": "CS-S6",
+      "category": "core",
+      "courseGroupInfo": "5 course group(s)",
+      "days": {
+        "Monday": {
+          "8": {
+            "subject": "ML",
+            "room": "C25-A210",
+            "type": "lab"
+          },
+          "9": {
+            "subject": "UHV",
+            "room": "C25-A210",
+            "type": "lecture"
+          }
+        },
+        "Tuesday": {
+          "8": {
+            "subject": "ML",
+            "room": "C25-A115",
+            "type": "lab"
+          },
+          "9": {
+            "subject": "AI",
+            "room": "C25-A115",
+            "type": "lecture"
+          }
+        },
+        "Wednesday": {
+          "1": {
+            "subject": "ADL",
+            "room": "C25-A104(L)",
+            "type": "lab"
+          },
+          "2": {
+            "subject": "ADL",
+            "room": "C25-A104(L)",
+            "type": "lab"
+          },
+          "3": {
+            "subject": "ADL",
+            "room": "C25-A104(L)",
+            "type": "lab"
+          },
+          "4": {
+            "subject": "AI",
+            "room": "C25-B217",
+            "type": "lecture"
+          }
+        },
+        "Thursday": {
+          "2": {
+            "subject": "AIL",
+            "room": "C25-B118(L)",
+            "type": "lab"
+          },
+          "3": {
+            "subject": "AIL",
+            "room": "C25-B118(L)",
+            "type": "lab"
+          },
+          "4": {
+            "subject": "ML",
+            "room": "C25-B208",
+            "type": "lab"
+          },
+          "5": {
+            "subject": "UHV",
+            "room": "C25-B208",
+            "type": "lecture"
+          }
+        },
+        "Friday": {
+          "3": {
+            "subject": "UHV",
+            "room": "C25-A216",
+            "type": "lecture"
+          },
+          "4": {
+            "subject": "ML",
+            "room": "C25-A216",
+            "type": "lab"
+          },
+          "5": {
+            "subject": "AI",
+            "room": "C25-A216",
+            "type": "lecture"
+          }
+        }
+      }
+    },
+    {
+      "id": "CS40",
+      "semester": "Sem 6",
+      "track": "CS-S6",
+      "category": "core",
+      "courseGroupInfo": "5 course group(s)",
+      "days": {
+        "Monday": {
+          "3": {
+            "subject": "AI",
+            "room": "C25-B001",
+            "type": "lecture"
+          },
+          "4": {
+            "subject": "UHV",
+            "room": "C25-B001",
+            "type": "lecture"
+          },
+          "5": {
+            "subject": "ML",
+            "room": "C25-B001",
+            "type": "lab"
+          }
+        },
+        "Tuesday": {
+          "8": {
+            "subject": "AIL",
+            "room": "C25-B118(L)",
+            "type": "lab"
+          },
+          "9": {
+            "subject": "AIL",
+            "room": "C25-B118(L)",
+            "type": "lab"
+          }
+        },
+        "Wednesday": {
+          "2": {
+            "subject": "ML",
+            "room": "C25-A211",
+            "type": "lab"
+          },
+          "3": {
+            "subject": "UHV",
+            "room": "C25-A211",
+            "type": "lecture"
+          },
+          "4": {
+            "subject": "AI",
+            "room": "C25-A211",
+            "type": "lecture"
+          }
+        },
+        "Thursday": {
+          "4": {
+            "subject": "UHV",
+            "room": "C25-B209",
+            "type": "lecture"
+          },
+          "5": {
+            "subject": "ML",
+            "room": "C25-B209",
+            "type": "lab"
+          }
+        },
+        "Friday": {
+          "1": {
+            "subject": "ADL",
+            "room": "C25-A204(L)",
+            "type": "lab"
+          },
+          "2": {
+            "subject": "ADL",
+            "room": "C25-A204(L)",
+            "type": "lab"
+          },
+          "3": {
+            "subject": "ADL",
+            "room": "C25-A204(L)",
+            "type": "lab"
+          },
+          "4": {
+            "subject": "ML",
+            "room": "C25-B113",
+            "type": "lab"
+          },
+          "5": {
+            "subject": "AI",
+            "room": "C25-B113",
+            "type": "lecture"
+          }
+        }
+      }
+    },
+    {
+      "id": "CS41",
+      "semester": "Sem 6",
+      "track": "CS-S6",
+      "category": "core",
+      "courseGroupInfo": "5 course group(s)",
+      "days": {
+        "Monday": {
+          "3": {
+            "subject": "ML",
+            "room": "C25-B006",
+            "type": "lab"
+          },
+          "4": {
+            "subject": "UHV",
+            "room": "C25-B006",
+            "type": "lecture"
+          },
+          "5": {
+            "subject": "AI",
+            "room": "C25-B006",
+            "type": "lecture"
+          }
+        },
+        "Tuesday": {
+          "3": {
+            "subject": "UHV",
+            "room": "C25-A214",
+            "type": "lecture"
+          },
+          "4": {
+            "subject": "AI",
+            "room": "C25-A214",
+            "type": "lecture"
+          },
+          "5": {
+            "subject": "ML",
+            "room": "C25-A214",
+            "type": "lab"
+          }
+        },
+        "Wednesday": {
+          "4": {
+            "subject": "ADL",
+            "room": "C25-A212(L)",
+            "type": "lab"
+          },
+          "5": {
+            "subject": "ADL",
+            "room": "C25-A212(L)",
+            "type": "lab"
+          },
+          "6": {
+            "subject": "ADL",
+            "room": "C25-A212(L)",
+            "type": "lab"
+          }
+        },
+        "Thursday": {
+          "2": {
+            "subject": "AIL",
+            "room": "C25-B202(L)",
+            "type": "lab"
+          },
+          "3": {
+            "subject": "AIL",
+            "room": "C25-B202(L)",
+            "type": "lab"
+          },
+          "4": {
+            "subject": "ML",
+            "room": "C25-B210",
+            "type": "lab"
+          },
+          "5": {
+            "subject": "UHV",
+            "room": "C25-B210",
+            "type": "lecture"
+          }
+        },
+        "Friday": {
+          "3": {
+            "subject": "AI",
+            "room": "C25-B115",
+            "type": "lecture"
+          },
+          "4": {
+            "subject": "ML",
+            "room": "C25-B115",
+            "type": "lab"
+          }
+        }
+      }
+    },
+    {
+      "id": "CS42",
+      "semester": "Sem 6",
+      "track": "CS-S6",
+      "category": "core",
+      "courseGroupInfo": "5 course group(s)",
+      "days": {
+        "Monday": {
+          "3": {
+            "subject": "UHV",
+            "room": "C25-B007",
+            "type": "lecture"
+          },
+          "4": {
+            "subject": "AI",
+            "room": "C25-B007",
+            "type": "lecture"
+          },
+          "5": {
+            "subject": "ML",
+            "room": "C25-B007",
+            "type": "lab"
+          }
+        },
+        "Tuesday": {
+          "3": {
+            "subject": "AI",
+            "room": "C25-A215",
+            "type": "lecture"
+          },
+          "4": {
+            "subject": "UHV",
+            "room": "C25-A215",
+            "type": "lecture"
+          },
+          "5": {
+            "subject": "ML",
+            "room": "C25-A215",
+            "type": "lab"
+          },
+          "8": {
+            "subject": "AIL",
+            "room": "C25-B202(L)",
+            "type": "lab"
+          },
+          "9": {
+            "subject": "AIL",
+            "room": "C25-B202(L)",
+            "type": "lab"
+          }
+        },
+        "Wednesday": {
+          "4": {
+            "subject": "ML",
+            "room": "C25-B219",
+            "type": "lab"
+          }
+        },
+        "Thursday": {
+          "1": {
+            "subject": "ADL",
+            "room": "C25-A212(L)",
+            "type": "lab"
+          },
+          "2": {
+            "subject": "ADL",
+            "room": "C25-A212(L)",
+            "type": "lab"
+          },
+          "3": {
+            "subject": "ADL",
+            "room": "C25-A212(L)",
+            "type": "lab"
+          },
+          "4": {
+            "subject": "UHV",
+            "room": "C25-B213",
+            "type": "lecture"
+          },
+          "5": {
+            "subject": "ML",
+            "room": "C25-B213",
+            "type": "lab"
+          }
+        },
+        "Friday": {
+          "5": {
+            "subject": "AI",
+            "room": "C25-A311",
+            "type": "lecture"
+          }
+        }
+      }
+    },
+    {
+      "id": "CS43",
+      "semester": "Sem 6",
+      "track": "CS-S6",
+      "category": "core",
+      "courseGroupInfo": "5 course group(s)",
+      "days": {
+        "Monday": {
+          "3": {
+            "subject": "AI",
+            "room": "C25-B008",
+            "type": "lecture"
+          },
+          "4": {
+            "subject": "UHV",
+            "room": "C25-B008",
+            "type": "lecture"
+          },
+          "5": {
+            "subject": "ML",
+            "room": "C25-B008",
+            "type": "lab"
+          },
+          "8": {
+            "subject": "AIL",
+            "room": "C25-B203(L)",
+            "type": "lab"
+          },
+          "9": {
+            "subject": "AIL",
+            "room": "C25-B203(L)",
+            "type": "lab"
+          }
+        },
+        "Tuesday": {
+          "3": {
+            "subject": "UHV",
+            "room": "C25-A216",
+            "type": "lecture"
+          },
+          "4": {
+            "subject": "ML",
+            "room": "C25-A216",
+            "type": "lab"
+          },
+          "5": {
+            "subject": "AI",
+            "room": "C25-A216",
+            "type": "lecture"
+          }
+        },
+        "Wednesday": {
+          "1": {
+            "subject": "ADL",
+            "room": "C25-A112(L)",
+            "type": "lab"
+          },
+          "2": {
+            "subject": "ADL",
+            "room": "C25-A112(L)",
+            "type": "lab"
+          },
+          "3": {
+            "subject": "ADL",
+            "room": "C25-A112(L)",
+            "type": "lab"
+          },
+          "4": {
+            "subject": "AI",
+            "room": "C25-B101",
+            "type": "lecture"
+          },
+          "5": {
+            "subject": "ML",
+            "room": "C25-B101",
+            "type": "lab"
+          }
+        },
+        "Thursday": {
+          "5": {
+            "subject": "ML",
+            "room": "C25-B009",
+            "type": "lab"
+          }
+        },
+        "Friday": {
+          "5": {
+            "subject": "UHV",
+            "room": "C25-A313",
+            "type": "lecture"
+          }
+        }
+      }
+    },
+    {
+      "id": "CS44",
+      "semester": "Sem 6",
+      "track": "CS-S6",
+      "category": "core",
+      "courseGroupInfo": "5 course group(s)",
+      "days": {
+        "Monday": {
+          "8": {
+            "subject": "UHV",
+            "room": "C25-A211",
+            "type": "lecture"
+          },
+          "9": {
+            "subject": "ML",
+            "room": "C25-A211",
+            "type": "lab"
+          }
+        },
+        "Tuesday": {
+          "3": {
+            "subject": "ML",
+            "room": "C25-A218",
+            "type": "lab"
+          },
+          "4": {
+            "subject": "AI",
+            "room": "C25-A218",
+            "type": "lecture"
+          },
+          "5": {
+            "subject": "UHV",
+            "room": "C25-A218",
+            "type": "lecture"
+          },
+          "8": {
+            "subject": "AIL",
+            "room": "C25-B203(L)",
+            "type": "lab"
+          },
+          "9": {
+            "subject": "AIL",
+            "room": "C25-B203(L)",
+            "type": "lab"
+          }
+        },
+        "Wednesday": {
+          "3": {
+            "subject": "AI",
+            "room": "C25-B106",
+            "type": "lecture"
+          },
+          "4": {
+            "subject": "UHV",
+            "room": "C25-B106",
+            "type": "lecture"
+          }
+        },
+        "Thursday": {
+          "5": {
+            "subject": "ML",
+            "room": "C25-B010",
+            "type": "lab"
+          }
+        },
+        "Friday": {
+          "1": {
+            "subject": "ADL",
+            "room": "C25-A212(L)",
+            "type": "lab"
+          },
+          "2": {
+            "subject": "ADL",
+            "room": "C25-A212(L)",
+            "type": "lab"
+          },
+          "3": {
+            "subject": "ADL",
+            "room": "C25-A212(L)",
+            "type": "lab"
+          },
+          "4": {
+            "subject": "ML",
+            "room": "C25-B116",
+            "type": "lab"
+          },
+          "5": {
+            "subject": "AI",
+            "room": "C25-B116",
+            "type": "lecture"
+          }
+        }
+      }
+    },
+    {
+      "id": "CS45",
+      "semester": "Sem 6",
+      "track": "CS-S6",
+      "category": "core",
+      "courseGroupInfo": "5 course group(s)",
+      "days": {
+        "Monday": {
+          "3": {
+            "subject": "AI",
+            "room": "C25-B009",
+            "type": "lecture"
+          },
+          "4": {
+            "subject": "ML",
+            "room": "C25-B009",
+            "type": "lab"
+          },
+          "5": {
+            "subject": "UHV",
+            "room": "C25-B009",
+            "type": "lecture"
+          }
+        },
+        "Tuesday": {
+          "3": {
+            "subject": "ML",
+            "room": "C25-B107",
+            "type": "lab"
+          },
+          "4": {
+            "subject": "AI",
+            "room": "C25-B107",
+            "type": "lecture"
+          },
+          "8": {
+            "subject": "AIL",
+            "room": "C25-B204(L)",
+            "type": "lab"
+          },
+          "9": {
+            "subject": "AIL",
+            "room": "C25-B204(L)",
+            "type": "lab"
+          }
+        },
+        "Wednesday": {
+          "3": {
+            "subject": "UHV",
+            "room": "C25-B107",
+            "type": "lecture"
+          },
+          "4": {
+            "subject": "ML",
+            "room": "C25-B107",
+            "type": "lab"
+          }
+        },
+        "Thursday": {
+          "1": {
+            "subject": "ADL",
+            "room": "C25-A302(L)",
+            "type": "lab"
+          },
+          "2": {
+            "subject": "ADL",
+            "room": "C25-A302(L)",
+            "type": "lab"
+          },
+          "3": {
+            "subject": "ADL",
+            "room": "C25-A302(L)",
+            "type": "lab"
+          },
+          "4": {
+            "subject": "AI",
+            "room": "C25-B215",
+            "type": "lecture"
+          },
+          "5": {
+            "subject": "UHV",
+            "room": "C25-B215",
+            "type": "lecture"
+          }
+        },
+        "Friday": {
+          "5": {
+            "subject": "ML",
+            "room": "C25-A314",
+            "type": "lab"
+          }
+        }
+      }
+    },
+    {
+      "id": "CS46",
+      "semester": "Sem 6",
+      "track": "CS-S6",
+      "category": "core",
+      "courseGroupInfo": "5 course group(s)",
+      "days": {
+        "Monday": {
+          "4": {
+            "subject": "UHV",
+            "room": "C25-B210",
+            "type": "lecture"
+          },
+          "5": {
+            "subject": "ML",
+            "room": "C25-B210",
+            "type": "lab"
+          }
+        },
+        "Tuesday": {
+          "8": {
+            "subject": "ML",
+            "room": "C25-A116",
+            "type": "lab"
+          },
+          "9": {
+            "subject": "AI",
+            "room": "C25-A116",
+            "type": "lecture"
+          }
+        },
+        "Wednesday": {
+          "2": {
+            "subject": "AIL",
+            "room": "C25-B212(L)",
+            "type": "lab"
+          },
+          "3": {
+            "subject": "AIL",
+            "room": "C25-B212(L)",
+            "type": "lab"
+          },
+          "4": {
+            "subject": "ML",
+            "room": "C25-B108",
+            "type": "lab"
+          },
+          "5": {
+            "subject": "AI",
+            "room": "C25-B108",
+            "type": "lecture"
+          }
+        },
+        "Thursday": {
+          "4": {
+            "subject": "ML",
+            "room": "C25-B216",
+            "type": "lab"
+          },
+          "5": {
+            "subject": "UHV",
+            "room": "C25-B216",
+            "type": "lecture"
+          }
+        },
+        "Friday": {
+          "1": {
+            "subject": "ADL",
+            "room": "C25-A302(L)",
+            "type": "lab"
+          },
+          "2": {
+            "subject": "ADL",
+            "room": "C25-A302(L)",
+            "type": "lab"
+          },
+          "3": {
+            "subject": "ADL",
+            "room": "C25-A302(L)",
+            "type": "lab"
+          },
+          "4": {
+            "subject": "AI",
+            "room": "C25-B117",
+            "type": "lecture"
+          },
+          "5": {
+            "subject": "UHV",
+            "room": "C25-B117",
+            "type": "lecture"
+          }
+        }
+      }
+    },
+    {
+      "id": "CS47",
+      "semester": "Sem 6",
+      "track": "CS-S6",
+      "category": "core",
+      "courseGroupInfo": "5 course group(s)",
+      "days": {
+        "Monday": {
+          "3": {
+            "subject": "ML",
+            "room": "C25-B010",
+            "type": "lab"
+          },
+          "4": {
+            "subject": "AI",
+            "room": "C25-B010",
+            "type": "lecture"
+          },
+          "5": {
+            "subject": "UHV",
+            "room": "C25-B010",
+            "type": "lecture"
+          }
+        },
+        "Tuesday": {
+          "3": {
+            "subject": "UHV",
+            "room": "C25-A301",
+            "type": "lecture"
+          },
+          "4": {
+            "subject": "ML",
+            "room": "C25-A301",
+            "type": "lab"
+          },
+          "5": {
+            "subject": "AI",
+            "room": "C25-A301",
+            "type": "lecture"
+          }
+        },
+        "Wednesday": {
+          "5": {
+            "subject": "AIL",
+            "room": "C25-B212(L)",
+            "type": "lab"
+          },
+          "6": {
+            "subject": "AIL",
+            "room": "C25-B212(L)",
+            "type": "lab"
+          }
+        },
+        "Thursday": {
+          "1": {
+            "subject": "ADL",
+            "room": "C25-A303(L)",
+            "type": "lab"
+          },
+          "2": {
+            "subject": "ADL",
+            "room": "C25-A303(L)",
+            "type": "lab"
+          },
+          "3": {
+            "subject": "ADL",
+            "room": "C25-A303(L)",
+            "type": "lab"
+          },
+          "4": {
+            "subject": "UHV",
+            "room": "C25-B217",
+            "type": "lecture"
+          },
+          "5": {
+            "subject": "ML",
+            "room": "C25-B217",
+            "type": "lab"
+          }
+        },
+        "Friday": {
+          "4": {
+            "subject": "ML",
+            "room": "C25-B119",
+            "type": "lab"
+          },
+          "5": {
+            "subject": "AI",
+            "room": "C25-B119",
+            "type": "lecture"
+          }
+        }
+      }
+    },
+    {
+      "id": "CS48",
+      "semester": "Sem 6",
+      "track": "CS-S6",
+      "category": "core",
+      "courseGroupInfo": "5 course group(s)",
+      "days": {
+        "Monday": {
+          "3": {
+            "subject": "AI",
+            "room": "C25-B013",
+            "type": "lecture"
+          },
+          "4": {
+            "subject": "UHV",
+            "room": "C25-B013",
+            "type": "lecture"
+          },
+          "5": {
+            "subject": "ML",
+            "room": "C25-B013",
+            "type": "lab"
+          }
+        },
+        "Tuesday": {
+          "8": {
+            "subject": "AI",
+            "room": "C25-A118",
+            "type": "lecture"
+          },
+          "9": {
+            "subject": "ML",
+            "room": "C25-A118",
+            "type": "lab"
+          }
+        },
+        "Wednesday": {
+          "3": {
+            "subject": "UHV",
+            "room": "C25-B015",
+            "type": "lecture"
+          },
+          "4": {
+            "subject": "ADL",
+            "room": "C25-A302(L)",
+            "type": "lab"
+          },
+          "5": {
+            "subject": "ADL",
+            "room": "C25-A302(L)",
+            "type": "lab"
+          },
+          "6": {
+            "subject": "ADL",
+            "room": "C25-A302(L)",
+            "type": "lab"
+          }
+        },
+        "Thursday": {
+          "2": {
+            "subject": "AIL",
+            "room": "C25-B203(L)",
+            "type": "lab"
+          },
+          "3": {
+            "subject": "AIL",
+            "room": "C25-B203(L)",
+            "type": "lab"
+          },
+          "4": {
+            "subject": "ML",
+            "room": "C25-A214",
+            "type": "lab"
+          },
+          "5": {
+            "subject": "UHV",
+            "room": "C25-A214",
+            "type": "lecture"
+          },
+          "6": {
+            "subject": "AI",
+            "room": "C25-A214",
+            "type": "lecture"
+          }
+        },
+        "Friday": {
+          "3": {
+            "subject": "ML",
+            "room": "C25-B019",
+            "type": "lab"
+          }
+        }
+      }
+    },
+    {
+      "id": "CS49",
+      "semester": "Sem 6",
+      "track": "CS-S6",
+      "category": "core",
+      "courseGroupInfo": "5 course group(s)",
+      "days": {
+        "Monday": {
+          "3": {
+            "subject": "UHV",
+            "room": "C25-B015",
+            "type": "lecture"
+          },
+          "4": {
+            "subject": "AI",
+            "room": "C25-B015",
+            "type": "lecture"
+          },
+          "5": {
+            "subject": "ML",
+            "room": "C25-B015",
+            "type": "lab"
+          }
+        },
+        "Tuesday": {
+          "8": {
+            "subject": "ML",
+            "room": "C25-A201",
+            "type": "lab"
+          },
+          "9": {
+            "subject": "AI",
+            "room": "C25-A201",
+            "type": "lecture"
+          }
+        },
+        "Wednesday": {
+          "1": {
+            "subject": "ADL",
+            "room": "C25-A202(L)",
+            "type": "lab"
+          },
+          "2": {
+            "subject": "ADL",
+            "room": "C25-A202(L)",
+            "type": "lab"
+          },
+          "3": {
+            "subject": "ADL",
+            "room": "C25-A202(L)",
+            "type": "lab"
+          }
+        },
+        "Thursday": {
+          "2": {
+            "subject": "AIL",
+            "room": "C25-B204(L)",
+            "type": "lab"
+          },
+          "3": {
+            "subject": "AIL",
+            "room": "C25-B204(L)",
+            "type": "lab"
+          },
+          "4": {
+            "subject": "UHV",
+            "room": "C25-B219",
+            "type": "lecture"
+          },
+          "5": {
+            "subject": "ML",
+            "room": "C25-B219",
+            "type": "lab"
+          }
+        },
+        "Friday": {
+          "3": {
+            "subject": "AI",
+            "room": "C25-A218",
+            "type": "lecture"
+          },
+          "4": {
+            "subject": "ML",
+            "room": "C25-A218",
+            "type": "lab"
+          },
+          "5": {
+            "subject": "UHV",
+            "room": "C25-A218",
+            "type": "lecture"
+          }
+        }
+      }
+    },
+    {
+      "id": "CS50",
+      "semester": "Sem 6",
+      "track": "CS-S6",
+      "category": "core",
+      "courseGroupInfo": "5 course group(s)",
+      "days": {
+        "Monday": {
+          "8": {
+            "subject": "AI",
+            "room": "C25-A213",
+            "type": "lecture"
+          },
+          "9": {
+            "subject": "ML",
+            "room": "C25-A213",
+            "type": "lab"
+          }
+        },
+        "Tuesday": {
+          "8": {
+            "subject": "ML",
+            "room": "C25-A206",
+            "type": "lab"
+          },
+          "9": {
+            "subject": "UHV",
+            "room": "C25-A206",
+            "type": "lecture"
+          }
+        },
+        "Wednesday": {
+          "2": {
+            "subject": "AIL",
+            "room": "C25-B214(L)",
+            "type": "lab"
+          },
+          "3": {
+            "subject": "AIL",
+            "room": "C25-B214(L)",
+            "type": "lab"
+          },
+          "5": {
+            "subject": "AI",
+            "room": "C25-A211",
+            "type": "lecture"
+          },
+          "6": {
+            "subject": "ML",
+            "room": "C25-A211",
+            "type": "lab"
+          }
+        },
+        "Thursday": {
+          "4": {
+            "subject": "UHV",
+            "room": "C25-B220",
+            "type": "lecture"
+          },
+          "5": {
+            "subject": "AI",
+            "room": "C25-B220",
+            "type": "lecture"
+          }
+        },
+        "Friday": {
+          "1": {
+            "subject": "ADL",
+            "room": "C25-A303(L)",
+            "type": "lab"
+          },
+          "2": {
+            "subject": "ADL",
+            "room": "C25-A303(L)",
+            "type": "lab"
+          },
+          "3": {
+            "subject": "ADL",
+            "room": "C25-A303(L)",
+            "type": "lab"
+          },
+          "4": {
+            "subject": "ML",
+            "room": "C25-B120",
+            "type": "lab"
+          },
+          "5": {
+            "subject": "UHV",
+            "room": "C25-B120",
+            "type": "lecture"
+          }
+        }
+      }
+    },
+    {
+      "id": "CS51",
+      "semester": "Sem 6",
+      "track": "CS-S6",
+      "category": "core",
+      "courseGroupInfo": "5 course group(s)",
+      "days": {
+        "Monday": {
+          "8": {
+            "subject": "ML",
+            "room": "C25-A214",
+            "type": "lab"
+          },
+          "9": {
+            "subject": "UHV",
+            "room": "C25-A214",
+            "type": "lecture"
+          }
+        },
+        "Tuesday": {
+          "3": {
+            "subject": "AI",
+            "room": "C25-A306",
+            "type": "lecture"
+          },
+          "4": {
+            "subject": "UHV",
+            "room": "C25-A306",
+            "type": "lecture"
+          },
+          "5": {
+            "subject": "ML",
+            "room": "C25-A306",
+            "type": "lab"
+          }
+        },
+        "Wednesday": {
+          "3": {
+            "subject": "ML",
+            "room": "C25-B016",
+            "type": "lab"
+          },
+          "4": {
+            "subject": "ADL",
+            "room": "C25-A303(L)",
+            "type": "lab"
+          },
+          "5": {
+            "subject": "ADL",
+            "room": "C25-A303(L)",
+            "type": "lab"
+          },
+          "6": {
+            "subject": "ADL",
+            "room": "C25-A303(L)",
+            "type": "lab"
+          }
+        },
+        "Thursday": {
+          "4": {
+            "subject": "ML",
+            "room": "C25-B222",
+            "type": "lab"
+          },
+          "5": {
+            "subject": "AI",
+            "room": "C25-B222",
+            "type": "lecture"
+          }
+        },
+        "Friday": {
+          "2": {
+            "subject": "AIL",
+            "room": "C25-B203(L)",
+            "type": "lab"
+          },
+          "3": {
+            "subject": "AIL",
+            "room": "C25-B203(L)",
+            "type": "lab"
+          },
+          "4": {
+            "subject": "UHV",
+            "room": "C25-B122",
+            "type": "lecture"
+          },
+          "5": {
+            "subject": "AI",
+            "room": "C25-B122",
+            "type": "lecture"
+          }
+        }
+      }
+    },
+    {
+      "id": "CS52",
+      "semester": "Sem 6",
+      "track": "CS-S6",
+      "category": "core",
+      "courseGroupInfo": "5 course group(s)",
+      "days": {
+        "Monday": {
+          "8": {
+            "subject": "ML",
+            "room": "C25-A215",
+            "type": "lab"
+          },
+          "9": {
+            "subject": "UHV",
+            "room": "C25-A215",
+            "type": "lecture"
+          }
+        },
+        "Tuesday": {
+          "3": {
+            "subject": "UHV",
+            "room": "C25-A113",
+            "type": "lecture"
+          },
+          "8": {
+            "subject": "AI",
+            "room": "C25-A207",
+            "type": "lecture"
+          },
+          "9": {
+            "subject": "ML",
+            "room": "C25-A207",
+            "type": "lab"
+          }
+        },
+        "Wednesday": {
+          "3": {
+            "subject": "AI",
+            "room": "C25-B017",
+            "type": "lecture"
+          },
+          "4": {
+            "subject": "ADL",
+            "room": "C25-A304(L)",
+            "type": "lab"
+          },
+          "5": {
+            "subject": "ADL",
+            "room": "C25-A304(L)",
+            "type": "lab"
+          },
+          "6": {
+            "subject": "ADL",
+            "room": "C25-A304(L)",
+            "type": "lab"
+          }
+        },
+        "Thursday": {
+          "2": {
+            "subject": "AIL",
+            "room": "C25-B212(L)",
+            "type": "lab"
+          },
+          "3": {
+            "subject": "AIL",
+            "room": "C25-B212(L)",
+            "type": "lab"
+          },
+          "4": {
+            "subject": "AI",
+            "room": "C25-B301",
+            "type": "lecture"
+          },
+          "5": {
+            "subject": "ML",
+            "room": "C25-B301",
+            "type": "lab"
+          }
+        },
+        "Friday": {
+          "3": {
+            "subject": "ML",
+            "room": "C25-B020",
+            "type": "lab"
+          },
+          "5": {
+            "subject": "UHV",
+            "room": "C25-A315",
+            "type": "lecture"
+          }
+        }
+      }
+    },
+    {
+      "id": "CS53",
+      "semester": "Sem 6",
+      "track": "CS-S6",
+      "category": "core",
+      "courseGroupInfo": "5 course group(s)",
+      "days": {
+        "Monday": {
+          "4": {
+            "subject": "ML",
+            "room": "C25-B213",
+            "type": "lab"
+          },
+          "5": {
+            "subject": "AI",
+            "room": "C25-B213",
+            "type": "lecture"
+          },
+          "8": {
+            "subject": "AIL",
+            "room": "C25-B204(L)",
+            "type": "lab"
+          },
+          "9": {
+            "subject": "AIL",
+            "room": "C25-B204(L)",
+            "type": "lab"
+          }
+        },
+        "Tuesday": {
+          "8": {
+            "subject": "ML",
+            "room": "C25-A208",
+            "type": "lab"
+          },
+          "9": {
+            "subject": "UHV",
+            "room": "C25-A208",
+            "type": "lecture"
+          }
+        },
+        "Wednesday": {
+          "3": {
+            "subject": "AI",
+            "room": "C25-A213",
+            "type": "lecture"
+          },
+          "4": {
+            "subject": "ML",
+            "room": "C25-A213",
+            "type": "lab"
+          },
+          "5": {
+            "subject": "UHV",
+            "room": "C25-A213",
+            "type": "lecture"
+          }
+        },
+        "Thursday": {
+          "1": {
+            "subject": "ADL",
+            "room": "C25-A304(L)",
+            "type": "lab"
+          },
+          "2": {
+            "subject": "ADL",
+            "room": "C25-A304(L)",
+            "type": "lab"
+          },
+          "3": {
+            "subject": "ADL",
+            "room": "C25-A304(L)",
+            "type": "lab"
+          },
+          "4": {
+            "subject": "AI",
+            "room": "C25-B306",
+            "type": "lecture"
+          },
+          "5": {
+            "subject": "UHV",
+            "room": "C25-B306",
+            "type": "lecture"
+          }
+        },
+        "Friday": {
+          "5": {
+            "subject": "ML",
+            "room": "C25-A318",
+            "type": "lab"
+          }
+        }
+      }
+    },
+    {
+      "id": "CS54",
+      "semester": "Sem 6",
+      "track": "CS-S6",
+      "category": "core",
+      "courseGroupInfo": "5 course group(s)",
+      "days": {
+        "Monday": {
+          "3": {
+            "subject": "UHV",
+            "room": "C25-B016",
+            "type": "lecture"
+          },
+          "4": {
+            "subject": "AI",
+            "room": "C25-B016",
+            "type": "lecture"
+          },
+          "5": {
+            "subject": "ML",
+            "room": "C25-B016",
+            "type": "lab"
+          },
+          "8": {
+            "subject": "AIL",
+            "room": "C25-B212(L)",
+            "type": "lab"
+          },
+          "9": {
+            "subject": "AIL",
+            "room": "C25-B212(L)",
+            "type": "lab"
+          }
+        },
+        "Tuesday": {
+          "3": {
+            "subject": "UHV",
+            "room": "C25-A307",
+            "type": "lecture"
+          },
+          "4": {
+            "subject": "ML",
+            "room": "C25-A307",
+            "type": "lab"
+          },
+          "5": {
+            "subject": "AI",
+            "room": "C25-A307",
+            "type": "lecture"
+          }
+        },
+        "Wednesday": {
+          "5": {
+            "subject": "AI",
+            "room": "C25-B107",
+            "type": "lecture"
+          }
+        },
+        "Thursday": {
+          "3": {
+            "subject": "ML",
+            "room": "C25-B307",
+            "type": "lab"
+          },
+          "4": {
+            "subject": "UHV",
+            "room": "C25-B307",
+            "type": "lecture"
+          }
+        },
+        "Friday": {
+          "1": {
+            "subject": "ADL",
+            "room": "C25-A304(L)",
+            "type": "lab"
+          },
+          "2": {
+            "subject": "ADL",
+            "room": "C25-A304(L)",
+            "type": "lab"
+          },
+          "3": {
+            "subject": "ADL",
+            "room": "C25-A304(L)",
+            "type": "lab"
+          },
+          "5": {
+            "subject": "ML",
+            "room": "C25-B115",
+            "type": "lab"
+          }
+        }
+      }
+    },
+    {
+      "id": "CS55",
+      "semester": "Sem 6",
+      "track": "CS-S6",
+      "category": "core",
+      "courseGroupInfo": "5 course group(s)",
+      "days": {
+        "Monday": {
+          "8": {
+            "subject": "AI",
+            "room": "C25-A216",
+            "type": "lecture"
+          },
+          "9": {
+            "subject": "ML",
+            "room": "C25-A216",
+            "type": "lab"
+          }
+        },
+        "Tuesday": {
+          "3": {
+            "subject": "AI",
+            "room": "C25-A308",
+            "type": "lecture"
+          },
+          "4": {
+            "subject": "ML",
+            "room": "C25-A308",
+            "type": "lab"
+          },
+          "5": {
+            "subject": "UHV",
+            "room": "C25-A308",
+            "type": "lecture"
+          }
+        },
+        "Wednesday": {
+          "3": {
+            "subject": "ML",
+            "room": "C25-B019",
+            "type": "lab"
+          },
+          "4": {
+            "subject": "ADL",
+            "room": "C25-A312(L)",
+            "type": "lab"
+          },
+          "5": {
+            "subject": "ADL",
+            "room": "C25-A312(L)",
+            "type": "lab"
+          },
+          "6": {
+            "subject": "ADL",
+            "room": "C25-A312(L)",
+            "type": "lab"
+          }
+        },
+        "Thursday": {
+          "4": {
+            "subject": "ML",
+            "room": "C25-B308",
+            "type": "lab"
+          },
+          "5": {
+            "subject": "UHV",
+            "room": "C25-B308",
+            "type": "lecture"
+          }
+        },
+        "Friday": {
+          "2": {
+            "subject": "AIL",
+            "room": "C25-B204(L)",
+            "type": "lab"
+          },
+          "3": {
+            "subject": "AIL",
+            "room": "C25-B204(L)",
+            "type": "lab"
+          },
+          "4": {
+            "subject": "UHV",
+            "room": "C25-B201",
+            "type": "lecture"
+          },
+          "5": {
+            "subject": "AI",
+            "room": "C25-B201",
+            "type": "lecture"
+          }
+        }
+      }
+    },
+    {
+      "id": "CS56",
+      "semester": "Sem 6",
+      "track": "CS-S6",
+      "category": "core",
+      "courseGroupInfo": "5 course group(s)",
+      "days": {
+        "Monday": {
+          "8": {
+            "subject": "UHV",
+            "room": "C25-A218",
+            "type": "lecture"
+          },
+          "9": {
+            "subject": "ML",
+            "room": "C25-A218",
+            "type": "lab"
+          }
+        },
+        "Tuesday": {
+          "3": {
+            "subject": "ML",
+            "room": "C25-A309",
+            "type": "lab"
+          },
+          "4": {
+            "subject": "AI",
+            "room": "C25-A309",
+            "type": "lecture"
+          },
+          "5": {
+            "subject": "UHV",
+            "room": "C25-A309",
+            "type": "lecture"
+          },
+          "8": {
+            "subject": "AIL",
+            "room": "C25-B212(L)",
+            "type": "lab"
+          },
+          "9": {
+            "subject": "AIL",
+            "room": "C25-B212(L)",
+            "type": "lab"
+          }
+        },
+        "Wednesday": {
+          "1": {
+            "subject": "ADL",
+            "room": "C25-A203(L)",
+            "type": "lab"
+          },
+          "2": {
+            "subject": "ADL",
+            "room": "C25-A203(L)",
+            "type": "lab"
+          },
+          "3": {
+            "subject": "ADL",
+            "room": "C25-A203(L)",
+            "type": "lab"
+          }
+        },
+        "Thursday": {
+          "3": {
+            "subject": "AI",
+            "room": "C25-A215",
+            "type": "lecture"
+          },
+          "4": {
+            "subject": "ML",
+            "room": "C25-A215",
+            "type": "lab"
+          },
+          "5": {
+            "subject": "UHV",
+            "room": "C25-A215",
+            "type": "lecture"
+          }
+        },
+        "Friday": {
+          "4": {
+            "subject": "AI",
+            "room": "C25-B206",
+            "type": "lecture"
+          },
+          "5": {
+            "subject": "ML",
+            "room": "C25-B206",
+            "type": "lab"
+          }
+        }
+      }
+    },
+    {
+      "id": "CS57",
+      "semester": "Sem 6",
+      "track": "CS-S6",
+      "category": "core",
+      "courseGroupInfo": "5 course group(s)",
+      "days": {
+        "Monday": {
+          "5": {
+            "subject": "AI",
+            "room": "C25-B119",
+            "type": "lecture"
+          },
+          "8": {
+            "subject": "ML",
+            "room": "C25-A301",
+            "type": "lab"
+          },
+          "9": {
+            "subject": "UHV",
+            "room": "C25-A301",
+            "type": "lecture"
+          }
+        },
+        "Tuesday": {
+          "9": {
+            "subject": "ML",
+            "room": "C25-B007",
+            "type": "lab"
+          }
+        },
+        "Wednesday": {
+          "3": {
+            "subject": "UHV",
+            "room": "C25-B109",
+            "type": "lecture"
+          },
+          "4": {
+            "subject": "AI",
+            "room": "C25-B109",
+            "type": "lecture"
+          }
+        },
+        "Thursday": {
+          "1": {
+            "subject": "ADL",
+            "room": "C25-A312(L)",
+            "type": "lab"
+          },
+          "2": {
+            "subject": "ADL",
+            "room": "C25-A312(L)",
+            "type": "lab"
+          },
+          "3": {
+            "subject": "ADL",
+            "room": "C25-A312(L)",
+            "type": "lab"
+          },
+          "4": {
+            "subject": "AI",
+            "room": "C25-B309",
+            "type": "lecture"
+          },
+          "5": {
+            "subject": "ML",
+            "room": "C25-B309",
+            "type": "lab"
+          }
+        },
+        "Friday": {
+          "2": {
+            "subject": "AIL",
+            "room": "C25-B212(L)",
+            "type": "lab"
+          },
+          "3": {
+            "subject": "AIL",
+            "room": "C25-B212(L)",
+            "type": "lab"
+          },
+          "4": {
+            "subject": "ML",
+            "room": "C25-B207",
+            "type": "lab"
+          },
+          "5": {
+            "subject": "UHV",
+            "room": "C25-B207",
+            "type": "lecture"
+          }
+        }
+      }
+    },
+    {
+      "id": "CS58",
+      "semester": "Sem 6",
+      "track": "CS-S6",
+      "category": "core",
+      "courseGroupInfo": "5 course group(s)",
+      "days": {
+        "Monday": {
+          "3": {
+            "subject": "AI",
+            "room": "C25-B017",
+            "type": "lecture"
+          },
+          "4": {
+            "subject": "ML",
+            "room": "C25-B017",
+            "type": "lab"
+          },
+          "5": {
+            "subject": "UHV",
+            "room": "C25-B017",
+            "type": "lecture"
+          }
+        },
+        "Tuesday": {
+          "8": {
+            "subject": "ML",
+            "room": "C25-A209",
+            "type": "lab"
+          },
+          "9": {
+            "subject": "UHV",
+            "room": "C25-A209",
+            "type": "lecture"
+          }
+        },
+        "Wednesday": {
+          "4": {
+            "subject": "AI",
+            "room": "C25-B220",
+            "type": "lecture"
+          }
+        },
+        "Thursday": {
+          "2": {
+            "subject": "AIL",
+            "room": "C25-B214(L)",
+            "type": "lab"
+          },
+          "3": {
+            "subject": "AIL",
+            "room": "C25-B214(L)",
+            "type": "lab"
+          },
+          "4": {
+            "subject": "UHV",
+            "room": "C25-B310",
+            "type": "lecture"
+          },
+          "5": {
+            "subject": "ML",
+            "room": "C25-B310",
+            "type": "lab"
+          }
+        },
+        "Friday": {
+          "1": {
+            "subject": "ADL",
+            "room": "C25-A312(L)",
+            "type": "lab"
+          },
+          "2": {
+            "subject": "ADL",
+            "room": "C25-A312(L)",
+            "type": "lab"
+          },
+          "3": {
+            "subject": "ADL",
+            "room": "C25-A312(L)",
+            "type": "lab"
+          },
+          "4": {
+            "subject": "ML",
+            "room": "C25-B208",
+            "type": "lab"
+          },
+          "5": {
+            "subject": "AI",
+            "room": "C25-B208",
+            "type": "lecture"
+          }
+        }
+      }
+    },
+    {
+      "id": "CS59",
+      "semester": "Sem 6",
+      "track": "CS-S6",
+      "category": "core",
+      "courseGroupInfo": "5 course group(s)",
+      "days": {
+        "Monday": {
+          "3": {
+            "subject": "AI",
+            "room": "C25-B215",
+            "type": "lecture"
+          },
+          "4": {
+            "subject": "UHV",
+            "room": "C25-B215",
+            "type": "lecture"
+          },
+          "9": {
+            "subject": "ML",
+            "room": "C25-A309",
+            "type": "lab"
+          }
+        },
+        "Tuesday": {
+          "3": {
+            "subject": "ML",
+            "room": "C25-B108",
+            "type": "lab"
+          },
+          "4": {
+            "subject": "UHV",
+            "room": "C25-B108",
+            "type": "lecture"
+          }
+        },
+        "Wednesday": {
+          "3": {
+            "subject": "AI",
+            "room": "C25-B022",
+            "type": "lecture"
+          },
+          "4": {
+            "subject": "ADL",
+            "room": "C25-B003(L)",
+            "type": "lab"
+          },
+          "5": {
+            "subject": "ADL",
+            "room": "C25-B003(L)",
+            "type": "lab"
+          },
+          "6": {
+            "subject": "ADL",
+            "room": "C25-B003(L)",
+            "type": "lab"
+          }
+        },
+        "Thursday": {
+          "4": {
+            "subject": "ML",
+            "room": "C25-B313",
+            "type": "lab"
+          },
+          "5": {
+            "subject": "AI",
+            "room": "C25-B313",
+            "type": "lecture"
+          }
+        },
+        "Friday": {
+          "2": {
+            "subject": "AIL",
+            "room": "C25-B214(L)",
+            "type": "lab"
+          },
+          "3": {
+            "subject": "AIL",
+            "room": "C25-B214(L)",
+            "type": "lab"
+          },
+          "4": {
+            "subject": "UHV",
+            "room": "C25-B209",
+            "type": "lecture"
+          },
+          "5": {
+            "subject": "ML",
+            "room": "C25-B209",
+            "type": "lab"
+          }
+        }
+      }
+    },
+    {
+      "id": "CS60",
+      "semester": "Sem 6",
+      "track": "CS-S6",
+      "category": "core",
+      "courseGroupInfo": "5 course group(s)",
+      "days": {
+        "Monday": {
+          "8": {
+            "subject": "ML",
+            "room": "C25-A306",
+            "type": "lab"
+          },
+          "9": {
+            "subject": "AI",
+            "room": "C25-A306",
+            "type": "lecture"
+          }
+        },
+        "Tuesday": {
+          "8": {
+            "subject": "UHV",
+            "room": "C25-A210",
+            "type": "lecture"
+          },
+          "9": {
+            "subject": "ML",
+            "room": "C25-A210",
+            "type": "lab"
+          }
+        },
+        "Wednesday": {
+          "4": {
+            "subject": "AI",
+            "room": "C25-B110",
+            "type": "lecture"
+          },
+          "5": {
+            "subject": "ML",
+            "room": "C25-B110",
+            "type": "lab"
+          }
+        },
+        "Thursday": {
+          "2": {
+            "subject": "AIL",
+            "room": "C25-B218(L)",
+            "type": "lab"
+          },
+          "3": {
+            "subject": "AIL",
+            "room": "C25-B218(L)",
+            "type": "lab"
+          },
+          "4": {
+            "subject": "UHV",
+            "room": "C25-B315",
+            "type": "lecture"
+          },
+          "5": {
+            "subject": "ML",
+            "room": "C25-B315",
+            "type": "lab"
+          }
+        },
+        "Friday": {
+          "1": {
+            "subject": "ADL",
+            "room": "C25-B003(L)",
+            "type": "lab"
+          },
+          "2": {
+            "subject": "ADL",
+            "room": "C25-B003(L)",
+            "type": "lab"
+          },
+          "3": {
+            "subject": "ADL",
+            "room": "C25-B003(L)",
+            "type": "lab"
+          },
+          "4": {
+            "subject": "UHV",
+            "room": "C25-B210",
+            "type": "lecture"
+          },
+          "5": {
+            "subject": "AI",
+            "room": "C25-B210",
+            "type": "lecture"
+          }
+        }
+      }
+    },
+    {
+      "id": "CS61",
+      "semester": "Sem 6",
+      "track": "CS-S6",
+      "category": "core",
+      "courseGroupInfo": "5 course group(s)",
+      "days": {
+        "Monday": {
+          "3": {
+            "subject": "ML",
+            "room": "C25-B019",
+            "type": "lab"
+          },
+          "4": {
+            "subject": "AI",
+            "room": "C25-B019",
+            "type": "lecture"
+          },
+          "5": {
+            "subject": "UHV",
+            "room": "C25-B019",
+            "type": "lecture"
+          },
+          "8": {
+            "subject": "AIL",
+            "room": "C25-B214(L)",
+            "type": "lab"
+          },
+          "9": {
+            "subject": "AIL",
+            "room": "C25-B214(L)",
+            "type": "lab"
+          }
+        },
+        "Tuesday": {
+          "3": {
+            "subject": "AI",
+            "room": "C25-B109",
+            "type": "lecture"
+          },
+          "4": {
+            "subject": "ML",
+            "room": "C25-B109",
+            "type": "lab"
+          }
+        },
+        "Wednesday": {
+          "5": {
+            "subject": "ML",
+            "room": "C25-B109",
+            "type": "lab"
+          }
+        },
+        "Thursday": {
+          "1": {
+            "subject": "ADL",
+            "room": "C25-B003(L)",
+            "type": "lab"
+          },
+          "2": {
+            "subject": "ADL",
+            "room": "C25-B003(L)",
+            "type": "lab"
+          },
+          "3": {
+            "subject": "ADL",
+            "room": "C25-B003(L)",
+            "type": "lab"
+          },
+          "4": {
+            "subject": "AI",
+            "room": "C25-B316",
+            "type": "lecture"
+          },
+          "5": {
+            "subject": "UHV",
+            "room": "C25-B316",
+            "type": "lecture"
+          }
+        },
+        "Friday": {
+          "4": {
+            "subject": "ML",
+            "room": "C25-B213",
+            "type": "lab"
+          },
+          "5": {
+            "subject": "UHV",
+            "room": "C25-B213",
+            "type": "lecture"
+          }
+        }
+      }
+    },
+    {
+      "id": "CSCE1",
+      "semester": "Sem 6",
+      "track": "CSCE-S6",
+      "category": "core",
+      "courseGroupInfo": "5 course group(s)",
+      "days": {
+        "Monday": {
+          "3": {
+            "subject": "WMC",
+            "room": "C25-B020",
+            "type": "lecture"
+          },
+          "4": {
+            "subject": "CC",
+            "room": "C25-B020",
+            "type": "lecture"
+          },
+          "5": {
+            "subject": "UHV",
+            "room": "C25-B020",
+            "type": "lecture"
+          }
+        },
+        "Tuesday": {
+          "8": {
+            "subject": "WCNL",
+            "room": "C25-B214(L)",
+            "type": "lab"
+          },
+          "9": {
+            "subject": "WCNL",
+            "room": "C25-B214(L)",
+            "type": "lab"
+          }
+        },
+        "Wednesday": {
+          "1": {
+            "subject": "APL",
+            "room": "C25-A204(L)",
+            "type": "lab"
+          },
+          "2": {
+            "subject": "APL",
+            "room": "C25-A204(L)",
+            "type": "lab"
+          },
+          "3": {
+            "subject": "APL",
+            "room": "C25-A204(L)",
+            "type": "lab"
+          },
+          "4": {
+            "subject": "WMC",
+            "room": "C25-B113",
+            "type": "lecture"
+          },
+          "5": {
+            "subject": "UHV",
+            "room": "C25-B113",
+            "type": "lecture"
+          }
+        },
+        "Thursday": {
+          "4": {
+            "subject": "CC",
+            "room": "C25-B317",
+            "type": "lecture"
+          },
+          "5": {
+            "subject": "UHV",
+            "room": "C25-B317",
+            "type": "lecture"
+          }
+        },
+        "Friday": {
+          "4": {
+            "subject": "CC",
+            "room": "C25-B215",
+            "type": "lecture"
+          },
+          "5": {
+            "subject": "WMC",
+            "room": "C25-B215",
+            "type": "lecture"
+          }
+        }
+      }
+    },
+    {
+      "id": "CSSE1",
+      "semester": "Sem 6",
+      "track": "CSSE-S6",
+      "category": "core",
+      "courseGroupInfo": "5 course group(s)",
+      "days": {
+        "Monday": {
+          "3": {
+            "subject": "CD",
+            "room": "C25-B022",
+            "type": "lecture"
+          },
+          "4": {
+            "subject": "AAM",
+            "room": "C25-B022",
+            "type": "lecture"
+          },
+          "5": {
+            "subject": "UHV",
+            "room": "C25-B022",
+            "type": "lecture"
+          }
+        },
+        "Tuesday": {
+          "3": {
+            "subject": "CD",
+            "room": "C25-A310",
+            "type": "lecture"
+          },
+          "4": {
+            "subject": "AAM",
+            "room": "C25-A310",
+            "type": "lecture"
+          },
+          "5": {
+            "subject": "UHV",
+            "room": "C25-A310",
+            "type": "lecture"
+          }
+        },
+        "Wednesday": {
+          "1": {
+            "subject": "APL",
+            "room": "C25-A212(L)",
+            "type": "lab"
+          },
+          "2": {
+            "subject": "APL",
+            "room": "C25-A212(L)",
+            "type": "lab"
+          },
+          "3": {
+            "subject": "APL",
+            "room": "C25-A212(L)",
+            "type": "lab"
+          }
+        },
+        "Thursday": {
+          "5": {
+            "subject": "CD",
+            "room": "C25-B013",
+            "type": "lecture"
+          }
+        },
+        "Friday": {
+          "2": {
+            "subject": "AAML",
+            "room": "C25-B218(L)",
+            "type": "lab"
+          },
+          "3": {
+            "subject": "AAML",
+            "room": "C25-B218(L)",
+            "type": "lab"
+          },
+          "4": {
+            "subject": "UHV",
+            "room": "C25-B216",
+            "type": "lecture"
+          },
+          "5": {
+            "subject": "AAM",
+            "room": "C25-B216",
+            "type": "lecture"
+          }
+        }
+      }
+    },
+    {
+      "id": "IT1",
+      "semester": "Sem 6",
+      "track": "IT-S6",
+      "category": "core",
+      "courseGroupInfo": "5 course group(s)",
+      "days": {
+        "Monday": {
+          "8": {
+            "subject": "DSA",
+            "room": "C25-A307",
+            "type": "lecture"
+          },
+          "9": {
+            "subject": "ML",
+            "room": "C25-A307",
+            "type": "lab"
+          }
+        },
+        "Tuesday": {
+          "3": {
+            "subject": "UHV",
+            "room": "C25-A311",
+            "type": "lecture"
+          },
+          "4": {
+            "subject": "DSA",
+            "room": "C25-A311",
+            "type": "lecture"
+          },
+          "5": {
+            "subject": "ML",
+            "room": "C25-A311",
+            "type": "lab"
+          },
+          "8": {
+            "subject": "DAL",
+            "room": "C25-B218(L)",
+            "type": "lab"
+          },
+          "9": {
+            "subject": "DAL",
+            "room": "C25-B218(L)",
+            "type": "lab"
+          }
+        },
+        "Wednesday": {
+          "1": {
+            "subject": "APL",
+            "room": "C25-A302(L)",
+            "type": "lab"
+          },
+          "2": {
+            "subject": "APL",
+            "room": "C25-A302(L)",
+            "type": "lab"
+          },
+          "3": {
+            "subject": "APL",
+            "room": "C25-A302(L)",
+            "type": "lab"
+          },
+          "4": {
+            "subject": "UHV",
+            "room": "C25-B222",
+            "type": "lecture"
+          }
+        },
+        "Thursday": {
+          "3": {
+            "subject": "DSA",
+            "room": "C25-A216",
+            "type": "lecture"
+          },
+          "4": {
+            "subject": "ML",
+            "room": "C25-A216",
+            "type": "lab"
+          },
+          "5": {
+            "subject": "UHV",
+            "room": "C25-A216",
+            "type": "lecture"
+          }
+        },
+        "Friday": {
+          "5": {
+            "subject": "ML",
+            "room": "C25-B217",
+            "type": "lab"
+          }
+        }
+      }
+    },
+    {
+      "id": "IT2",
+      "semester": "Sem 6",
+      "track": "IT-S6",
+      "category": "core",
+      "courseGroupInfo": "5 course group(s)",
+      "days": {
+        "Monday": {
+          "3": {
+            "subject": "ML",
+            "room": "C25-B101",
+            "type": "lab"
+          },
+          "4": {
+            "subject": "DSA",
+            "room": "C25-B101",
+            "type": "lecture"
+          },
+          "5": {
+            "subject": "UHV",
+            "room": "C25-B101",
+            "type": "lecture"
+          },
+          "8": {
+            "subject": "DAL",
+            "room": "C25-B218(L)",
+            "type": "lab"
+          },
+          "9": {
+            "subject": "DAL",
+            "room": "C25-B218(L)",
+            "type": "lab"
+          }
+        },
+        "Tuesday": {
+          "3": {
+            "subject": "DSA",
+            "room": "C25-A313",
+            "type": "lecture"
+          },
+          "4": {
+            "subject": "UHV",
+            "room": "C25-A313",
+            "type": "lecture"
+          },
+          "5": {
+            "subject": "ML",
+            "room": "C25-A313",
+            "type": "lab"
+          }
+        },
+        "Wednesday": {
+          "2": {
+            "subject": "ML",
+            "room": "C25-B106",
+            "type": "lab"
+          }
+        },
+        "Thursday": {
+          "1": {
+            "subject": "APL",
+            "room": "C25-B004(L)",
+            "type": "lab"
+          },
+          "2": {
+            "subject": "APL",
+            "room": "C25-B004(L)",
+            "type": "lab"
+          },
+          "3": {
+            "subject": "APL",
+            "room": "C25-B004(L)",
+            "type": "lab"
+          },
+          "4": {
+            "subject": "UHV",
+            "room": "C25-B319",
+            "type": "lecture"
+          },
+          "5": {
+            "subject": "ML",
+            "room": "C25-B319",
+            "type": "lab"
+          }
+        },
+        "Friday": {
+          "5": {
+            "subject": "DSA",
+            "room": "C25-B219",
+            "type": "lecture"
+          }
+        }
+      }
+    },
+    {
+      "id": "ASD1",
+      "semester": "Sem 6",
+      "track": "ASD-S6-PE3",
+      "category": "elective",
+      "courseGroupInfo": "1 course group(s)",
+      "days": {
+        "Monday": {
+          "2": {
+            "subject": "ASD",
+            "room": "C25-A010",
+            "type": "lecture"
+          }
+        },
+        "Tuesday": {
+          "6": {
+            "subject": "ASD",
+            "room": "C25-A118",
+            "type": "lecture"
+          }
+        },
+        "Wednesday": {},
+        "Thursday": {},
+        "Friday": {
+          "6": {
+            "subject": "ASD",
+            "room": "C25-A014",
+            "type": "lecture"
+          }
+        }
+      }
+    },
+    {
+      "id": "CC1",
+      "semester": "Sem 6",
+      "track": "CC-S6-PE3",
+      "category": "elective",
+      "courseGroupInfo": "1 course group(s)",
+      "days": {
+        "Monday": {
+          "2": {
+            "subject": "CC",
+            "room": "C25-A014",
+            "type": "lecture"
+          }
+        },
+        "Tuesday": {
+          "6": {
+            "subject": "CC",
+            "room": "C25-A201",
+            "type": "lecture"
+          }
+        },
+        "Wednesday": {},
+        "Thursday": {},
+        "Friday": {
+          "6": {
+            "subject": "CC",
+            "room": "C25-A016",
+            "type": "lecture"
+          }
+        }
+      }
+    },
+    {
+      "id": "CC2",
+      "semester": "Sem 6",
+      "track": "CC-S6-PE3",
+      "category": "elective",
+      "courseGroupInfo": "1 course group(s)",
+      "days": {
+        "Monday": {
+          "6": {
+            "subject": "CC",
+            "room": "C25-A018",
+            "type": "lecture"
+          }
+        },
+        "Tuesday": {
+          "2": {
+            "subject": "CC",
+            "room": "C25-A006",
+            "type": "lecture"
+          }
+        },
+        "Wednesday": {},
+        "Thursday": {
+          "6": {
+            "subject": "CC",
+            "room": "C25-A215",
+            "type": "lecture"
+          }
+        },
+        "Friday": {}
+      }
+    },
+    {
+      "id": "CC3",
+      "semester": "Sem 6",
+      "track": "CC-S6-PE3",
+      "category": "elective",
+      "courseGroupInfo": "1 course group(s)",
+      "days": {
+        "Monday": {
+          "6": {
+            "subject": "CC",
+            "room": "C25-A206",
+            "type": "lecture"
+          }
+        },
+        "Tuesday": {
+          "2": {
+            "subject": "CC",
+            "room": "C25-A007",
+            "type": "lecture"
+          }
+        },
+        "Wednesday": {},
+        "Thursday": {
+          "6": {
+            "subject": "CC",
+            "room": "C25-A216",
+            "type": "lecture"
+          }
+        },
+        "Friday": {}
+      }
+    },
+    {
+      "id": "CC4",
+      "semester": "Sem 6",
+      "track": "CC-S6-PE3",
+      "category": "elective",
+      "courseGroupInfo": "1 course group(s)",
+      "days": {
+        "Monday": {
+          "2": {
+            "subject": "CC",
+            "room": "C25-A016",
+            "type": "lecture"
+          }
+        },
+        "Tuesday": {
+          "6": {
+            "subject": "CC",
+            "room": "C25-A206",
+            "type": "lecture"
+          }
+        },
+        "Wednesday": {},
+        "Thursday": {},
+        "Friday": {
+          "6": {
+            "subject": "CC",
+            "room": "C25-A111",
+            "type": "lecture"
+          }
+        }
+      }
+    },
+    {
+      "id": "CC5",
+      "semester": "Sem 6",
+      "track": "CC-S6-PE3",
+      "category": "elective",
+      "courseGroupInfo": "1 course group(s)",
+      "days": {
+        "Monday": {
+          "2": {
+            "subject": "CC",
+            "room": "C25-A018",
+            "type": "lecture"
+          }
+        },
+        "Tuesday": {
+          "6": {
+            "subject": "CC",
+            "room": "C25-A207",
+            "type": "lecture"
+          }
+        },
+        "Wednesday": {},
+        "Thursday": {},
+        "Friday": {
+          "6": {
+            "subject": "CC",
+            "room": "C25-A113",
+            "type": "lecture"
+          }
+        }
+      }
+    },
+    {
+      "id": "CC6",
+      "semester": "Sem 6",
+      "track": "CC-S6-PE3",
+      "category": "elective",
+      "courseGroupInfo": "1 course group(s)",
+      "days": {
+        "Monday": {
+          "6": {
+            "subject": "CC",
+            "room": "C25-A207",
+            "type": "lecture"
+          }
+        },
+        "Tuesday": {
+          "2": {
+            "subject": "CC",
+            "room": "C25-A008",
+            "type": "lecture"
+          }
+        },
+        "Wednesday": {},
+        "Thursday": {
+          "6": {
+            "subject": "CC",
+            "room": "C25-A218",
+            "type": "lecture"
+          }
+        },
+        "Friday": {}
+      }
+    },
+    {
+      "id": "CC7",
+      "semester": "Sem 6",
+      "track": "CC-S6-PE3",
+      "category": "elective",
+      "courseGroupInfo": "1 course group(s)",
+      "days": {
+        "Monday": {
+          "2": {
+            "subject": "CC",
+            "room": "C25-A107",
+            "type": "lecture"
+          }
+        },
+        "Tuesday": {
+          "6": {
+            "subject": "CC",
+            "room": "C25-A208",
+            "type": "lecture"
+          }
+        },
+        "Wednesday": {},
+        "Thursday": {},
+        "Friday": {
+          "6": {
+            "subject": "CC",
+            "room": "C25-A114",
+            "type": "lecture"
+          }
+        }
+      }
+    },
+    {
+      "id": "CC8",
+      "semester": "Sem 6",
+      "track": "CC-S6-PE3",
+      "category": "elective",
+      "courseGroupInfo": "1 course group(s)",
+      "days": {
+        "Monday": {
+          "2": {
+            "subject": "CC",
+            "room": "C25-A108",
+            "type": "lecture"
+          }
+        },
+        "Tuesday": {
+          "6": {
+            "subject": "CC",
+            "room": "C25-A209",
+            "type": "lecture"
+          }
+        },
+        "Wednesday": {},
+        "Thursday": {},
+        "Friday": {
+          "6": {
+            "subject": "CC",
+            "room": "C25-A115",
+            "type": "lecture"
+          }
+        }
+      }
+    },
+    {
+      "id": "CC9",
+      "semester": "Sem 6",
+      "track": "CC-S6-PE3",
+      "category": "elective",
+      "courseGroupInfo": "1 course group(s)",
+      "days": {
+        "Monday": {
+          "6": {
+            "subject": "CC",
+            "room": "C25-A208",
+            "type": "lecture"
+          }
+        },
+        "Tuesday": {
+          "2": {
+            "subject": "CC",
+            "room": "C25-A009",
+            "type": "lecture"
+          }
+        },
+        "Wednesday": {},
+        "Thursday": {
+          "6": {
+            "subject": "CC",
+            "room": "C25-A301",
+            "type": "lecture"
+          }
+        },
+        "Friday": {}
+      }
+    },
+    {
+      "id": "CC10",
+      "semester": "Sem 6",
+      "track": "CC-S6-PE3",
+      "category": "elective",
+      "courseGroupInfo": "1 course group(s)",
+      "days": {
+        "Monday": {
+          "2": {
+            "subject": "CC",
+            "room": "C25-A109",
+            "type": "lecture"
+          }
+        },
+        "Tuesday": {
+          "6": {
+            "subject": "CC",
+            "room": "C25-A210",
+            "type": "lecture"
+          }
+        },
+        "Wednesday": {},
+        "Thursday": {},
+        "Friday": {
+          "6": {
+            "subject": "CC",
+            "room": "C25-A116",
+            "type": "lecture"
+          }
+        }
+      }
+    },
+    {
+      "id": "CC11",
+      "semester": "Sem 6",
+      "track": "CC-S6-PE3",
+      "category": "elective",
+      "courseGroupInfo": "1 course group(s)",
+      "days": {
+        "Monday": {
+          "6": {
+            "subject": "CC",
+            "room": "C25-A209",
+            "type": "lecture"
+          }
+        },
+        "Tuesday": {
+          "2": {
+            "subject": "CC",
+            "room": "C25-A010",
+            "type": "lecture"
+          }
+        },
+        "Wednesday": {},
+        "Thursday": {
+          "6": {
+            "subject": "CC",
+            "room": "C25-A306",
+            "type": "lecture"
+          }
+        },
+        "Friday": {}
+      }
+    },
+    {
+      "id": "CC12",
+      "semester": "Sem 6",
+      "track": "CC-S6-PE3",
+      "category": "elective",
+      "courseGroupInfo": "1 course group(s)",
+      "days": {
+        "Monday": {
+          "6": {
+            "subject": "CC",
+            "room": "C25-A210",
+            "type": "lecture"
+          }
+        },
+        "Tuesday": {
+          "2": {
+            "subject": "CC",
+            "room": "C25-A011",
+            "type": "lecture"
+          }
+        },
+        "Wednesday": {},
+        "Thursday": {
+          "6": {
+            "subject": "CC",
+            "room": "C25-A307",
+            "type": "lecture"
+          }
+        },
+        "Friday": {}
+      }
+    },
+    {
+      "id": "CC13",
+      "semester": "Sem 6",
+      "track": "CC-S6-PE3",
+      "category": "elective",
+      "courseGroupInfo": "1 course group(s)",
+      "days": {
+        "Monday": {
+          "6": {
+            "subject": "CC",
+            "room": "C25-A211",
+            "type": "lecture"
+          }
+        },
+        "Tuesday": {
+          "2": {
+            "subject": "CC",
+            "room": "C25-A014",
+            "type": "lecture"
+          }
+        },
+        "Wednesday": {},
+        "Thursday": {
+          "6": {
+            "subject": "CC",
+            "room": "C25-A308",
+            "type": "lecture"
+          }
+        },
+        "Friday": {}
+      }
+    },
+    {
+      "id": "CC14",
+      "semester": "Sem 6",
+      "track": "CC-S6-PE3",
+      "category": "elective",
+      "courseGroupInfo": "1 course group(s)",
+      "days": {
+        "Monday": {
+          "6": {
+            "subject": "CC",
+            "room": "C25-A213",
+            "type": "lecture"
+          }
+        },
+        "Tuesday": {
+          "2": {
+            "subject": "CC",
+            "room": "C25-A016",
+            "type": "lecture"
+          }
+        },
+        "Wednesday": {},
+        "Thursday": {
+          "6": {
+            "subject": "CC",
+            "room": "C25-A309",
+            "type": "lecture"
+          }
+        },
+        "Friday": {}
+      }
+    },
+    {
+      "id": "CC15",
+      "semester": "Sem 6",
+      "track": "CC-S6-PE3",
+      "category": "elective",
+      "courseGroupInfo": "1 course group(s)",
+      "days": {
+        "Monday": {
+          "2": {
+            "subject": "CC",
+            "room": "C25-A110",
+            "type": "lecture"
+          }
+        },
+        "Tuesday": {
+          "6": {
+            "subject": "CC",
+            "room": "C25-A211",
+            "type": "lecture"
+          }
+        },
+        "Wednesday": {},
+        "Thursday": {},
+        "Friday": {
+          "6": {
+            "subject": "CC",
+            "room": "C25-A118",
+            "type": "lecture"
+          }
+        }
+      }
+    },
+    {
+      "id": "CC16",
+      "semester": "Sem 6",
+      "track": "CC-S6-PE3",
+      "category": "elective",
+      "courseGroupInfo": "1 course group(s)",
+      "days": {
+        "Monday": {
+          "2": {
+            "subject": "CC",
+            "room": "C25-A111",
+            "type": "lecture"
+          }
+        },
+        "Tuesday": {
+          "6": {
+            "subject": "CC",
+            "room": "C25-A213",
+            "type": "lecture"
+          }
+        },
+        "Wednesday": {},
+        "Thursday": {},
+        "Friday": {
+          "6": {
+            "subject": "CC",
+            "room": "C25-A201",
+            "type": "lecture"
+          }
+        }
+      }
+    },
+    {
+      "id": "CC17",
+      "semester": "Sem 6",
+      "track": "CC-S6-PE3",
+      "category": "elective",
+      "courseGroupInfo": "1 course group(s)",
+      "days": {
+        "Monday": {
+          "2": {
+            "subject": "CC",
+            "room": "C25-A113",
+            "type": "lecture"
+          }
+        },
+        "Tuesday": {
+          "6": {
+            "subject": "CC",
+            "room": "C25-A214",
+            "type": "lecture"
+          }
+        },
+        "Wednesday": {},
+        "Thursday": {},
+        "Friday": {
+          "6": {
+            "subject": "CC",
+            "room": "C25-A206",
+            "type": "lecture"
+          }
+        }
+      }
+    },
+    {
+      "id": "CC18",
+      "semester": "Sem 6",
+      "track": "CC-S6-PE3",
+      "category": "elective",
+      "courseGroupInfo": "1 course group(s)",
+      "days": {
+        "Monday": {
+          "6": {
+            "subject": "CC",
+            "room": "C25-A214",
+            "type": "lecture"
+          }
+        },
+        "Tuesday": {
+          "2": {
+            "subject": "CC",
+            "room": "C25-A101",
+            "type": "lecture"
+          }
+        },
+        "Wednesday": {},
+        "Thursday": {
+          "6": {
+            "subject": "CC",
+            "room": "C25-A310",
+            "type": "lecture"
+          }
+        },
+        "Friday": {}
+      }
+    },
+    {
+      "id": "CC19",
+      "semester": "Sem 6",
+      "track": "CC-S6-PE3",
+      "category": "elective",
+      "courseGroupInfo": "1 course group(s)",
+      "days": {
+        "Monday": {
+          "6": {
+            "subject": "CC",
+            "room": "C25-A215",
+            "type": "lecture"
+          }
+        },
+        "Tuesday": {
+          "2": {
+            "subject": "CC",
+            "room": "C25-A106",
+            "type": "lecture"
+          }
+        },
+        "Wednesday": {},
+        "Thursday": {
+          "6": {
+            "subject": "CC",
+            "room": "C25-A311",
+            "type": "lecture"
+          }
+        },
+        "Friday": {}
+      }
+    },
+    {
+      "id": "CC20",
+      "semester": "Sem 6",
+      "track": "CC-S6-PE3",
+      "category": "elective",
+      "courseGroupInfo": "1 course group(s)",
+      "days": {
+        "Monday": {
+          "6": {
+            "subject": "CC",
+            "room": "C25-A216",
+            "type": "lecture"
+          }
+        },
+        "Tuesday": {
+          "2": {
+            "subject": "CC",
+            "room": "C25-A108",
+            "type": "lecture"
+          }
+        },
+        "Wednesday": {},
+        "Thursday": {
+          "6": {
+            "subject": "CC",
+            "room": "C25-A313",
+            "type": "lecture"
+          }
+        },
+        "Friday": {}
+      }
+    },
+    {
+      "id": "CC21",
+      "semester": "Sem 6",
+      "track": "CC-S6-PE3",
+      "category": "elective",
+      "courseGroupInfo": "1 course group(s)",
+      "days": {
+        "Monday": {
+          "6": {
+            "subject": "CC",
+            "room": "C25-A218",
+            "type": "lecture"
+          }
+        },
+        "Tuesday": {
+          "2": {
+            "subject": "CC",
+            "room": "C25-A109",
+            "type": "lecture"
+          }
+        },
+        "Wednesday": {},
+        "Thursday": {
+          "6": {
+            "subject": "CC",
+            "room": "C25-A314",
+            "type": "lecture"
+          }
+        },
+        "Friday": {}
+      }
+    },
+    {
+      "id": "CC22",
+      "semester": "Sem 6",
+      "track": "CC-S6-PE3",
+      "category": "elective",
+      "courseGroupInfo": "1 course group(s)",
+      "days": {
+        "Monday": {
+          "2": {
+            "subject": "CC",
+            "room": "C25-A114",
+            "type": "lecture"
+          }
+        },
+        "Tuesday": {
+          "6": {
+            "subject": "CC",
+            "room": "C25-A215",
+            "type": "lecture"
+          }
+        },
+        "Wednesday": {},
+        "Thursday": {},
+        "Friday": {
+          "6": {
+            "subject": "CC",
+            "room": "C25-A207",
+            "type": "lecture"
+          }
+        }
+      }
+    },
+    {
+      "id": "CC23",
+      "semester": "Sem 6",
+      "track": "CC-S6-PE3",
+      "category": "elective",
+      "courseGroupInfo": "1 course group(s)",
+      "days": {
+        "Monday": {
+          "2": {
+            "subject": "CC",
+            "room": "C25-A115",
+            "type": "lecture"
+          }
+        },
+        "Tuesday": {
+          "6": {
+            "subject": "CC",
+            "room": "C25-A216",
+            "type": "lecture"
+          }
+        },
+        "Wednesday": {},
+        "Thursday": {},
+        "Friday": {
+          "6": {
+            "subject": "CC",
+            "room": "C25-A208",
+            "type": "lecture"
+          }
+        }
+      }
+    },
+    {
+      "id": "CC24",
+      "semester": "Sem 6",
+      "track": "CC-S6-PE3",
+      "category": "elective",
+      "courseGroupInfo": "1 course group(s)",
+      "days": {
+        "Monday": {
+          "2": {
+            "subject": "CC",
+            "room": "C25-A116",
+            "type": "lecture"
+          }
+        },
+        "Tuesday": {
+          "6": {
+            "subject": "CC",
+            "room": "C25-A218",
+            "type": "lecture"
+          }
+        },
+        "Wednesday": {},
+        "Thursday": {},
+        "Friday": {
+          "6": {
+            "subject": "CC",
+            "room": "C25-A209",
+            "type": "lecture"
+          }
+        }
+      }
+    },
+    {
+      "id": "CC25",
+      "semester": "Sem 6",
+      "track": "CC-S6-PE3",
+      "category": "elective",
+      "courseGroupInfo": "1 course group(s)",
+      "days": {
+        "Monday": {
+          "6": {
+            "subject": "CC",
+            "room": "C25-A301",
+            "type": "lecture"
+          }
+        },
+        "Tuesday": {
+          "2": {
+            "subject": "CC",
+            "room": "C25-A110",
+            "type": "lecture"
+          }
+        },
+        "Wednesday": {},
+        "Thursday": {
+          "6": {
+            "subject": "CC",
+            "room": "C25-A315",
+            "type": "lecture"
+          }
+        },
+        "Friday": {}
+      }
+    },
+    {
+      "id": "CC26",
+      "semester": "Sem 6",
+      "track": "CC-S6-PE3",
+      "category": "elective",
+      "courseGroupInfo": "1 course group(s)",
+      "days": {
+        "Monday": {
+          "6": {
+            "subject": "CC",
+            "room": "C25-A306",
+            "type": "lecture"
+          }
+        },
+        "Tuesday": {
+          "2": {
+            "subject": "CC",
+            "room": "C25-A111",
+            "type": "lecture"
+          }
+        },
+        "Wednesday": {},
+        "Thursday": {
+          "6": {
+            "subject": "CC",
+            "room": "C25-A316",
+            "type": "lecture"
+          }
+        },
+        "Friday": {}
+      }
+    },
+    {
+      "id": "CC27",
+      "semester": "Sem 6",
+      "track": "CC-S6-PE3",
+      "category": "elective",
+      "courseGroupInfo": "1 course group(s)",
+      "days": {
+        "Monday": {
+          "2": {
+            "subject": "CC",
+            "room": "C25-A118",
+            "type": "lecture"
+          }
+        },
+        "Tuesday": {
+          "6": {
+            "subject": "CC",
+            "room": "C25-A301",
+            "type": "lecture"
+          }
+        },
+        "Wednesday": {},
+        "Thursday": {},
+        "Friday": {
+          "6": {
+            "subject": "CC",
+            "room": "C25-A210",
+            "type": "lecture"
+          }
+        }
+      }
+    },
+    {
+      "id": "CV1",
+      "semester": "Sem 6",
+      "track": "CV-S6-PE3",
+      "category": "elective",
+      "courseGroupInfo": "1 course group(s)",
+      "days": {
+        "Monday": {
+          "6": {
+            "subject": "CV",
+            "room": "C25-A307",
+            "type": "lecture"
+          }
+        },
+        "Tuesday": {
+          "2": {
+            "subject": "CV",
+            "room": "C25-A113",
+            "type": "lecture"
+          }
+        },
+        "Wednesday": {},
+        "Thursday": {
+          "6": {
+            "subject": "CV",
+            "room": "C25-A318",
+            "type": "lecture"
+          }
+        },
+        "Friday": {}
+      }
+    },
+    {
+      "id": "CV2",
+      "semester": "Sem 6",
+      "track": "CV-S6-PE3",
+      "category": "elective",
+      "courseGroupInfo": "1 course group(s)",
+      "days": {
+        "Monday": {
+          "2": {
+            "subject": "CV",
+            "room": "C25-A206",
+            "type": "lecture"
+          }
+        },
+        "Tuesday": {
+          "6": {
+            "subject": "CV",
+            "room": "C25-A306",
+            "type": "lecture"
+          }
+        },
+        "Wednesday": {},
+        "Thursday": {},
+        "Friday": {
+          "6": {
+            "subject": "CV",
+            "room": "C25-A211",
+            "type": "lecture"
+          }
+        }
+      }
+    },
+    {
+      "id": "CV3",
+      "semester": "Sem 6",
+      "track": "CV-S6-PE3",
+      "category": "elective",
+      "courseGroupInfo": "1 course group(s)",
+      "days": {
+        "Monday": {
+          "6": {
+            "subject": "CV",
+            "room": "C25-A308",
+            "type": "lecture"
+          }
+        },
+        "Tuesday": {
+          "2": {
+            "subject": "CV",
+            "room": "C25-A114",
+            "type": "lecture"
+          }
+        },
+        "Wednesday": {},
+        "Thursday": {
+          "6": {
+            "subject": "CV",
+            "room": "C25-B001",
+            "type": "lecture"
+          }
+        },
+        "Friday": {}
+      }
+    },
+    {
+      "id": "DMDW1",
+      "semester": "Sem 6",
+      "track": "DMDW-S6-PE3",
+      "category": "elective",
+      "courseGroupInfo": "1 course group(s)",
+      "days": {
+        "Monday": {
+          "2": {
+            "subject": "DMDW",
+            "room": "C25-A207",
+            "type": "lecture"
+          }
+        },
+        "Tuesday": {
+          "6": {
+            "subject": "DMDW",
+            "room": "C25-A307",
+            "type": "lecture"
+          }
+        },
+        "Wednesday": {},
+        "Thursday": {},
+        "Friday": {
+          "6": {
+            "subject": "DMDW",
+            "room": "C25-A213",
+            "type": "lecture"
+          }
+        }
+      }
+    },
+    {
+      "id": "NLP1",
+      "semester": "Sem 6",
+      "track": "NLP-S6-PE3",
+      "category": "elective",
+      "courseGroupInfo": "1 course group(s)",
+      "days": {
+        "Monday": {
+          "2": {
+            "subject": "NLP",
+            "room": "C25-A208",
+            "type": "lecture"
+          }
+        },
+        "Tuesday": {
+          "6": {
+            "subject": "NLP",
+            "room": "C25-A308",
+            "type": "lecture"
+          }
+        },
+        "Wednesday": {},
+        "Thursday": {},
+        "Friday": {
+          "6": {
+            "subject": "NLP",
+            "room": "C25-A214",
+            "type": "lecture"
+          }
+        }
+      }
+    },
+    {
+      "id": "NLP2",
+      "semester": "Sem 6",
+      "track": "NLP-S6-PE3",
+      "category": "elective",
+      "courseGroupInfo": "1 course group(s)",
+      "days": {
+        "Monday": {
+          "6": {
+            "subject": "NLP",
+            "room": "C25-A309",
+            "type": "lecture"
+          }
+        },
+        "Tuesday": {
+          "2": {
+            "subject": "NLP",
+            "room": "C25-A115",
+            "type": "lecture"
+          }
+        },
+        "Wednesday": {},
+        "Thursday": {
+          "6": {
+            "subject": "NLP",
+            "room": "C25-B006",
+            "type": "lecture"
+          }
+        },
+        "Friday": {}
+      }
+    },
+    {
+      "id": "NLP3",
+      "semester": "Sem 6",
+      "track": "NLP-S6-PE3",
+      "category": "elective",
+      "courseGroupInfo": "1 course group(s)",
+      "days": {
+        "Monday": {
+          "2": {
+            "subject": "NLP",
+            "room": "C25-A209",
+            "type": "lecture"
+          }
+        },
+        "Tuesday": {
+          "6": {
+            "subject": "NLP",
+            "room": "C25-A309",
+            "type": "lecture"
+          }
+        },
+        "Wednesday": {},
+        "Thursday": {},
+        "Friday": {
+          "6": {
+            "subject": "NLP",
+            "room": "C25-A215",
+            "type": "lecture"
+          }
+        }
+      }
+    },
+    {
+      "id": "NLP4",
+      "semester": "Sem 6",
+      "track": "NLP-S6-PE3",
+      "category": "elective",
+      "courseGroupInfo": "1 course group(s)",
+      "days": {
+        "Monday": {
+          "6": {
+            "subject": "NLP",
+            "room": "C25-A310",
+            "type": "lecture"
+          }
+        },
+        "Tuesday": {
+          "2": {
+            "subject": "NLP",
+            "room": "C25-A116",
+            "type": "lecture"
+          }
+        },
+        "Wednesday": {},
+        "Thursday": {
+          "6": {
+            "subject": "NLP",
+            "room": "C25-B007",
+            "type": "lecture"
+          }
+        },
+        "Friday": {}
+      }
+    },
+    {
+      "id": "NLP5",
+      "semester": "Sem 6",
+      "track": "NLP-S6-PE3",
+      "category": "elective",
+      "courseGroupInfo": "1 course group(s)",
+      "days": {
+        "Monday": {
+          "2": {
+            "subject": "NLP",
+            "room": "C25-A210",
+            "type": "lecture"
+          }
+        },
+        "Tuesday": {
+          "6": {
+            "subject": "NLP",
+            "room": "C25-A310",
+            "type": "lecture"
+          }
+        },
+        "Wednesday": {},
+        "Thursday": {},
+        "Friday": {
+          "6": {
+            "subject": "NLP",
+            "room": "C25-A216",
+            "type": "lecture"
+          }
+        }
+      }
+    },
+    {
+      "id": "NLP6",
+      "semester": "Sem 6",
+      "track": "NLP-S6-PE3",
+      "category": "elective",
+      "courseGroupInfo": "1 course group(s)",
+      "days": {
+        "Monday": {
+          "6": {
+            "subject": "NLP",
+            "room": "C25-A311",
+            "type": "lecture"
+          }
+        },
+        "Tuesday": {
+          "2": {
+            "subject": "NLP",
+            "room": "C25-A118",
+            "type": "lecture"
+          }
+        },
+        "Wednesday": {},
+        "Thursday": {
+          "6": {
+            "subject": "NLP",
+            "room": "C25-B008",
+            "type": "lecture"
+          }
+        },
+        "Friday": {}
+      }
+    },
+    {
+      "id": "NLP7",
+      "semester": "Sem 6",
+      "track": "NLP-S6-PE3",
+      "category": "elective",
+      "courseGroupInfo": "1 course group(s)",
+      "days": {
+        "Monday": {
+          "2": {
+            "subject": "NLP",
+            "room": "C25-A211",
+            "type": "lecture"
+          }
+        },
+        "Tuesday": {
+          "6": {
+            "subject": "NLP",
+            "room": "C25-A311",
+            "type": "lecture"
+          }
+        },
+        "Wednesday": {},
+        "Thursday": {},
+        "Friday": {
+          "6": {
+            "subject": "NLP",
+            "room": "C25-A218",
+            "type": "lecture"
+          }
+        }
+      }
+    },
+    {
+      "id": "NLP8",
+      "semester": "Sem 6",
+      "track": "NLP-S6-PE3",
+      "category": "elective",
+      "courseGroupInfo": "1 course group(s)",
+      "days": {
+        "Monday": {
+          "2": {
+            "subject": "NLP",
+            "room": "C25-A213",
+            "type": "lecture"
+          }
+        },
+        "Tuesday": {
+          "6": {
+            "subject": "NLP",
+            "room": "C25-A313",
+            "type": "lecture"
+          }
+        },
+        "Wednesday": {},
+        "Thursday": {},
+        "Friday": {
+          "6": {
+            "subject": "NLP",
+            "room": "C25-A309",
+            "type": "lecture"
+          }
+        }
+      }
+    },
+    {
+      "id": "NLP9",
+      "semester": "Sem 6",
+      "track": "NLP-S6-PE3",
+      "category": "elective",
+      "courseGroupInfo": "1 course group(s)",
+      "days": {
+        "Monday": {
+          "6": {
+            "subject": "NLP",
+            "room": "C25-A313",
+            "type": "lecture"
+          }
+        },
+        "Tuesday": {
+          "2": {
+            "subject": "NLP",
+            "room": "C25-A201",
+            "type": "lecture"
+          }
+        },
+        "Wednesday": {},
+        "Thursday": {
+          "6": {
+            "subject": "NLP",
+            "room": "C25-B009",
+            "type": "lecture"
+          }
+        },
+        "Friday": {}
+      }
+    },
+    {
+      "id": "NLP10",
+      "semester": "Sem 6",
+      "track": "NLP-S6-PE3",
+      "category": "elective",
+      "courseGroupInfo": "1 course group(s)",
+      "days": {
+        "Monday": {
+          "6": {
+            "subject": "NLP",
+            "room": "C25-A314",
+            "type": "lecture"
+          }
+        },
+        "Tuesday": {
+          "2": {
+            "subject": "NLP",
+            "room": "C25-A206",
+            "type": "lecture"
+          }
+        },
+        "Wednesday": {},
+        "Thursday": {
+          "6": {
+            "subject": "NLP",
+            "room": "C25-B010",
+            "type": "lecture"
+          }
+        },
+        "Friday": {}
+      }
+    },
+    {
+      "id": "NLP11",
+      "semester": "Sem 6",
+      "track": "NLP-S6-PE3",
+      "category": "elective",
+      "courseGroupInfo": "1 course group(s)",
+      "days": {
+        "Monday": {
+          "2": {
+            "subject": "NLP",
+            "room": "C25-A214",
+            "type": "lecture"
+          }
+        },
+        "Tuesday": {
+          "6": {
+            "subject": "NLP",
+            "room": "C25-B008",
+            "type": "lecture"
+          }
+        },
+        "Wednesday": {},
+        "Thursday": {},
+        "Friday": {
+          "6": {
+            "subject": "NLP",
+            "room": "C25-A310",
+            "type": "lecture"
+          }
+        }
+      }
+    },
+    {
+      "id": "NLP12",
+      "semester": "Sem 6",
+      "track": "NLP-S6-PE3",
+      "category": "elective",
+      "courseGroupInfo": "1 course group(s)",
+      "days": {
+        "Monday": {
+          "6": {
+            "subject": "NLP",
+            "room": "C25-A315",
+            "type": "lecture"
+          }
+        },
+        "Tuesday": {
+          "2": {
+            "subject": "NLP",
+            "room": "C25-A207",
+            "type": "lecture"
+          }
+        },
+        "Wednesday": {},
+        "Thursday": {
+          "6": {
+            "subject": "NLP",
+            "room": "C25-B013",
+            "type": "lecture"
+          }
+        },
+        "Friday": {}
+      }
+    },
+    {
+      "id": "PCRY1",
+      "semester": "Sem 6",
+      "track": "PCRY-S6-PE3",
+      "category": "elective",
+      "courseGroupInfo": "1 course group(s)",
+      "days": {
+        "Monday": {
+          "6": {
+            "subject": "PCRY",
+            "room": "C25-A316",
+            "type": "lecture"
+          }
+        },
+        "Tuesday": {
+          "2": {
+            "subject": "PCRY",
+            "room": "C25-A208",
+            "type": "lecture"
+          }
+        },
+        "Wednesday": {},
+        "Thursday": {
+          "6": {
+            "subject": "PCRY",
+            "room": "C25-B015",
+            "type": "lecture"
+          }
+        },
+        "Friday": {}
+      }
+    },
+    {
+      "id": "RL1",
+      "semester": "Sem 6",
+      "track": "RL-S6-PE3",
+      "category": "elective",
+      "courseGroupInfo": "1 course group(s)",
+      "days": {
+        "Monday": {
+          "2": {
+            "subject": "RL",
+            "room": "C25-A215",
+            "type": "lab"
+          }
+        },
+        "Tuesday": {
+          "6": {
+            "subject": "RL",
+            "room": "C25-B009",
+            "type": "lab"
+          }
+        },
+        "Wednesday": {},
+        "Thursday": {},
+        "Friday": {
+          "6": {
+            "subject": "RL",
+            "room": "C25-A311",
+            "type": "lab"
+          }
+        }
+      }
+    },
+    {
+      "id": "RL2",
+      "semester": "Sem 6",
+      "track": "RL-S6-PE3",
+      "category": "elective",
+      "courseGroupInfo": "1 course group(s)",
+      "days": {
+        "Monday": {
+          "6": {
+            "subject": "RL",
+            "room": "C25-A318",
+            "type": "lab"
+          }
+        },
+        "Tuesday": {
+          "2": {
+            "subject": "RL",
+            "room": "C25-A209",
+            "type": "lab"
+          }
+        },
+        "Wednesday": {},
+        "Thursday": {
+          "6": {
+            "subject": "RL",
+            "room": "C25-B016",
+            "type": "lab"
+          }
+        },
+        "Friday": {}
+      }
+    },
+    {
+      "id": "SPM1",
+      "semester": "Sem 6",
+      "track": "SPM-S6-PE3",
+      "category": "elective",
+      "courseGroupInfo": "1 course group(s)",
+      "days": {
+        "Monday": {
+          "6": {
+            "subject": "SPM",
+            "room": "C25-B001",
+            "type": "lecture"
+          }
+        },
+        "Tuesday": {
+          "2": {
+            "subject": "SPM",
+            "room": "C25-A210",
+            "type": "lecture"
+          }
+        },
+        "Wednesday": {},
+        "Thursday": {
+          "6": {
+            "subject": "SPM",
+            "room": "C25-B017",
+            "type": "lecture"
+          }
+        },
+        "Friday": {}
+      }
+    },
+    {
+      "id": "SPM2",
+      "semester": "Sem 6",
+      "track": "SPM-S6-PE3",
+      "category": "elective",
+      "courseGroupInfo": "1 course group(s)",
+      "days": {
+        "Monday": {
+          "2": {
+            "subject": "SPM",
+            "room": "C25-A216",
+            "type": "lecture"
+          }
+        },
+        "Tuesday": {
+          "6": {
+            "subject": "SPM",
+            "room": "C25-B010",
+            "type": "lecture"
+          }
+        },
+        "Wednesday": {},
+        "Thursday": {},
+        "Friday": {
+          "6": {
+            "subject": "SPM",
+            "room": "C25-A313",
+            "type": "lecture"
+          }
+        }
+      }
+    },
+    {
+      "id": "SPM3",
+      "semester": "Sem 6",
+      "track": "SPM-S6-PE3",
+      "category": "elective",
+      "courseGroupInfo": "1 course group(s)",
+      "days": {
+        "Monday": {
+          "2": {
+            "subject": "SPM",
+            "room": "C25-A218",
+            "type": "lecture"
+          }
+        },
+        "Tuesday": {
+          "6": {
+            "subject": "SPM",
+            "room": "C25-B013",
+            "type": "lecture"
+          }
+        },
+        "Wednesday": {},
+        "Thursday": {},
+        "Friday": {
+          "6": {
+            "subject": "SPM",
+            "room": "C25-A314",
+            "type": "lecture"
+          }
+        }
+      }
+    },
+    {
+      "id": "SPM4",
+      "semester": "Sem 6",
+      "track": "SPM-S6-PE3",
+      "category": "elective",
+      "courseGroupInfo": "1 course group(s)",
+      "days": {
+        "Monday": {
+          "2": {
+            "subject": "SPM",
+            "room": "C25-A301",
+            "type": "lecture"
+          }
+        },
+        "Tuesday": {
+          "6": {
+            "subject": "SPM",
+            "room": "C25-B015",
+            "type": "lecture"
+          }
+        },
+        "Wednesday": {},
+        "Thursday": {},
+        "Friday": {
+          "6": {
+            "subject": "SPM",
+            "room": "C25-A315",
+            "type": "lecture"
+          }
+        }
+      }
+    },
+    {
+      "id": "SPM5",
+      "semester": "Sem 6",
+      "track": "SPM-S6-PE3",
+      "category": "elective",
+      "courseGroupInfo": "1 course group(s)",
+      "days": {
+        "Monday": {
+          "2": {
+            "subject": "SPM",
+            "room": "C25-A306",
+            "type": "lecture"
+          }
+        },
+        "Tuesday": {
+          "6": {
+            "subject": "SPM",
+            "room": "C25-B016",
+            "type": "lecture"
+          }
+        },
+        "Wednesday": {},
+        "Thursday": {},
+        "Friday": {
+          "6": {
+            "subject": "SPM",
+            "room": "C25-A316",
+            "type": "lecture"
+          }
+        }
+      }
+    },
+    {
+      "id": "SPM6",
+      "semester": "Sem 6",
+      "track": "SPM-S6-PE3",
+      "category": "elective",
+      "courseGroupInfo": "1 course group(s)",
+      "days": {
+        "Monday": {
+          "2": {
+            "subject": "SPM",
+            "room": "C25-A307",
+            "type": "lecture"
+          }
+        },
+        "Tuesday": {
+          "6": {
+            "subject": "SPM",
+            "room": "C25-B017",
+            "type": "lecture"
+          }
+        },
+        "Wednesday": {},
+        "Thursday": {},
+        "Friday": {
+          "6": {
+            "subject": "SPM",
+            "room": "C25-A318",
+            "type": "lecture"
+          }
+        }
+      }
+    },
+    {
+      "id": "SPM7",
+      "semester": "Sem 6",
+      "track": "SPM-S6-PE3",
+      "category": "elective",
+      "courseGroupInfo": "1 course group(s)",
+      "days": {
+        "Monday": {
+          "6": {
+            "subject": "SPM",
+            "room": "C25-B006",
+            "type": "lecture"
+          }
+        },
+        "Tuesday": {
+          "2": {
+            "subject": "SPM",
+            "room": "C25-A211",
+            "type": "lecture"
+          }
+        },
+        "Wednesday": {},
+        "Thursday": {
+          "6": {
+            "subject": "SPM",
+            "room": "C25-B019",
+            "type": "lecture"
+          }
+        },
+        "Friday": {}
+      }
+    },
+    {
+      "id": "SPM8",
+      "semester": "Sem 6",
+      "track": "SPM-S6-PE3",
+      "category": "elective",
+      "courseGroupInfo": "1 course group(s)",
+      "days": {
+        "Monday": {
+          "6": {
+            "subject": "SPM",
+            "room": "C25-B007",
+            "type": "lecture"
+          }
+        },
+        "Tuesday": {
+          "2": {
+            "subject": "SPM",
+            "room": "C25-A213",
+            "type": "lecture"
+          }
+        },
+        "Wednesday": {},
+        "Thursday": {
+          "6": {
+            "subject": "SPM",
+            "room": "C25-B020",
+            "type": "lecture"
+          }
+        },
+        "Friday": {}
+      }
+    },
+    {
+      "id": "SPM9",
+      "semester": "Sem 6",
+      "track": "SPM-S6-PE3",
+      "category": "elective",
+      "courseGroupInfo": "1 course group(s)",
+      "days": {
+        "Monday": {
+          "2": {
+            "subject": "SPM",
+            "room": "C25-A308",
+            "type": "lecture"
+          }
+        },
+        "Tuesday": {
+          "6": {
+            "subject": "SPM",
+            "room": "C25-B019",
+            "type": "lecture"
+          }
+        },
+        "Wednesday": {},
+        "Thursday": {},
+        "Friday": {
+          "6": {
+            "subject": "SPM",
+            "room": "C25-B001",
+            "type": "lecture"
+          }
+        }
+      }
+    },
+    {
+      "id": "SPM10",
+      "semester": "Sem 6",
+      "track": "SPM-S6-PE3",
+      "category": "elective",
+      "courseGroupInfo": "1 course group(s)",
+      "days": {
+        "Monday": {
+          "2": {
+            "subject": "SPM",
+            "room": "C25-A309",
+            "type": "lecture"
+          }
+        },
+        "Tuesday": {
+          "6": {
+            "subject": "SPM",
+            "room": "C25-B020",
+            "type": "lecture"
+          }
+        },
+        "Wednesday": {},
+        "Thursday": {},
+        "Friday": {
+          "6": {
+            "subject": "SPM",
+            "room": "C25-B006",
+            "type": "lecture"
+          }
+        }
+      }
+    },
+    {
+      "id": "SPM11",
+      "semester": "Sem 6",
+      "track": "SPM-S6-PE3",
+      "category": "elective",
+      "courseGroupInfo": "1 course group(s)",
+      "days": {
+        "Monday": {
+          "2": {
+            "subject": "SPM",
+            "room": "C25-A310",
+            "type": "lecture"
+          }
+        },
+        "Tuesday": {
+          "6": {
+            "subject": "SPM",
+            "room": "C25-B022",
+            "type": "lecture"
+          }
+        },
+        "Wednesday": {},
+        "Thursday": {},
+        "Friday": {
+          "6": {
+            "subject": "SPM",
+            "room": "C25-B007",
+            "type": "lecture"
+          }
+        }
+      }
+    },
+    {
+      "id": "SPM12",
+      "semester": "Sem 6",
+      "track": "SPM-S6-PE3",
+      "category": "elective",
+      "courseGroupInfo": "1 course group(s)",
+      "days": {
+        "Monday": {
+          "6": {
+            "subject": "SPM",
+            "room": "C25-B008",
+            "type": "lecture"
+          }
+        },
+        "Tuesday": {
+          "2": {
+            "subject": "SPM",
+            "room": "C25-A214",
+            "type": "lecture"
+          }
+        },
+        "Wednesday": {},
+        "Thursday": {
+          "6": {
+            "subject": "SPM",
+            "room": "C25-B022",
+            "type": "lecture"
+          }
+        },
+        "Friday": {}
+      }
+    },
+    {
+      "id": "SPM13",
+      "semester": "Sem 6",
+      "track": "SPM-S6-PE3",
+      "category": "elective",
+      "courseGroupInfo": "1 course group(s)",
+      "days": {
+        "Monday": {
+          "2": {
+            "subject": "SPM",
+            "room": "C25-A311",
+            "type": "lecture"
+          }
+        },
+        "Tuesday": {
+          "6": {
+            "subject": "SPM",
+            "room": "C25-B101",
+            "type": "lecture"
+          }
+        },
+        "Wednesday": {},
+        "Thursday": {},
+        "Friday": {
+          "6": {
+            "subject": "SPM",
+            "room": "C25-B008",
+            "type": "lecture"
+          }
+        }
+      }
+    },
+    {
+      "id": "SPM14",
+      "semester": "Sem 6",
+      "track": "SPM-S6-PE3",
+      "category": "elective",
+      "courseGroupInfo": "1 course group(s)",
+      "days": {
+        "Monday": {
+          "6": {
+            "subject": "SPM",
+            "room": "C25-B009",
+            "type": "lecture"
+          }
+        },
+        "Tuesday": {
+          "2": {
+            "subject": "SPM",
+            "room": "C25-A215",
+            "type": "lecture"
+          }
+        },
+        "Wednesday": {},
+        "Thursday": {
+          "6": {
+            "subject": "SPM",
+            "room": "C25-B101",
+            "type": "lecture"
+          }
+        },
+        "Friday": {}
+      }
+    },
+    {
+      "id": "SPM15",
+      "semester": "Sem 6",
+      "track": "SPM-S6-PE3",
+      "category": "elective",
+      "courseGroupInfo": "1 course group(s)",
+      "days": {
+        "Monday": {
+          "2": {
+            "subject": "SPM",
+            "room": "C25-A313",
+            "type": "lecture"
+          }
+        },
+        "Tuesday": {
+          "6": {
+            "subject": "SPM",
+            "room": "C25-B106",
+            "type": "lecture"
+          }
+        },
+        "Wednesday": {},
+        "Thursday": {},
+        "Friday": {
+          "6": {
+            "subject": "SPM",
+            "room": "C25-B009",
+            "type": "lecture"
+          }
+        }
+      }
+    }
+  ]
+}
